@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:05:20.255192+00:00",
+ "updated": "2026-11-28T20:58:55.927478+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,12 +39,12 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "source": "MIT Tech Review",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "57cd17032b09",
+   "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+   "summary": "Однажды утром Claude Code не ответил на первый же запрос.",
+   "link": "https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a6/a6/1f/a6a61fd14e09f16aca4fa0ca51a86d34.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-28T20:50:55+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9dc92bbe1bad",
+   "title": "Anthropic отрицает, что обучала Claude саботажу пользователей",
+   "summary": "Представитель компании, что Claude не обучали намеренно срывать задачи, но внутренние тесты выявили другую проблему с Mythos 5.2 Anthropic отвергла обвинения в том, что обучала Claude саботировать работу пользователей,…",
+   "link": "https://www.ixbt.com/news/2026/11/28/anthropic-otricaet-cto-obucala-claude-sabotazu-polzovatelei.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747506/media-c4a94e31cd5ff1553e2741208daff2a447cd92b2331c6f52eee83235de05edb2.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-28T20:46:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "82207b12919d",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-28T20:45:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "cbe5ade4442e",
+   "title": "Сотрудники Rockstar Games проголосовали против профсоюза: 75% высказались против объединения",
+   "summary": "Профсоюз IWGB намерен продолжить борьбу за коллективные переговоры об оплате труда, сверхурочных и использовании ИИ Сотрудники британских подразделений Rockstar Games проголосовали против официального признания…",
+   "link": "https://www.ixbt.com/news/2026/11/28/sotrudniki-rockstar-games-progolosovali-protiv-profsoiuza-75-vyskazalis-protiv-obieedineniia.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747500/media-d067ecdc5ca2cda640a1425f114a226b9b31e6d97427124a77728716214d528b.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-28T20:12:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fda9cb4ba49f",
+   "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP-приложению",
+   "summary": "Практически все сегодня понимают как AI-модели обрабатывают информацию, генерируют ответы и взаимодействуют с приложениями через API.",
+   "link": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/32/9e/74/329e743b1e960719107c4872b870da0c.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-28T19:58:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "fe3441b8a4f4",
+   "title": "Два американских партнёра Nvidia оказались связаны с китайскими компаниями, обходящими экспортные ограничения США",
+   "summary": "По данным CBS News, американские компании используются как посредники для поставок запрещённых Китаю ИИ-чипов через Юго-Восточную Азию Две зарегистрированные в Калифорнии компании, закупающие ИИ-ускорители Nvidia,…",
+   "link": "https://www.ixbt.com/news/2026/11/28/dva-amerikanskix-partnera-nvidia-okazalis-sviazany-s-kitaiskimi-kompaniiami-obxodiashhimi-eksportnye-ograniceniia-ssa.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747487/media-a1f794d4960eab1b45bf11bc50f7132f1afeb178d7a289fb0b913c51494d1b42.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-28T19:29:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "daf63c3f0278",
+   "title": "Кино и муравьи",
+   "summary": "Всё начинается с вопроса: видит ли муравейник своё внутреннее кино? У меня есть внутреннее кино, сиречь — переживание субъективного опыта. У тебя есть внутреннее кино.",
+   "link": "https://habr.com/ru/articles/1106638/?utm_campaign=1106638&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9c/d8/9c/9cd89c9dda723833bd20d24c1ea299bc.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-28T19:18:42+00:00",
+   "category": "other"
+  },
   {
    "id": "73f44d865de3",
    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -4430,83 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-24T15:24:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "22d7270e7a58",
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is adding to the load.",
-   "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-11-24T15:15:16+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "16803f025d13",
-   "title": "Z.ai выпустила GLM-5.4, которая прогоняет одни и те же слои дважды. Что известно и почему пока нет бенчмарков",
-   "summary": "23 ноября Z.ai выпустила GLM-5.4. Это её первая флагманская модель на архитектуре Loop Transformer. Часть слоёв с общими весами выполняется за один проход дважды.",
-   "link": "https://habr.com/ru/articles/1111878/?utm_campaign=1111878&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/18/9d/9c/189d9c7ae310ca3ca32f2daa3a9d2e24.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-24T15:14:46+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2f75382e1552",
-   "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-   "summary": "On Monday morning, Jensen Huang walked into Nvidia’s Santa Clara headquarters to rapturous applause from employees lining the walkways above him.",
-   "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2297759490-1024x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-24T14:56:50+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "bfd21f550fc1",
-   "title": "Для оплаты нейросетей и путешествий: МТС выпустил зарубежную карту, которую можно пополнять из России",
-   "summary": "Срок действия карты составит три года Оператор МТС запустил продажу пополняемой виртуальной карты зарубежного банка через сервис «МТС Оплата».",
-   "link": "https://www.ixbt.com/news/2026/11/24/dlia-oplaty-neirosetei-i-putesestvii-mts-vypustil-zarubeznuiu-kartu-kotoruiu-mozno-popolniat-iz-rossii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1745947/ai-image-gdglbyxfgagcxa8b9lawtgrg.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-24T14:44:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "fd5a78dbdf5b",
-   "title": "Anthropic researcher stands by his AI-assisted Riemann proof but owns up to \"stupid things\" in the rollout",
-   "summary": "Anthropic researcher Levent Alpöge is walking back parts of his announcement of an AI-assisted proof of the generalized Riemann hypothesis.",
-   "link": "https://the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/alpoege_riemann.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-24T14:28:41+00:00",
-   "category": "research"
-  },
-  {
-   "id": "58688850da05",
-   "title": "Эксперты InfoWatch выступили на интенсиве НИУ ВШЭ «Кибербезопасность как стратегия»",
-   "summary": "Привет, Хабр! 20–21 ноября НИУ ВШЭ провела в Москве двухдневный очный интенсив «Кибербезопасность как стратегия».",
-   "link": "https://habr.com/ru/companies/infowatch/articles/1111862/?utm_campaign=1111862&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/15/06/a1/1506a1d09e0d11cbd5db638e5dcad4a2.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T14:11:57+00:00",
-   "category": "other"
-  },
-  {
-   "id": "5dd7dd2ccd3e",
-   "title": "Как изменилась работа программиста с ИИ-агентами: год спустя",
-   "summary": "Год назад ИИ-агенты в разработке были скорее демо на конференциях: агентами пользовалась меньшая часть разработчиков, а остальные смотрели со скепсисом. Сегодня агент открыт в соседнем окне почти у каждого второго.",
-   "link": "https://habr.com/ru/articles/1111856/?utm_campaign=1111856&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9c/d6/04/9cd604ee3d74e27d16edfbd09f86d82c.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T14:05:12+00:00",
-   "category": "tools"
   }
  ]
 }
