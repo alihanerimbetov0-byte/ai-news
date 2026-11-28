@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:58:55.927478+00:00",
+ "updated": "2026-11-28T22:55:26.731494+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "c2821fcfc5a4",
+   "title": "Сбер создал оптоэлектронный процессор, способный выполнять 1 трлн операций в секунду",
+   "summary": "Для ускорения нейросетей Сбер представил прототип оптоэлектронного тензорного процессора на базе интегральной фотоники — он способен выполнять до 1 трлн операций в секунду.",
+   "link": "https://www.ixbt.com/news/2026/11/29/sber-sozdal-optoelektronnyi-processor-sposobnyi-vypolniat-1-trln-operacii-v-sekundu.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747536/media-6b826478b473338dc0c15d9fa47f29702fd3def03b1738b9da751e254d9e5acc.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-28T22:40:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "c22703d4e88a",
+   "title": "Нейросеть без Linux: энтузиаст написал операционную систему на 24 КБ для запуска Qwen3 — она загружается за 74 миллисекунды",
+   "summary": "Энтузиаст ускорил запуск LLM на 54% Разработчик Алексей Фатеев, известный на GitHub под ником alesha-pro, создал минималистичную операционную систему для запуска больших языковых моделей без Linux и других привычных ОС.",
+   "link": "https://www.ixbt.com/news/2026/11/29/neiroset-bez-linux-entuziast-napisal-operacionnuiu-sistemu-na-24-kb-dlia-zapuska-qwen3-ona-zagruzaetsia-za-74-millisekundy.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747525/media-414094858c75c1b6e70ce299309cf1f74b501d9177b8bfdd7f1dc19188843b60.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-28T22:27:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2a28e170e82b",
+   "title": "Смартфоны Samsung Galaxy S27 получат десятки новых функций Galaxy AI — их обнаружили в бета-версии One UI 9.5",
+   "summary": "Некоторые могут быть платными Судя по коду бета-версии One UI 9.5, Samsung готовит для Galaxy S27 целый набор новых функций Galaxy AI.",
+   "link": "https://www.ixbt.com/news/2026/11/29/smartfony-samsung-galaxy-s27-polucat-desiatki-novyx-funkcii-galaxy-ai-ix-obnaruzili-v-beta-versii-one-ui-95.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747518/media-e97b50cbe5e311a8c4b521bf3bddb85b86430e9d7c5aea491a41308fc12711a7.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-28T22:18:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "373118e309aa",
+   "title": "ИИ-система получила разрешение FDA оценивать риск рака груди на пять лет вперёд",
+   "summary": "Система Mammo Risk анализирует 3D-снимки молочных желёз и выявляет женщин с повышенным риском заболевания ещё до появления видимых признаков Компания DeepHealth получила разрешение Управления по контролю качества…",
+   "link": "https://www.ixbt.com/news/2026/11/28/ii-sistema-polucila-razresenie-fda-ocenivat-risk-raka-grudi-na-piat-let-vpered.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747508/media-0702640fb17950db36dd431f7a355c8c30acc3bcc44ccb68d84845f2a5c4e718.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-28T20:59:00+00:00",
+   "category": "other"
+  },
   {
    "id": "57cd17032b09",
    "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
@@ -4463,50 +4507,6 @@
    "lang": "en",
    "date": "2026-11-24T15:51:07+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "c212a4b10427",
-   "title": "Как делать видео с помощью нейросетей: полный гайд от сценария до готового ролика",
-   "summary": "Покажу, как я собираю видео от сценария до монтажа, и сравню цены на четыре модели в двух агрегаторах.",
-   "link": "https://habr.com/ru/articles/1111840/?utm_campaign=1111840&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/00/a6/14/00a614321e5a0669f75e3052d6e53c79.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T15:45:24+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1a5301f8373e",
-   "title": "Simplity и «Диасофт» подписали соглашение о технологическом партнерстве",
-   "summary": "Simplity, провайдер сервисов и решений в сфере ИТ и кибербезопасности, и компания «Диасофт», крупнейший российский разработчик программного обеспечения для финансового сектора и других отраслей экономики, подписали…",
-   "link": "https://habr.com/ru/companies/diasoft_company/articles/1111892/?utm_campaign=1111892&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1111892/35b0a8e798c50fef39dd38f685996d41/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T15:43:38+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "eab388baf7c7",
-   "title": "Atlantic озвучила три теории возвращения Дженсена Хуанга в Nvidia",
-   "summary": "Американская газета Atlantic озвучила три теории возвращения Дженсена Хуанга на посты генерального директора, президента и члена совета директоров Nvidia.",
-   "link": "https://habr.com/ru/articles/1111886/?utm_campaign=1111886&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/35/90/4a/35904a60ff57918b1566254408d8e244.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-24T15:26:33+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ec42ff56f2b3",
-   "title": "Смартфон под контролем мошенников: в России тестируют ИИ-троян RatHat",
-   "summary": "Троян использует модель Gemini от Google, чтобы управлять вредоносными процессами, похищать данные и обходить защиту банковских приложений В России и Белоруссии выявили новый Android-троян RatHat, который использует…",
-   "link": "https://www.ixbt.com/news/2026/11/24/smartfon-pod-kontrolem-mosennikov-v-rossii-testiruiut-ii-troian-rathat.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1745954/ai-image-8ninxyubkfcupv3bmyqx4lkj.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-24T15:24:00+00:00",
-   "category": "models"
   }
  ]
 }
