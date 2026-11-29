@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:00:13.779087+00:00",
+ "updated": "2026-11-29T13:13:46.551804+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "Ars Technica",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 10
+   "count": 12
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "b186f38ac9c5",
+   "title": "Google готовит ИИ-ускоритель с 512 ГБ памяти на одном чипе",
+   "summary": "Десятое поколение TPU может получить кастомную память HBM5, а к разработке её управляющей логики привлекут MediaTek Google, по данным южнокорейского издания Economy Tribune, разрабатывает специальную версию…",
+   "link": "https://www.ixbt.com/news/2026/11/29/google-gotovit-ii-uskoritel-s-512-gb-pamiati-na-odnom-cipe.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747786/media-edcfe33bfddcb364208a4a5918e191af57efb4111110377980a4e768f27189f5.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T12:51:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "b328b0a27ac6",
+   "title": "GPT-6.2 Astra раскрыла автора рисунков 1808 года, которые более 200 лет хранились безымянными",
+   "summary": "Модели OpenAI понадобилось всего 22 минуты, чтобы найти французского аристократа, создавшего старинный альбом, и обнаружить дневник, позволивший историку проверить эту версию Историк Марк Хамфрис из канадского…",
+   "link": "https://www.ixbt.com/news/2026/11/29/gpt-62-astra-raskryla-avtora-risunkov-1808-goda-kotorye-bolee-200-let-xranilis-bezymiannymi.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747784/media-d1694f9a2bca342873fcd471b875597bc10a6ae5cdf613f924f67ab0b5425cb5.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T12:46:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "321f625cc768",
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context.",
+   "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-29T12:37:38+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d389c2b64e61",
+   "title": "Хотели найти ситтера, а выстроили экосистему. Как AI позволил с другой стороны посмотреть на использование канвасов",
+   "summary": "Когда мы переехали в Малайзию с нашим брюссельским гриффоном, мне понадобился ситтер. Задача казалась простой: найти человека, которому спокойно оставишь собаку.",
+   "link": "https://habr.com/ru/articles/1113730/?utm_campaign=1113730&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/13/bf/96/13bf96acd2057d19d650d613babc0c95.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T12:29:19+00:00",
+   "category": "other"
+  },
+  {
+   "id": "1cd2c1ad4f78",
+   "title": "ИИ-агенты смогут улучшать сами себя: Сбер представил такую технологию",
+   "summary": "Фреймворк Evolution избавляет от постоянной ручной настройки ИИ-агентов Сбер представил на конференции AI Journey открытый фреймворк Evolution, который позволяет ИИ-агентам самостоятельно совершенствовать свои навыки на…",
+   "link": "https://www.ixbt.com/news/2026/11/29/ii-agenty-smogut-ulucsat-sami-sebia-sber-predstavil-takuiu-texnologiiu.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747770/media-8c248f6138328ae07b49abbe1f69fcf46038fff1056bb4f9cc3f1acdd41d9104.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T11:46:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "d5206788bf80",
+   "title": "Теперь с ИИ можно общаться, не открывая рта: InvisiSpeech создала устройство для беззвучного общения с ИИ — оно крепится прямо на зубы человека",
+   "summary": "Работает на базе модели OpenAI Whisper Исследователи разработали необычное устройство InvisiSpeech, которое крепится к зубам и позволяет разговаривать с искусственным интеллектом беззвучно — достаточно просто двигать…",
+   "link": "https://www.ixbt.com/news/2026/11/29/teper-s-ii-mozno-obshhatsia-ne-otkryvaia-rta-invisispeech-sozdala-ustroistvo-dlia-bezzvucnogo-obshheniia-s-ii-ono-krepitsia-priamo-na-zuby-celoveka.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747762/media-0232015f16d0162a9975402532bf6e0dcda0e4ba61f97da9cd4e56f8716f80d4.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T11:29:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "dbe8f5f5dfbc",
+   "title": "Ускоритель Intel был в два-три раза медленнее Nvidia H100, а теперь быстрее. ИИ-оптимизация помогла сильно повысить производительность Gaudi 2",
+   "summary": "Но тесты проводились только на одной модели Ускорители для ИИ линейки Gaudi компании Intel не были особо популярными, однако как минимум второе поколение, как оказалось, может работать в разы быстрее, чем изначально.",
+   "link": "https://www.ixbt.com/news/2026/11/29/uskoritel-intel-byl-v-dva-tri-raza-medlennee-nvidia-h100-a-teper-bystree-ii-optimizaciia-pomogla-silno-povysit-proizvoditelnost-gaudi-2.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747760/media-4ac2da9d570b63c3ce01ea6706ff23afd0396c853d700e04068667a4134375da.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T11:24:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4fb359c246a5",
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week.",
+   "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-29T11:12:57+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "dd05e55266e0",
+   "title": "За 2026 год журналисты выявили не менее 25 судебных дел в Англии и Уэльсе, связанных со злоупотреблениями ИИ",
+   "summary": "За 2026 год журналисты выявили не менее 25 судебных разбирательств в Англии и Уэльсе, связанных со злоупотреблениями инструментами искусственного интеллекта.",
+   "link": "https://habr.com/ru/articles/1113714/?utm_campaign=1113714&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e5/93/a5/e593a58c722e4cd051cfba42a49c7810.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-29T11:06:58+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "7efc350618ae",
+   "title": "Что мы такое?",
+   "summary": "Некоторые события последних лет, которые возможно через четверть века будут названы переходными, заставили задуматься: а кто мы, собственно, такие? А если точнее: что мы такое?",
+   "link": "https://habr.com/ru/articles/1113710/?utm_campaign=1113710&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/56/f7/fb/56f7fb7b502dccea766cd75b6c53bd2c.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T11:03:12+00:00",
+   "category": "other"
+  },
   {
    "id": "7928043a44a0",
    "title": "Скачанные нейросети сами предлагают запустить троян: на Hugging Face нашли 5 вредоносных моделей",
@@ -4397,116 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-24T21:33:03+00:00",
    "category": "other"
-  },
-  {
-   "id": "42cb577d7e78",
-   "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-   "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-   "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-walmart.png?w=1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T21:32:38+00:00",
-   "category": "business"
-  },
-  {
-   "id": "724878a26e68",
-   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-   "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-   "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/01-maple-hero-chargebacks-photo-16x9-1.png?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T21:19:52+00:00",
-   "category": "business"
-  },
-  {
-   "id": "0794865ff5e3",
-   "title": "Anthropic turns Claude Artifacts into standalone desktop apps for macOS and Windows",
-   "summary": "Anthropic now lets you install Claude Artifacts as desktop apps on Mac and Windows, and a free account is enough.",
-   "link": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_neon.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-24T20:42:29+00:00",
-   "category": "models"
-  },
-  {
-   "id": "30d256445c7c",
-   "title": "What's going on with the Riemann hypothesis?",
-   "summary": "Last week, news broke that a mathematician had used AI to help crack one of the biggest outstanding problems in math, a proof of the Riemann hypothesis .",
-   "link": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-1152x648.jpeg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-24T20:34:53+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c7ab8d9cd739",
-   "title": "Три синусоиды и одна тревога: новичок собирает решение на платформе low‑code сам и с ИИ помощником",
-   "summary": "Представьте: вам дали незнакомую SCADA-платформу и задачу на полстраницы. Три виртуальных устройства, общий статус, тревога, два экрана, вход оператора. На знакомой платформе это работа на пару часов.",
-   "link": "https://habr.com/ru/articles/1111960/?utm_campaign=1111960&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/07/00/a6/0700a6d59f186a951fd703a426d1e953.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T20:21:40+00:00",
-   "category": "other"
-  },
-  {
-   "id": "e1f8107c4c8d",
-   "title": "Вредные советы: как обновить библиотеку, чтобы пользователи продолжали использовать старую версию",
-   "summary": "В прошлой статье я сравнивала, как агенты решают задачу на английском и на русском, находка для русскоязычных пользователей неприятная: Codex и Kimi с русской задачей перестали искать решение в интернете.",
-   "link": "https://habr.com/ru/articles/1111958/?utm_campaign=1111958&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bc/f7/b2/bcf7b2ed08890323f524efa18cf478c0.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T20:19:58+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "32af257829de",
-   "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-   "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job…",
-   "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2300373989.jpg?quality=90&strip=all&crop=0%2C1.2974525602559%2C100%2C78.525377525853&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-24T20:02:03+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "73b013ffb467",
-   "title": "Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents",
-   "summary": "Two years after launch, Anthropic reports more than 700 million monthly downloads for its MCP interface standard.",
-   "link": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-24T19:23:41+00:00",
-   "category": "business"
-  },
-  {
-   "id": "11c9e9b6eedc",
-   "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-   "summary": "An Amazon delivery drone that clipped a fiber-optic line before crashing onto a garage roof is now the subject of an investigation by the US Federal Aviation Administration.",
-   "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-24T18:47:57+00:00",
-   "category": "business"
-  },
-  {
-   "id": "322dc7c9321d",
-   "title": "ИИ Claude решил одну из фундаментальных проблем теории вычислений — математики 47 лет ходили вокруг да около",
-   "summary": "Компания Anthropic опубликовала математическую работу под названием «VP ≠ VNP over every field», в которой приводится доказательство гипотезы Лесли Валианта (Valiant's conjecture) — одной из фундаментальных нерешённых…",
-   "link": "https://3dnews.ru/1151759",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/24/1151759/maht.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-24T18:39:00+00:00",
-   "category": "models"
   }
  ]
 }
