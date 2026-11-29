@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:58:02.057086+00:00",
+ "updated": "2026-11-29T16:59:30.609048+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "Ars Technica",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "a697c9ace7bb",
+   "title": "В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запрещено",
+   "summary": "Пока непонятно, самостоятельная это разработка, или китайцы помогли В Северной Корее представили собственный ИИ-чат-бот под названием AI Service System 1.0, Fountain of Wisdom» («Источник мудрости»).",
+   "link": "https://www.ixbt.com/news/2026/11/29/v-severnoi-koree-predstavili-ii-cat-bot-istocnik-mudrosti-politiku-emu-obsuzdat-zapreshheno.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747881/media-8d76bf37a1d4493370fb90832eb5e3391a10d7e109acee88736130db7bf10d6f.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T16:58:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ff21e804603c",
+   "title": "Композиция состояний RWKV7",
+   "summary": "https://github.com/RafaelUI/state-composition Аннотация Рекуррентная языковая модель считывает документ в состояние фиксированного размера.",
+   "link": "https://habr.com/ru/articles/1113782/?utm_campaign=1113782&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/49/eb/7b/49eb7b1e69c73a492cfb01362cd57c2d.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-29T16:44:56+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6b79766b8bac",
+   "title": "Мой метод работы с ИИ. Почему хайповый агент хорош не во всём, где теряется замысел",
+   "summary": "Эта статья - не про Skill промпты и не про “заработок на нейросетях за выходные”.",
+   "link": "https://habr.com/ru/articles/1113778/?utm_campaign=1113778&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/95/25/ee/9525eee81f80aeb1905e6ebc9ea78e0e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T16:09:27+00:00",
+   "category": "research"
+  },
+  {
+   "id": "bb2354217e56",
+   "title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+   "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet.",
+   "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-29T15:40:31+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ab5e1d380a43",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-29T15:36:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "48426388bbe4",
+   "title": "Google вернулась в лидеры гонки ИИ — глава DeepMind рассказал, что именно помогло",
+   "summary": "После успеха новых версий большой языковой модели Gemini — Argon, Carbon, Hydrogen и Neon — компания Google (входит в холдинг Alphabet) вернулась в число лидеров ИИ, заявил изданию Financial Times Корай Кавукджуоглу…",
+   "link": "https://3dnews.ru/1151943",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/29/1151943/1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-29T15:26:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a00ae726622a",
+   "title": "Phasm: зачем я написал свою нативную IDE вокруг терминала и AI-агентов",
+   "summary": "Почти год из всей Android Studio я пользуюсь только терминалом с CLI-агентами, деревом файлов и git diff.",
+   "link": "https://habr.com/ru/articles/1113764/?utm_campaign=1113764&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2f/27/33/2f27330b0a5b604d362e2853a9fef006.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T15:19:37+00:00",
+   "category": "tools"
+  },
   {
    "id": "f849ac5a8870",
    "title": "Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest",
@@ -4430,83 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-25T07:00:40+00:00",
    "category": "tools"
-  },
-  {
-   "id": "4f23e654ca6a",
-   "title": "Как вернуть ФИО в ответ нейросети в правильном падеже, не показав ей ФИО",
-   "summary": "Бухгалтер вставляет договор в нейросеть и просит найти риски. Вместе с договором уходят ИНН, счета, паспорт подписанта и телефон директора.",
-   "link": "https://habr.com/ru/articles/1112050/?utm_campaign=1112050&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1112050/a93e4c5b78eeac77bc231c3b073c751e/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-25T06:48:15+00:00",
-   "category": "other"
-  },
-  {
-   "id": "0a66245e54bf",
-   "title": "зDRAвый смысл: превратили сложный DRA в две строки YAML",
-   "summary": "Если вы пытались настроить шаринг GPU в Kubernetes через сырой DRA, то уже знаете эту боль: десятки строк YAML, хитрые CEL-селекторы и страх уронить прод при миграции.",
-   "link": "https://habr.com/ru/companies/flant/articles/1109794/?utm_campaign=1109794&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3d/2a/42/3d2a42e70ed4c39e7c1d7ba89d2448c4.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-25T06:31:41+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ee4dfd5052ba",
-   "title": "ИИтаризм: как посредник становится единственным мостом",
-   "summary": "Представим человека, который увольняется из компании. Через месяц он обнаруживает, что почти все его рабочие знакомства остались в корпоративном мессенджере.",
-   "link": "https://habr.com/ru/articles/1111952/?utm_campaign=1111952&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/67/4f/36/674f3630ab264b51c6fbf770a2121944.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T06:31:38+00:00",
-   "category": "other"
-  },
-  {
-   "id": "afc3e6fb5dc2",
-   "title": "Как я заменил Whisper на GigaAM v3 в радиокомпаньоне для ETS2 и ускорил отклик в 20 раз",
-   "summary": "В радиокомпаньоне «Канал 15» для Euro Truck Simulator 2 локальный faster-whisper на одном процессоре с игрой и стримом задыхался: ответы рации приходили через 12 секунд, а треть фраз улетала в таймауты.",
-   "link": "https://habr.com/ru/articles/1111962/?utm_campaign=1111962&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1111962/fee9455165b9241ec8a5f21d02aac58f/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T06:15:36+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "64a24aea2901",
-   "title": "Их память — их правила? Уже нет. Память и правила наши — SKV Network",
-   "summary": "Ваша память больше не зависит от компании, которая делает модель. Недели и месяцы работы с ИИ-агентом — это проекты, решения, договорённости и ваш стиль. Сейчас всё это живёт у вендора.",
-   "link": "https://habr.com/ru/articles/1112034/?utm_campaign=1112034&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1112034/258336338410c415175e2c3a4cb1e275/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T06:05:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3e08b140bca0",
-   "title": "Как оплатить DeepSeek API из России: 5 способов и сколько рублей уходит на $1",
-   "summary": "Под прошлой статьёй о ценах на DeepSeek API больше всего спорили об оплате: у одних QR-код Alipay в Сбере проходит за три минуты, у других деньги списываются и не доходят.",
-   "link": "https://habr.com/ru/articles/1112018/?utm_campaign=1112018&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1112018/a47b55b30569ba4c3603fdbe4d379270/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T05:38:26+00:00",
-   "category": "models"
-  },
-  {
-   "id": "05f887d0221c",
-   "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to U.S. industrial might — not a champion",
-   "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal…",
-   "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Jensen-ChatGPT.png?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-25T00:12:02+00:00",
-   "category": "hardware"
   }
  ]
 }
