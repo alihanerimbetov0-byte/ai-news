@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:17:47.127850+00:00",
+ "updated": "2026-11-29T07:28:04.904479+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "fae3339b6894",
+   "title": "А что, если заставить домашние ноутбуки обучать нейросеть?",
+   "summary": "В предыдущей статье я рассказывал про kvalah, свою альтернативу Open WebUI, которую начал писать, когда решил поиграться с локальными нейронками.",
+   "link": "https://habr.com/ru/articles/1113652/?utm_campaign=1113652&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/13/2f/b3/132fb34ce3965863ac47a5b1899b7d97.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T07:18:37+00:00",
+   "category": "other"
+  },
+  {
+   "id": "57ff30c9924b",
+   "title": "Любовь с аппаратным ускорением: как Nvidia проверяет границы доверия",
+   "summary": "Не нашёл на Хабре публикации, в которой вся эта история была бы собрана воедино, поэтому начал потихоньку собирать её для себя.",
+   "link": "https://habr.com/ru/articles/1113650/?utm_campaign=1113650&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2a/f0/4f/2af04f071aafd9547bd91a768f1a7eab.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T06:26:34+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "17cc9f63c3df",
+   "title": "ArchDays: как обеспечивать архитектуру, когда бизнес вайбкодит",
+   "summary": "В пятницу 27.11.2026 прошла конференция ArchDays . Основной темой, естественно были те изменения, которые в работу с архитектурой приносит разработка с помощью ИИ-агентов.",
+   "link": "https://habr.com/ru/articles/1113670/?utm_campaign=1113670&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1113670/0bf5073c39166f83f65f61aae95476be/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T06:19:02+00:00",
+   "category": "tools"
+  },
   {
    "id": "6f394cf0f502",
    "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
@@ -4473,39 +4506,6 @@
    "source": "The Verge",
    "lang": "en",
    "date": "2026-11-24T16:09:23+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "ee2357a4074e",
-   "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-   "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
-   "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/01/pinterest-header.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T16:02:37+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8d6c7c64bc85",
-   "title": "How Gemini is changing the game for Golden State's organization and fans.",
-   "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-   "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-11-24T16:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4cccc58426de",
-   "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-   "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-   "link": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-   "image": "https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/master/pass/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-11-24T16:00:00+00:00",
    "category": "tools"
   }
  ]
