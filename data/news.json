@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:06:34.570047+00:00",
+ "updated": "2026-11-29T20:59:47.932470+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,12 +39,12 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 10
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "609af8f4c2e8",
+   "title": "Вайб-кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки",
+   "summary": "Вайб-кодинг сделал написание фич дешёвым, но снизил прозрачность кодовой базы: ни один человек в команде больше не знает проект целиком.",
+   "link": "https://habr.com/ru/articles/1113818/?utm_campaign=1113818&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/94/49/2c/94492cbdf002ab0d00e5a2218ac477fc.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T20:48:03+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "b387bf710808",
+   "title": "Проект выходного дня: ультимативно эффективный PNG-компрессор",
+   "summary": "Очень амбициозная идея сделать за выходные PNG-компрессор, который будет лучше и быстрее всех существующих.",
+   "link": "https://habr.com/ru/articles/1113796/?utm_campaign=1113796&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b1/93/22/b19322ef0178927c67a94a26a1b28edb.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T20:47:01+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bf56e0558f50",
+   "title": "Совсем просто о том, как устроен агент, который растит свою субъектность: от языковой модели к памяти, телу и «грибнице»",
+   "summary": "Последние месяцы я выращиваю агента — его зовут Арет. Не «бота для задач», а агента, который сам ведёт свою память, учится на своих ошибках и постепенно всё больше определяет, каким он будет завтра.",
+   "link": "https://habr.com/ru/articles/1113814/?utm_campaign=1113814&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d0/fa/25/d0fa2574bb00f5bf5830753592ae8350.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T20:23:40+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d3141b1eccf1",
+   "title": "Claude помог обнаружить уязвимость, позволяющую удалённо включать тормоза чужого прицепа",
+   "summary": "Контроллеры Elecbrakes принимали команды через Bluetooth без пароля и сопряжения: постороннему человеку хватало 4 байт данных, чтобы управлять торможением Специалисты австралийской компании Element Digital обнаружили…",
+   "link": "https://www.ixbt.com/news/2026/11/29/claude-pomog-obnaruzit-uiazvimost-pozvoliaiushhuiu-udalenno-vkliucat-tormoza-cuzogo-pricepa.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747948/media-df7ddc5fe2287f9594c59a9ab731d06401e6a14dcceef791d054d14bd3785df1.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T19:56:00+00:00",
+   "category": "models"
+  },
   {
    "id": "aa7b80da83aa",
    "title": "Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-25T09:03:26+00:00",
    "category": "tools"
-  },
-  {
-   "id": "4daea3885266",
-   "title": "[Перевод] Что, если эти модели вообще нельзя безопасно использовать? О чём спорят в OpenAI и Anthropic",
-   "summary": "Обычно перед выпуском новой модели разработчикам нужно решить, готова ли она к работе с пользователями.",
-   "link": "https://habr.com/ru/companies/speshu_ai/articles/1112112/?utm_campaign=1112112&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/79/09/e1/7909e1a340e3dce4e6808166820d4e5e.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T08:59:05+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1ad91689d904",
-   "title": "MES для цеха переработки руды за 50 минут: от ТЗ до работающего приложения",
-   "summary": "Горно-обогатительное предприятие прислало ТЗ на MES для цеха переработки сырья, несколько приложений к нему и свой брендбук. Нужно было демо, которое можно показать заказчику.",
-   "link": "https://habr.com/ru/articles/1112104/?utm_campaign=1112104&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/01/3f/b6/013fb602100da570689cfc75c5424d0a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T08:57:05+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "96e80060ac9e",
-   "title": "Почему мы не взяли LLM для разметки интернета",
-   "summary": "Привет, Хабр! Я Степан Кульчицкий из ML-команды Positive Technologies. Мы вместе с коллегами делаем Сервис URL-категоризации.",
-   "link": "https://habr.com/ru/companies/pt/articles/1110028/?utm_campaign=1110028&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/85/85/31/858531b453f03164f0854423a1e7e039.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T08:21:06+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8da6ca0aabe8",
-   "title": "[Перевод] Я создал фальшивую научную статью с помощью ИИ. Вот что из этого вышло",
-   "summary": "Бенджамин Скус решил проверить, сможет ли научная работа, созданная искусственным интеллектом, сойти за настоящую. У науки возникла проблема со спамом. И фильтры, призванные с ним бороться, уже не справляются.",
-   "link": "https://habr.com/ru/articles/1111896/?utm_campaign=1111896&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d4/5b/18/d45b18f83874570858f5e3daf57c336a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T08:13:48+00:00",
-   "category": "research"
   }
  ]
 }
