@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:28:04.904479+00:00",
+ "updated": "2026-11-29T09:01:54.558567+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "Ars Technica",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "3824d555edd2",
+   "title": "Сколько я заработал на продаже исходного кода старых игр для обучения ИИ",
+   "summary": "Наконец-то ты разработал свою игру. Выпустил, заработал на распродажах, собрал бандлы, продал ключи, портировал на другие платформы.",
+   "link": "https://habr.com/ru/articles/1113648/?utm_campaign=1113648&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/52/ad/27/52ad27ba732152f963417b1f153d35a3.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T08:57:19+00:00",
+   "category": "other"
+  },
+  {
+   "id": "34f2dc54c97b",
+   "title": "Почта Китая задействовала 45 человекоподобных роботов Robotera в одном из своих крупных логистических центров",
+   "summary": "В апреле текущего года государственная почта Китая China Post развернула 45 человекоподобных роботов компании Robotera в крупном логистическом центре в городе Ханчжоу.",
+   "link": "https://habr.com/ru/articles/1113686/?utm_campaign=1113686&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e2/dd/ac/e2ddac00b4311d2edc082f2af429f210.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T08:31:32+00:00",
+   "category": "other"
+  },
+  {
+   "id": "27e41d18b72a",
+   "title": "[Перевод] Как быть амбициознее в работе с ИИ: руководство от команды Claude и зачем к MCP-данным прикладывать инструкции",
+   "summary": "13 октября 2026 года Феликс Ризеберг - инженер-менеджер команды Claude в Anthropic - опубликовал у себя в блоге короткое и очень дельное руководство «How to be more ambitious: A tutorial for humans with models» .",
+   "link": "https://habr.com/ru/articles/1113666/?utm_campaign=1113666&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7f/e8/4b/7fe84bc39b77f6a83ba3b15a92b33dc7.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-29T08:07:41+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c9609336b1b0",
+   "title": "Claude обвинили в саботаже ИИ-исследований: Anthropic перегнула с защитой от конкурентов",
+   "summary": "В адрес Claude звучат обвинения в создании помех для исследований в области ИИ и процессов обучения моделей.",
+   "link": "https://3dnews.ru/1151934",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/29/1151934/Anthropic_Claude_3_7_Sonnet_01.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-29T07:52:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3f99478a3a99",
+   "title": "Премия Atari Homebrew Awards отменена из‑за ИИ",
+   "summary": "Девятую церемонию награждения Atari Homebrew Awards отменили из‑за резкого роста числа игр, частично созданных с использованием искусственного интеллекта или полностью сгенерированных, сообщил организатор ZeroPage…",
+   "link": "https://habr.com/ru/articles/1113674/?utm_campaign=1113674&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b5/1c/e9/b51ce945859328ba888c77d5e8c70892.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T07:49:15+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bb4ea584055e",
+   "title": "[Ноябрьское обновление] 8 API-роутеров с бесплатным или сверхдешёвым доступом к GPT, Gemini, DeepSeek и GLM",
+   "summary": "Обновил октябрьский обзор и проверил восемь API-роутеров. Внутри — результаты вызовов, цены коротких запросов, лимиты бесплатных моделей и условия стартовых бонусов.",
+   "link": "https://habr.com/ru/articles/1113654/?utm_campaign=1113654&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e5/ae/25/e5ae254facb278009d73323f0b82f0cd.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T07:32:45+00:00",
+   "category": "models"
+  },
   {
    "id": "fae3339b6894",
    "title": "А что, если заставить домашние ноутбуки обучать нейросеть?",
@@ -4440,72 +4506,6 @@
    "source": "TechCrunch",
    "lang": "en",
    "date": "2026-11-24T17:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "26c3ceae0894",
-   "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-   "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
-   "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/tidal-brand.jpg?w=720",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T16:46:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "16565a3f5dc0",
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-   "summary": "",
-   "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/M70tUMNd7N4KO5QGI37YZ.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-11-24T16:34:13+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c82ab5c57408",
-   "title": "Jensen Huang deepfakes are the hot new AI slop",
-   "summary": "Jensen Huang is partying it up in Ibiza.",
-   "link": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ai-label_1c35e3.jpg?quality=90&strip=all&crop=0%2C19.887257893553%2C100%2C60.225484212893&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-24T16:30:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8a546b15d29e",
-   "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-   "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
-   "link": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1373266060.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T16:10:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "760fc03afaeb",
-   "title": "Акции Anthropic скатились ниже стартовой цены IPO — но аналитики не теряют оптимизма",
-   "summary": "Сегодня акции компании Anthropic подешевели сразу на 8 %, их стоимость упала ниже цены размещения (IPO) в $83.",
-   "link": "https://3dnews.ru/1151747",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/24/1151747/ai-anthropic-12.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-24T16:10:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "dc69597abec1",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "summary": "The New York Times is asking freelance photographers not to use the newest version of Adobe Photoshop because features in the 2027 update use AI \"in ways that may not be apparent to users.\" In an email seen by The Verge…",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2289911637.jpg?quality=90&strip=all&crop=0%2C10.232235952618%2C100%2C79.535528094764&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-24T16:09:23+00:00",
    "category": "tools"
   }
  ]
