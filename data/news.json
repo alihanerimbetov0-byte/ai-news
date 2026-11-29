@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:55:26.731494+00:00",
+ "updated": "2026-11-29T01:25:46.527927+00:00",
  "categories": [
   {
    "id": "models",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "TechCrunch",
