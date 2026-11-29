@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:00:06.095516+00:00",
+ "updated": "2026-11-29T05:17:47.127850+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "6f394cf0f502",
+   "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
+   "summary": "20 ноября случилось то, из-за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати выпустила Inkling 2 Mini .",
+   "link": "https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_campaign=1113662&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7b/b4/1b/7bb41b355d0ef2695385724e6a768b4e.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T03:42:17+00:00",
+   "category": "models"
+  },
   {
    "id": "c2821fcfc5a4",
    "title": "Сбер создал оптоэлектронный процессор, способный выполнять 1 трлн операций в секунду",
@@ -4496,17 +4507,6 @@
    "lang": "en",
    "date": "2026-11-24T16:00:00+00:00",
    "category": "tools"
-  },
-  {
-   "id": "4a847676e926",
-   "title": "Amazon’s Decart acquisition is a bet on using software to narrow the gap with Nvidia in the AI chip race",
-   "summary": "Amazon’s decision to acquire Decart for a reported $7.5 billion is part of its efforts to improve the efficiency of its Trainium chips.",
-   "link": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/07/AP22104515656433.jpg?resize=1200,754",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T15:51:07+00:00",
-   "category": "hardware"
   }
  ]
 }
