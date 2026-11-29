@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:01:54.558567+00:00",
+ "updated": "2026-11-29T11:00:13.779087+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "source": "Ars Technica",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 14
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,171 @@
   }
  ],
  "items": [
+  {
+   "id": "7928043a44a0",
+   "title": "Скачанные нейросети сами предлагают запустить троян: на Hugging Face нашли 5 вредоносных моделей",
+   "summary": "Зафиксировано 2428 скачиваний На платформе Hugging Face обнаружили 5 вредоносных репозиториев с ИИ-моделями, которые содержат скрытые Windows-вирусы или инструкции для запуска вредоносного кода через ИИ-агентов.",
+   "link": "https://www.ixbt.com/news/2026/11/29/skacannye-neiroseti-sami-predlagaiut-zapustit-troian-na-hugging-face-nasli-5-vredonosnyx-modelei.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747751/media-a972d6073becc34087350853cc3d211c89ae9301f4dd782b4d6e6d48e791859c.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T10:58:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1bf90047b69a",
+   "title": "Тайваньский гигант планирует производить каждый второй ИИ-сервер в мире",
+   "summary": "Foxconn уже выпускает около 40% мировых ИИ-серверов и рассчитывает увеличить долю Тайваньская Foxconn намерена производить половину всех ИИ-серверов в мире в течение ближайших нескольких лет.",
+   "link": "https://www.ixbt.com/news/2026/11/29/taivanskii-gigant-planiruet-proizvodit-kazdyi-vtoroi-ii-server-v-mire.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747749/media-a69efbd403410ed2ce64e8320a7c1c941e88f0485eb6f4a60c47e60c391f7726.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T10:50:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "3cfad1d582b8",
+   "title": "Можно ли поручить ИИ научную статью",
+   "summary": "Сразу договоримся: этот текст не для широкого круга читателей. Он для тех, кто профессионально работает с научными статьями и понимает, что это отдельный жанр со своими правилами, ожиданиями и стандартами качества.",
+   "link": "https://habr.com/ru/companies/domate/articles/1113706/?utm_campaign=1113706&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cb/13/27/cb132746c21d15b3a1fab1c396896c08.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T10:49:46+00:00",
+   "category": "research"
+  },
+  {
+   "id": "c1ca1864436b",
+   "title": "GigaAM-v4 против GigaAM-v3: замерил в чем разница",
+   "summary": "Вышел GigaAM-v4, и вендор обещает примерно на треть меньше ошибок, чем у v3.",
+   "link": "https://habr.com/ru/articles/1113600/?utm_campaign=1113600&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/33/7f/f2/337ff2d753136b459c65c9cae221acf3.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-29T10:25:40+00:00",
+   "category": "other"
+  },
+  {
+   "id": "312b73ba7802",
+   "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years.",
+   "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-29T10:14:12+00:00",
+   "category": "models"
+  },
+  {
+   "id": "325cf37d84eb",
+   "title": "Когда ИИ научится создавать всё, мы снова начнём ценить человеческое",
+   "summary": "Посмотрите повнимательнее на современные СМИ, и вы увидите, что все больше стаей или написаны или переведены с помощью ИИ.",
+   "link": "https://habr.com/ru/articles/1113696/?utm_campaign=1113696&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1113696/eb2fb3b385fb3a9a44ebf4e08e5b348c/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T09:42:24+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fe1c3895ca77",
+   "title": "Значительная часть рабочих мест будущего так и не будет создана",
+   "summary": "Мы вдвоем, в свободное от основной работы время, развиваем продукт, для которого еще несколько лет назад потребовалась бы большая команда. Раньше я воспринимал найм сотрудников как естественный этап роста бизнеса.",
+   "link": "https://habr.com/ru/articles/1113642/?utm_campaign=1113642&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/86/92/85/86928503312417e34cef11d813b94901.gif",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T09:41:03+00:00",
+   "category": "other"
+  },
+  {
+   "id": "152cb4633405",
+   "title": "Роботы осваивают дальнюю навигацию: китайская Ant Group сократила ошибку картографирования на 85%",
+   "summary": "Пространственная память сохраняется между поездками Подразделение Robbyant, занимающееся разработкой воплощённого искусственного интеллекта (ИИ для систем, взаимодействующих с физическим миром), внутри китайской Ant…",
+   "link": "https://www.ixbt.com/news/2026/11/29/roboty-osvaivaiut-dalniuiu-navigaciiu-kitaiskaia-ant-group-sokratila-osibku-kartografirovaniia-na-85.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747721/media-945f4787e06669c99ee07fb6cbf072713470280301a853ecbeb7180c859cfd48.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T09:39:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ec72820f3f6f",
+   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there.",
+   "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-29T09:35:23+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "500c0374da61",
+   "title": "DeepSeek испытали на способность выйти из-под контроля человека — нейросеть не захотела выключаться",
+   "summary": "Китайский стартап DeepSeek заказал независимый аудит безопасности своей флагманской нейросети V4 Pro, чтобы проверить, способна ли система выйти из-под контроля человека.",
+   "link": "https://3dnews.ru/1151938",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/29/1151938/deepseek_title.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-29T09:30:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "089a8820bef0",
+   "title": "Экзоскелет с ИИ впервые помог рабочим ремонтировать ЛЭП на высоте 364 метра над Янцзы",
+   "summary": "Рабочие прошли по проводам диаметром всего 35 мм на самой высокой опоре линии электропередачи в Цзянсу, используя роботизированную систему массой 2,5 кг 28 ноября в китайской провинции Цзянсу впервые провели ручной…",
+   "link": "https://www.ixbt.com/news/2026/11/29/ekzoskelet-s-ii-vpervye-pomog-rabocim-remontirovat-lep-na-vysote-364-metra-nad-ianczy.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747718/media-2b461d5c414b541afb38f391ebc73c5401e8273512f42dee374347809ed04fba.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T09:28:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a1530c599f0c",
+   "title": "Speech Analytics: как обновлять ИИ‑модели и не ломать оценку качества звонков",
+   "summary": "В системе речевой аналитики обновили модель. Она стала лучше понимать контекст, увереннее классифицировать возражения и находить нарушения. Но через неделю руководители заметили, что оценки операторов резко изменились.",
+   "link": "https://habr.com/ru/articles/1113622/?utm_campaign=1113622&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d6/8a/24/d68a2434d6f666366b6731249b7f568f.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T09:15:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a4b6df890425",
+   "title": "Собственный ИИ-ускоритель Amazon Trainium3 обошёл Nvidia по экономике генерации токенов",
+   "summary": "Trainium3 обеспечивает маржу 73,5% при работе с моделью GLM-5.3 против 53% у Nvidia GB300, несмотря на существенно более скромные вычислительные характеристики Собственный ИИ-ускоритель Amazon Trainium3 оказался…",
+   "link": "https://www.ixbt.com/news/2026/11/29/sobstvennyi-ii-uskoritel-amazon-trainium3-obosel-nvidia-po-ekonomike-generacii-tokenov.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747714/media-808087d07610c4b8b0d340c7e8e39bbcb64473943cb90eced423fdcf2b1cefaf.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T09:13:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "869fed16db4d",
+   "title": "Китай обучил ИИ-модель на 285 млрд параметров с помощью 8192 собственных ускорителей Huawei",
+   "summary": "China Telecom представила Xing4.1-Preview: модель рассчитана на программирование и сложные агентные задачи, а контекст достигает миллиона токенов Китайская China Telecom обучила открытую ИИ-модель Xing4.1-Preview с 285…",
+   "link": "https://www.ixbt.com/news/2026/11/29/kitai-obucil-ii-model-na-285-mlrd-parametrov-s-pomoshhiu-8192-sobstvennyx-uskoritelei-huawei.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747712/media-49233d7e4c1c59dbf673b3e3df1099c0cf24cb02ea76c6d8274719d3d35ff8f6.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T09:07:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e564427c1f20",
+   "title": "Стартап Embo собрал $110 млн на создание «ИИ-мозга» для роботов, который учится по видео из интернета",
+   "summary": "Универсальная модель учится понимать физический мир по видеозаписям, отрабатывает действия в симуляциях и совершенствуется на опыте настоящих роботов Стартап Embo привлёк $110 млн в рамках посевного раунда для…",
+   "link": "https://www.ixbt.com/news/2026/11/29/startap-embo-sobral-110-mln-na-sozdanie-ii-mozga-dlia-robotov-kotoryi-ucitsia-po-video-iz-interneta.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747709/media-532a598d8466946af48580ac2754e00dca02c53308569b63cb6debe7ba504ce0.gif",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T08:59:00+00:00",
+   "category": "models"
+  },
   {
    "id": "3824d555edd2",
    "title": "Сколько я заработал на продаже исходного кода старых игр для обучения ИИ",
@@ -4342,171 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-24T18:39:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "754f867302b7",
-   "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-   "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-   "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305298275.jpg?w=594",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T18:30:42+00:00",
-   "category": "business"
-  },
-  {
-   "id": "51f96382f683",
-   "title": "Навык для LLM в 1,7 МБ с точностью LoRA: открываю часть своего патентного метода DTG-MA в cortiq",
-   "summary": "Адаптер LoRA для небольшой модели Qwen3.5-0.8B весит 43 МБ. На тех же задачах, с теми же данными и тем же бюджетом обучения навык, сделанный моим методом DTG-MA, весит 1,7 МБ, а для одной задачи — 0,38 МБ.",
-   "link": "https://habr.com/ru/articles/1111938/?utm_campaign=1111938&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7c/24/4b/7c244b0adb430307c7f6a4f354fb6df9.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T18:27:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2a54443d2808",
-   "title": "MIA-Padezh: как я переписал склонение русских ФИО для .NET — и зачем приделал к нему нейросеть",
-   "summary": "Склонение русских ФИО — задача, которая звучит скучно, пока не попробуешь решить её «в лоб».",
-   "link": "https://habr.com/ru/articles/1111932/?utm_campaign=1111932&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9b/7e/fb/9b7efb3730108a7e3248b23501b0ab08.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-24T18:16:59+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c0d0459bd4a3",
-   "title": "— Папа, а люди есть? — Нет, сынок, это фантастика",
-   "summary": "У этих двоих полно общих дел и один общий знакомый — человек перед монитором.",
-   "link": "https://habr.com/ru/articles/1110526/?utm_campaign=1110526&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/05/ed/7a/05ed7a09ee545139f8b99635ce81d9cd.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T18:15:30+00:00",
-   "category": "other"
-  },
-  {
-   "id": "3e9a37054bc9",
-   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-   "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether…",
-   "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&strip=all&crop=20.043648851915%2C0%2C79.914576075467%2C100&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-24T18:15:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "cb0d7372f9a0",
-   "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-   "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-   "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/08/password-stealing-malware.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T18:02:59+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "d3a6c41efa8e",
-   "title": "Novartis CEO says AI will shave four years off drug development, not cure all disease",
-   "summary": "Novartis CEO Vas Narasimhan, who also sits on Anthropic's board, is pushing back on the cure-all promises from Anthropic CEO Amodei and DeepMind founder Hassabis.",
-   "link": "https://the-decoder.com/novartis-ceo-says-ai-will-shave-four-years-off-drug-development-not-cure-all-disease/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-24T18:01:55+00:00",
-   "category": "business"
-  },
-  {
-   "id": "07d721ca5d81",
-   "title": "OpenAI o1 co-creator Noam Brown urges promising students to drop out as AI enters a \"very steep rate of progress\"",
-   "summary": "OpenAI researcher Noam Brown is urging promising students to drop out, saying it's \"not a great time to sit on the sidelines.\" The o1 co-creator says AI is still in a \"centaur period\" and struggles with planning and…",
-   "link": "https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_driscoll.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-24T17:58:44+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9336a8c017b0",
-   "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-   "summary": "The reinstated Nvidia CEO acknowledged violating the company’s code of conduct and said he had made some “very serious personal mistakes.”",
-   "link": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
-   "image": "https://media.wired.com/photos/6b05ac8615bd092ec9b638cd/master/pass/GettyImages-2279157190.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-11-24T17:44:53+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "a56996675512",
-   "title": "Вышла браузерная игра No Humans Allowed, где нужно притворяться нейросетью в городке только для ИИ",
-   "summary": "В открытом доступе вышла браузерная игра под названием No Humans Allowed , где нужно притворяться нейросетью в городке только для ИИ.",
-   "link": "https://habr.com/ru/articles/1111924/?utm_campaign=1111924&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ef/a4/e8/efa4e893cef44d9d8dd79ce432e6e108.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T17:44:09+00:00",
-   "category": "other"
-  },
-  {
-   "id": "34b536284971",
-   "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "summary": "Most streaming music providers have opted to label AI-generated content on their platforms, and until now, Tidal was one of them. However, the company is about to take a harder stance.",
-   "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-24T17:34:34+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "ae4a15c5d6dd",
-   "title": "Восемь лет учился на врача, теперь пишу код и открываю магазины",
-   "summary": "Меня зовут Петр Воронин, я владелец трех магазинов Oh My Geek в Астрахани с выручкой 3–4 млн рублей в месяц. До недавнего времени в программировании я ничего не понимал.",
-   "link": "https://habr.com/ru/companies/moysklad/articles/1111920/?utm_campaign=1111920&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c1/7b/fe/c17bfe3b5f5246c2fe60d91513e22589.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-24T17:21:22+00:00",
-   "category": "business"
-  },
-  {
-   "id": "207e1d867056",
-   "title": "Сотрудники OpenAI и Anthropic испугались собственного ИИ — новейшие модели становятся слишком умны и опасны",
-   "summary": "Часть сотрудников OpenAI и Anthropic считает, что некоторые новейшие модели искусственного интеллекта могут оказаться слишком опасными для публичного выпуска.",
-   "link": "https://3dnews.ru/1151754",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/24/1151754/openai_anthropic_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-24T17:18:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c7d2da5c582f",
-   "title": "Tidal will start banning AI-generated music next month",
-   "summary": "Tidal is officially banning AI-generated music on December 9th.",
-   "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25319678/STK301_Tidal_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-24T17:17:09+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "eaadf2423721",
-   "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-   "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-   "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/11/MuseCharm.png?w=1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-24T17:00:00+00:00",
-   "category": "tools"
   }
  ]
 }
