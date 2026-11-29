@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:59:30.609048+00:00",
+ "updated": "2026-11-29T19:06:34.570047+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,13 +43,13 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 4
+   "count": 2
   },
   {
    "source": "Hugging Face",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 13
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "aa7b80da83aa",
+   "title": "Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря",
+   "summary": "Что меняется в работе команды, когда ИИ начинает писать код и собирать прототипы?",
+   "link": "https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d6/c9/1e/d6c91ebffa0f8a4c105a3a9b14c6abef.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T19:06:08+00:00",
+   "category": "other"
+  },
+  {
+   "id": "76bbde9da3e9",
+   "title": "Бан всего Google-аккаунта за ИИ-клиенты: где паника, а за что реально банят",
+   "summary": "По соцсетям разлетелся скрин с блокировкой всего Google-аккаунта и паническим советом срочно удалять T3 Code и консольный клиент agy.",
+   "link": "https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/27/b1/4f/27b14f77e584bac2e7aac92a321585e1.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T18:37:14+00:00",
+   "category": "other"
+  },
+  {
+   "id": "10e6878b4248",
+   "title": "Армия США объявила о плане создания центров обработки данных для искусственного интеллекта на военных базах",
+   "summary": "Военные готовы сдавать землю частным компаниям в долгосрочную аренду, но выдвинули обязательное условие: вычислительные комплексы должны получить собственные источники электроснабжения.",
+   "link": "https://www.ixbt.com/news/2026/11/29/armiia-ssa-obieiavila-o-plane-sozdaniia-centrov-obrabotki-dannyx-dlia-iskusstvennogo-intellekta-na-voennyx-bazax.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747908/media-35daceae0e640bfe27576fa76377c492928ab96124519172df8fea4fc43f44e8.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T18:07:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a85e5c44049f",
+   "title": "Слоп я создающий или креатив имею?",
+   "summary": "Ты попросил ИИ придумать идею приложения, разработать макет и написать код. Затем установил Anti-Slop Skill, чтобы приложение не выглядело как созданное ИИ. Наконец, попросил тот же ИИ оценить результат.",
+   "link": "https://habr.com/ru/articles/1112324/?utm_campaign=1112324&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b7/81/0c/b7810cc6a866008cb3b563700422d863.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T17:49:38+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "b6fb4ac03b89",
+   "title": "Ведущие криптографы мира создали группу реагирования на взломы криптосистем",
+   "summary": "Группа готовит первое заявление после предупреждения о крупных достижениях ИИ в криптоанализе 21 специалист по криптографии создали Cryptography Incident Review Group (CIRG) — независимую экспертную группу, которая…",
+   "link": "https://www.ixbt.com/news/2026/11/29/vedushhie-kriptografy-mira-sozdali-gruppu-reagirovaniia-na-vzlomy-kriptosistem.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747895/media-40c3a1f9462e21ccd488489ebd877898e942934217f10992a977d10d3dc3ecb0.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-29T17:39:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "8924d0f444b2",
+   "title": "ИИ-прогноз утреннего веса, неделя первая",
+   "summary": "Прошла первая неделя моего эксперимента с ИИ - мы с ним делаем угадайку моего веса. который я увижу завтра на весах. Пока всё вилами на воде - и времени мало прошло, так что рано судить, и точность пока не очень.",
+   "link": "https://habr.com/ru/articles/1113788/?utm_campaign=1113788&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/82/f9/3c82f960d96b02f6cff0331642ac4c1e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T17:14:04+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "daa22e6c21bf",
+   "title": "О границе технической возможности и моральной ответственности на примере NPC",
+   "summary": "Когда технологии позволяют делать всё — вопрос «что можно сделать» больше не стоит, стоит вопрос «что следует делать» — а это фундаментально философская, этическая проблема.",
+   "link": "https://habr.com/ru/articles/1113786/?utm_campaign=1113786&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/db/01/5c/db015c6d464b2d4e0e0c38e8581a5963.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-29T17:11:02+00:00",
+   "category": "other"
+  },
   {
    "id": "a697c9ace7bb",
    "title": "В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запрещено",
@@ -4430,83 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-25T08:13:48+00:00",
    "category": "research"
-  },
-  {
-   "id": "064cbb6f8d26",
-   "title": "Почему одинаковые вопросы к LLM дают разные ответы, и как с этим жить?",
-   "summary": "Ты отправляешь модели один и тот же вопрос два раза. В первый раз получаешь нормальный ответ.",
-   "link": "https://habr.com/ru/companies/timeweb/articles/1101040/?utm_campaign=1101040&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/12/b0/a7/12b0a7989b9fff77a295ca6f42216997.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T08:05:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "91d43d2a59ad",
-   "title": "Оптимизация инференса LLM: как работают технологии Speculative Decoding и PagedAttention",
-   "summary": "Когда LLM отвечает пользователю, текст обычно появляется постепенно. Модель выбирает следующий токен — например, слово, часть слова или знак препинания — и переходит к следующему.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1112066/?utm_campaign=1112066&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/10/d8/a3/10d8a3f8079b81a39806e84af6acdce3.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T08:00:46+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2864a85bd669",
-   "title": "Как сделать приложение для процесса, которого нет в коробке",
-   "summary": "Участников много, согласований много, времени уходит тоже много, а решение одно: сделать своё приложение под свои процессы. Делаем.",
-   "link": "https://habr.com/ru/companies/bitrix/articles/1111768/?utm_campaign=1111768&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1f/49/14/1f49141ef6b4fe0cfe73576e7037a860.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T08:00:46+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "ef1ea383cf77",
-   "title": "Из Claude Code в корпоративный контур: как устроены навыки в VK AI Space",
-   "summary": "Загрузить навык из Claude Code в корпоративного агента довольно просто.",
-   "link": "https://habr.com/ru/companies/vktech/articles/1111700/?utm_campaign=1111700&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/10/85/19/1085192e5bad25d735826895be0464fa.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T07:49:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1c6986bdd274",
-   "title": "Сам себе Edtech: как я попросил Claude научить меня работе с агентами на OpenCode и DeepSeek Harness… и научился оО",
-   "summary": "Пару недель назад я впервые доверил ИИ-агенту свой компьютер. Повод был вполне житейский. С марта я рисую картинки к статьям, своим и чужим, в том числе обложки для корпоративного блога на Хабре.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1111144/?utm_campaign=1111144&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a6/e8/73/a6e8738118f2b6474ef3bc4646dd74a7.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T07:10:42+00:00",
-   "category": "models"
-  },
-  {
-   "id": "fa3ea177f440",
-   "title": "Тайфун, Чеджу и 12 статей про ИИ‑агентов: отчёт с конференции KDD 2026",
-   "summary": "Всем привет! Меня зовут Александр Исаков, я руковожу группой разработки аналитических ИИ‑решений в Яндекс Лавке.",
-   "link": "https://habr.com/ru/companies/yandex/articles/1107752/?utm_campaign=1107752&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7c/3d/c4/7c3dc4359ffd1c67c6899e8ed461479d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T07:01:16+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0592b2a4c99b",
-   "title": "71 нейросеть в одной таблице: что из этого работает в России в конце 2026 года",
-   "summary": "Мы ведём справочник по 71 нейросети: чаты, картинки, видео, голос, помощники для кода, агенты. По каждой отмечаем две вещи: открывается ли сервис с российского адреса и можно ли заплатить ему российской картой.",
-   "link": "https://habr.com/ru/articles/1111492/?utm_campaign=1111492&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/af/81/a7/af81a7e659c8af51005a0ab8a5e9968b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T07:00:40+00:00",
-   "category": "tools"
   }
  ]
 }
