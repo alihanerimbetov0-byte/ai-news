@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:59:47.932470+00:00",
+ "updated": "2026-11-29T22:58:25.486327+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "source": "Ars Technica",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "9966bf7589fb",
+   "title": "Nvidia обязала неооблака раскрывать списки клиентов перед покупкой ИИ-ускорителей",
+   "summary": "Компания Nvidia начала требовать от неооблаков раскрывать списки своих клиентов и указывать, сколько именно им необходимо специализированных ИИ-ускорителей.",
+   "link": "https://3dnews.ru/1151950",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151950/nvidia_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-29T22:50:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "0b6cb0cd4cba",
+   "title": "Anthropic отрицает, что Claude саботирует чужие исследования в сфере ИИ",
+   "summary": "Несколько пользователей соцсети X обвинили ИИ-модель Anthropic Claude в том, что она намеренно некачественно выполняет задачи по программированию, связанные с разработкой ИИ.",
+   "link": "https://3dnews.ru/1151948",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/29/1151948/689.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-29T22:49:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "cc89761acfdc",
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-29T21:54:57+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "5e8e56494bfe",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-11-29T21:43:48+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "bffeba8e8f5b",
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-29T21:29:31+00:00",
+   "category": "other"
+  },
   {
    "id": "609af8f4c2e8",
    "title": "Вайб-кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки",
@@ -4452,61 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-25T09:57:17+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "b6aaf626b318",
-   "title": "Робот-пылесос Roborock Saros 20 Flow с ИИ и станцией самоочистки — эффективное решение реальных бытовых задач",
-   "summary": "Робот-пылесос Roborock Saros 20 Flow с поддержкой ИИ сделает процесс уборки по-настоящему комфортным, обеспечив при этом высокое качество очистки без «слепых» зон.",
-   "link": "https://3dnews.ru/1151411",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/17/1151411/1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-25T09:47:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7693bcfd7371",
-   "title": "Агент убил сам себя, кавычка сломала дашборд, а мы потеряли первую версию: как мы делали мигратор BI-отчетов Morphism AI",
-   "summary": "Однажды один из наших агентов-разработчиков запустил команду pkill -f и убил сам себя. Команда нашла среди подходящих процессов оболочку, в которой он работал, и завершила ее вместе с собой.",
-   "link": "https://habr.com/ru/companies/glowbyte/articles/1112128/?utm_campaign=1112128&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4c/e4/07/4ce40799b55b7e9812ae530c0d659a7d.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T09:14:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "cc33ad15b8b8",
-   "title": "Под видом соцсети: как Android-троян RatHat использует Gemini на заражённом смартфоне",
-   "summary": "Приложение обещало доступ к новой соцсети, но вместо регистрации предлагало изменить настройки телефона.",
-   "link": "https://habr.com/ru/companies/speshu_ai/articles/1112124/?utm_campaign=1112124&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7e/b6/07/7eb607598cb06aa3006fd899f7d25968.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T09:10:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "464350d44ba2",
-   "title": "Купить, доработать или создать с ИИ: как эффективнее распределить ИТ-бюджет в 2027 году",
-   "summary": "Бизнесу всегда нужна новая функциональность — желательно быстрее и без лишних затрат. Но с развитием ИИ привычные правила выбора ПО меняются.",
-   "link": "https://habr.com/ru/companies/korus_consulting/articles/1112122/?utm_campaign=1112122&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a5/aa/8a/a5aa8a1c17a1a593e37b172b969b8136.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T09:04:21+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "39d67b49a104",
-   "title": "Tidal будет удалять музыку, целиком сгенерированную ИИ",
-   "summary": "С 9 декабря 2026 года стриминговый сервис Tidal начнёт удалять музыку, которую целиком сгенерировали при помощи инструментов искусственного интеллекта.",
-   "link": "https://habr.com/ru/articles/1112120/?utm_campaign=1112120&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/55/7b/f7/557bf7f9e51656936c80d1ebcd6febd9.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T09:03:26+00:00",
-   "category": "tools"
   }
  ]
 }
