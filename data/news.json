@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:21:01.550238+00:00",
+ "updated": "2026-11-30T17:16:10.856625+00:00",
  "categories": [
   {
    "id": "models",
@@ -59,7 +59,7 @@
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "OpenAI",
@@ -108,6 +108,160 @@
   }
  ],
  "items": [
+  {
+   "id": "c924a0fa8aab",
+   "title": "Как подружить Gemini, Codex и Claude в одном проекте без MCP и слива лимитов",
+   "summary": "Я давно перестал искать одну нейросеть под всю разработку: Gemini 4 Neon понимает с полуслова, но слаб во фронтенде, GPT крепко пишет бэкенд и ловит баги, а Claude Opus 5.5 тянет сложный UI, но быстро упирается в…",
+   "link": "https://habr.com/ru/articles/1114188/?utm_campaign=1114188&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4e/ed/98/4eed98b58dffdac910ef72a8f8e4c252.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T17:11:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f9dae32f42f3",
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-30T17:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "92f5c5934749",
+   "title": "Google backtracks on controversial AI training policy",
+   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-30T16:44:41+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "707585796694",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here .",
+   "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-11-30T16:40:30+00:00",
+   "category": "other"
+  },
+  {
+   "id": "6205472efc93",
+   "title": "Kodacode 2.0: новый интерфейс, плагины и маркетплейс навыков",
+   "summary": "Что будет, если переделать приложение почти целиком? Вот мы задумались, попробовали и у нас получился Kodacode 2.0: новый интерфейс Desktop, плагины и маркетплейс навыков в CLI. Рассказываем обо всём по порядку.",
+   "link": "https://habr.com/ru/companies/koda/articles/1114174/?utm_campaign=1114174&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c0/07/75/c0077583d047c6c05a5dfc4ee82475e3.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T16:40:13+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "ab1f7d55d134",
+   "title": "Amazon представила набор из трёх офисных приложений, чтобы составить конкуренцию Microsoft и Google",
+   "summary": "Amazon добавила в свою платформу на базе искусственного интеллекта для работы AWS Quick три офисных приложения, чтобы составить конкуренцию Microsoft 365 и Google Workspace.",
+   "link": "https://habr.com/ru/articles/1114170/?utm_campaign=1114170&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b7/fc/82/b7fc82642d748ec8f71f3067ff3e4b40.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T16:18:45+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "4dbb5820bd85",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "summary": "",
+   "link": "https://huggingface.co/blog/allenai/olmicro",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-11-30T16:17:39+00:00",
+   "category": "models"
+  },
+  {
+   "id": "bed6adc593b1",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-30T16:15:45+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "8f244196350f",
+   "title": "Заблокировали Claude? Переносим Claude Code на модели ChatGPT по подписке",
+   "summary": "Если аккаунт Claude заблокировали, от Claude Code можно не отказываться. Сессии, CLAUDE.md , память, MCP-серверы и хуки хранятся на вашем диске, а модель — это сменный бэкенд.",
+   "link": "https://habr.com/ru/articles/1114168/?utm_campaign=1114168&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f3/fa/3b/f3fa3b0986212e883e94865e0fcb149e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T16:13:31+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5a32514d4858",
+   "title": "OpenAI-совместимый API: что проверить кроме base_url",
+   "summary": "Итак, вы когда-то нашли альтернативу официальным API — OpenAI-совместимые шлюзы, агрегаторы, vLLM и так далее. В коде надо изменить всего лишь две строки — base_url и api_key. Все остальное совпадает.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1114166/?utm_campaign=1114166&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cc/10/60/cc10604a22f9e6d4b17efecfb9f1ad25.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T16:04:31+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "f835f19ea21a",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-30T15:59:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "321d03680cf8",
+   "title": "Расправь его, если сможешь: нормализация изображений документов",
+   "summary": "Карманы водителей и дверц, бардачки и солнцезащитные козырьки, не до конца отмытые натруженные руки водителей и экспедиторов, неудачные приземления в лужи и придорожный снег – всё это оставляет неизгладимые следы на…",
+   "link": "https://habr.com/ru/companies/smartengines/articles/1114162/?utm_campaign=1114162&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2d/60/7c/2d607ca194b5276eb7ee4225ceaa276b.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T15:56:48+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5ef5a78ad390",
+   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+   "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/06/tmsc-getty-ransomware-lockbit.jpg?resize=1200,863",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-30T15:45:19+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "6d6b09b69114",
+   "title": "Создана экспертная группа криптографов для реагирования на возможные взломы криптосистем",
+   "summary": "Ведущие исследователи в области криптографии создали Cryptography Incident Review Group (CIRG) для реагирования на возможные взломы криптосистем.",
+   "link": "https://habr.com/ru/articles/1114148/?utm_campaign=1114148&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/fa/01/25/fa0125dafde8bb927c136e9dff917ded.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T15:40:25+00:00",
+   "category": "research"
+  },
   {
    "id": "e2831faba8cd",
    "title": "Почему ИИ ошибается в KPI‑отчетах: как проверить происхождение каждого показателя с помощью Python",
@@ -4353,160 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-26T07:00:21+00:00",
    "category": "tools"
-  },
-  {
-   "id": "d4678246b4f5",
-   "title": "Человечество как промежуточный этап эволюции разума",
-   "summary": "Человечество - единственная известная нам форма жизни, которая способна осознанно выбирать направление собственного развития, и из этого следует совершенно естественный вопрос - а куда мы вообще направляемся?",
-   "link": "https://habr.com/ru/articles/1112520/?utm_campaign=1112520&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/22/9b/4f/229b4f77b51b4030f89b2399194c8f61.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T06:54:02+00:00",
-   "category": "other"
-  },
-  {
-   "id": "007cf7f472b1",
-   "title": "IT-глава Минфина США сделал клон Civilization и закрывает в issue офтопик-жалобы граждан на ситуацию с ИБ в ведомстве",
-   "summary": "Руководитель по IT Минфина США Сэм Коркос уже некоторое время с помощью ИИ создаёт клон Civilization под названием Legatum ( GitHub , сайт проекта ).",
-   "link": "https://habr.com/ru/articles/1112518/?utm_campaign=1112518&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4e/d6/4a/4ed64aeca209271936fe14565e90ed55.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T06:50:21+00:00",
-   "category": "other"
-  },
-  {
-   "id": "bddef7089d5d",
-   "title": "OpenAI «по ошибке» дали в подписке больше лимитов на модели Астру и Sol 6.2",
-   "summary": "Не успел я порадоваться лимитам на новую Астру и Sol-6.2, как OpenAI признались, что они просто по ошибке списывали со всех меньше. И теперь они будут расходоваться на 40% быстрее.",
-   "link": "https://habr.com/ru/articles/1112514/?utm_campaign=1112514&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4c/78/75/4c7875e9edef8c8bb877d3958ddf4022.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T06:43:31+00:00",
-   "category": "models"
-  },
-  {
-   "id": "fe396438ea6d",
-   "title": "Что будет, если нейросети правда научились взламывать RSA",
-   "summary": "В соцсетях последние дни обсуждают слух, от которого впору бежать к банкомату и прятать наличные в трёхлитровую банку.",
-   "link": "https://habr.com/ru/articles/1112512/?utm_campaign=1112512&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3b/1e/83/3b1e83d2136c33b41c7df40582cc9efa.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T06:24:45+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c4da6f700455",
-   "title": "Акции Anthropic упали ниже цены IPO, потеряв почти 12% за день",
-   "summary": "Бумаги разработчика Claude опустились до $76 при цене размещения $83 Во вторник акции Anthropic опускались до $76, потеряв почти 12% относительно закрытия предыдущей торговой сессии.",
-   "link": "https://www.ixbt.com/news/2026/11/26/akcii-anthropic-upali-nize-ceny-ipo-poteriav-pocti-12-za-den.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746491/media-1ec0e52a7c47c5b59496590469caa65df046529d4fb08d43ee3c92b882de92c6.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-26T05:49:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c8a799dc0662",
-   "title": "Nvidia может потерять высший кредитный рейтинг",
-   "summary": "S&P Global Ratings усомнилось в качестве управления крупнейшим производителем ИИ-ускорителей и предупредило о рисках чрезмерной зависимости компании от её Дженсена Хуанга S&P Global Ratings — одно из трёх крупнейших…",
-   "link": "https://www.ixbt.com/news/2026/11/26/nvidia-mozet-poteriat-vyssii-kreditnyi-reiting.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746489/media-6ee16a4cb4ef5c18fade284872e1652eec4ef6da7e064addc241fa32a7ae59ef.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-26T05:42:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ae984d13a67f",
-   "title": "Дмитрий Менделеев делает pull request в репозиторий Школы Синтеза",
-   "summary": "Пару месяцев назад преподаватель МЭИ Михаил Графов в телеграме высказал пожелание, чтобы студенты Школы Синтеза Цифровых Схем могли бы редактировать дома код своих вариантов упражнений из репозитория BGM…",
-   "link": "https://habr.com/ru/articles/1112506/?utm_campaign=1112506&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a5/e6/57/a5e657997ca50ac835da8f6dc08a0c1c.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T05:31:34+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6e0517b27c64",
-   "title": "Что такое сознание, часть 2: абстрактное мышление, язык, спатиальность",
-   "summary": "Первая часть этого материала была посвящена элементарному логическому разбору биологических оснований феномена сознания (что у человека оно есть, у животных его нет, а у «ИИ» и даже ИИ его быть не может) и, мельком,…",
-   "link": "https://habr.com/ru/companies/ddosguard/articles/1112316/?utm_campaign=1112316&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cc/b7/1b/ccb71b6623391e513ac361ebd9c06cdc.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T05:20:45+00:00",
-   "category": "other"
-  },
-  {
-   "id": "530777859acc",
-   "title": "Искусственный интеллект в работе: 26 открытых уроков",
-   "summary": "Как перейти от экспериментов с LLM к полноценным AI‑решениям, готовым к работе в реальных проектах?",
-   "link": "https://habr.com/ru/companies/otus/articles/1111806/?utm_campaign=1111806&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/41/c2/72/41c272233bf31f2ec73cff5e60b00199.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T05:05:44+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d3aa48daa62d",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "summary": "",
-   "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-11-26T05:05:36+00:00",
-   "category": "other"
-  },
-  {
-   "id": "63cfdbdd4fcb",
-   "title": "Бесплатный AI-агент из обычного браузерного чата: как я устал от счетов за токены и правок, ломающих проект",
-   "summary": "Большинство разработчиков уже давно используют нейросети через обычный браузер: Gemini (в том числе через Google AI Studio), Claude, ChatGPT, DeepSeek, Qwen.",
-   "link": "https://habr.com/ru/articles/1112488/?utm_campaign=1112488&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/18/e5/4e/18e54ed610bc64a187bc6cb29a010873.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T01:58:50+00:00",
-   "category": "models"
-  },
-  {
-   "id": "846cc8e368f5",
-   "title": "Запрещай, запрещай, а остальное всё — дребедень. Песня о безопаснике Бобби и нейросетях",
-   "summary": "Помнишь «Остров сокровищ» 1986 года? Посреди мультфильма вдруг выходит хор, и под фортепиано рассказывают историю мальчика Бобби. «С рождения Бобби пай-мальчиком был.",
-   "link": "https://habr.com/ru/articles/1112482/?utm_campaign=1112482&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b0/2b/e3/b02be31d564440cf28afb36d575cd112.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T00:02:41+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c01600d41603",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "summary": "",
-   "link": "https://huggingface.co/blog/training-swarms",
-   "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-11-26T00:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "707319c903aa",
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-   "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-25T22:44:32+00:00",
-   "category": "hardware"
   }
  ]
 }
