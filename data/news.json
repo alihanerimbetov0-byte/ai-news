@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:20:51.078886+00:00",
+ "updated": "2026-11-30T13:34:29.845695+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "Ars Technica",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -59,7 +59,7 @@
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "OpenAI",
@@ -108,6 +108,204 @@
   }
  ],
  "items": [
+  {
+   "id": "706c956c47f0",
+   "title": "Анатомия рассуждающих моделей и RLVR для чайников",
+   "summary": "Можно много спорить о различиях мышления человека и нейросети. Модель думает последовательностью токенов, каждый раз предсказывая, какой токен лучше ляжет в общий ряд.",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1113328/?utm_campaign=1113328&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5f/a2/a9/5fa2a9153f8ab21efb170f84df9dd1f9.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T13:16:47+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b497ed89e6c3",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-11-30T13:14:30+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "53fe903d7858",
+   "title": "Как развернуть навайбкоженный проект на сервере и не уронить продакшен",
+   "summary": "Собрать рабочий проект с помощью ИИ-агента сегодня можно за пару вечеров. После завершения работы хочется сразу отправить другу ссылку с гордой подписью «зацени, что я тут собрал» .",
+   "link": "https://habr.com/ru/companies/timeweb/articles/1109108/?utm_campaign=1109108&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c5/a3/bc/c5a3bc4b507d0ff00489ed5521b6e101.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T13:05:46+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "6002031d3643",
+   "title": "Нейросеть — новое ГДЗ? Как учиться с ИИ, а не списывать у него",
+   "summary": "Всем привет! Я Марченко Елена. Я окончила ВУЗ по IT специальности и осталась там преподавать. Сейчас я мама, и за последние шесть лет с головой окунулась в жизнь детских садов.",
+   "link": "https://habr.com/ru/companies/beeline_tech/articles/1113946/?utm_campaign=1113946&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1113946/db85fe6bf39537d8fe13e27ea7642c20/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T13:02:36+00:00",
+   "category": "other"
+  },
+  {
+   "id": "4cee7fa859f7",
+   "title": "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
+   "summary": "Я занял второе место в Large Text Compression Benchmark (на момент подачи результата 7 сентября 2026 года). Этот бенчмарк проводится уже более 20 лет.",
+   "link": "https://habr.com/ru/companies/ruvds/articles/1112868/?utm_campaign=1112868&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/31/64/d2/3164d28c34ad5bf33ae378812908002f.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T13:01:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "08654c12bf15",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf.",
+   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-11-30T13:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8289a627ec0b",
+   "title": "Как ИИ-агенты создают проблемы, и почему это иногда весело",
+   "summary": "Привет, Хабр! И снова третье тридцатое ноября, а значит — международный день защиты информации.",
+   "link": "https://habr.com/ru/companies/infowatch/articles/1114072/?utm_campaign=1114072&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b7/71/62/b77162f775a5fe4dbed6c4f04860da39.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T12:53:02+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "7e23a2b782dc",
+   "title": "AI-агент отлаживает STM32 сам: отдаём отладчик VS Code в руки Claude через MCP",
+   "summary": "Вы замечали, что AI-ассистенты уже неплохо пишут код, но как только дело доходит до железа - беспомощны?",
+   "link": "https://habr.com/ru/articles/1114064/?utm_campaign=1114064&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/65/0f/5b/650f5b43c6977de07b927fc948623dd5.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T12:38:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c14d35e03706",
+   "title": "«Нанософт» выпускает вторую часть открытого BIM-стандарта: функциональная модель процессов и готовность к работе с ИИ",
+   "summary": "Компания «Нанософт», ведущий российский разработчик инженерного программного обеспечения и ТИМ-решений, объявила о выходе второй части открытого BIM-стандарта.",
+   "link": "https://habr.com/ru/companies/nanosoft/articles/1114062/?utm_campaign=1114062&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5d/62/80/5d6280e6c1bf36efe651c52e1acd7638.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T12:35:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8c8821bd1a70",
+   "title": "Как разработчики 1С выбирали модели для работы с ИИ-агентами",
+   "summary": "Grok 4.7, GPT-6.1 Sol, Claude Opus 5.5 или локальная модель? На первом потоке Инфостарта разработчики 1С подбирали модель под конкретную задачу и проверяли результат в базе.",
+   "link": "https://habr.com/ru/companies/infostart/articles/1114058/?utm_campaign=1114058&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a0/07/f6/a007f692349321533356323dea3fc77e.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T12:32:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6604cca3a757",
+   "title": "Готовы ли китайские GPU к промышленному инференсу LLM? Испытываем четыре альтернативные платформы",
+   "summary": "Альтернативные GPU для замены привычных ускорителей NVIDIA привлекают все больше внимания.",
+   "link": "https://habr.com/ru/companies/yadro/articles/1113938/?utm_campaign=1113938&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/19/57/2e/19572e72093b0c546c2231fa4f7abdee.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T12:29:57+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f6222e88c2bf",
+   "title": "Security AI Talks: 18 декабря приглашаем на митап про LLM в AppSec",
+   "summary": "Языковые модели всё активнее применяют в безопасной разработке, и пора разобраться, где они действительно помогают, а где пока только создают лишнюю работу.",
+   "link": "https://habr.com/ru/companies/avito/articles/1114052/?utm_campaign=1114052&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f2/0b/77/f20b77a78cdfd660feb6cee1eafa3fc7.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T12:07:11+00:00",
+   "category": "models"
+  },
+  {
+   "id": "67c65b2e332a",
+   "title": "Нейросеть не знает, что у вас горит. Зачем проектному офису PPM-система, если есть ИИ",
+   "summary": "Представьте: шестьдесят проектов, десятки отчётов и три версии одной Excel-таблицы. К понедельничному комитету надо собрать актуальную картину портфеля. Казалось бы, чего проще?",
+   "link": "https://habr.com/ru/companies/lukit_ru/articles/1112672/?utm_campaign=1112672&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cc/ff/40/ccff409947139fa1ec358f2e5f1663f9.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T11:48:31+00:00",
+   "category": "other"
+  },
+  {
+   "id": "28e72ca2b986",
+   "title": "[Перевод] Теория разбитых окон: как ИИ‑агенты ускоряют деградацию кодовой базы",
+   "summary": "ИИ‑агенты позволяют выпускать код в разы быстрее, но вместе с производительностью растёт и технический долг.",
+   "link": "https://habr.com/ru/companies/otus/articles/1110888/?utm_campaign=1110888&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d3/e5/92/d3e592c15db7d26a1c7f9e843c930f18.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T11:40:39+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "192b3f055561",
+   "title": "OpenAI подала встречный иск против Apple, обвинив в краже коммерческих тайн и давлении на поставщиков оборудования",
+   "summary": "OpenAI предъявила встречный иск к Apple, обвинив производителя iPhone в незаконном использовании коммерческих тайн и давлении на поставщиков оборудования.",
+   "link": "https://habr.com/ru/articles/1114036/?utm_campaign=1114036&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e4/67/4e/e4674e4e75a10e19837c8b4af34fa270.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T11:39:30+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "9975ecc17fe2",
+   "title": "В OpenAI рассказали об условиях найма сотрудников",
+   "summary": "В Business Insider пообщались с сотрудниками инженерных и продуктовых команд OpenAI.",
+   "link": "https://habr.com/ru/articles/1114024/?utm_campaign=1114024&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/fd/fc/f7/fdfcf771cf2630224b26ead5c19b6b2c.JPG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T11:37:38+00:00",
+   "category": "other"
+  },
+  {
+   "id": "733a321abd94",
+   "title": "ИИ‑агенты, SEO, GEO, AEO, LLM и инференс — новые книги в предзаказе",
+   "summary": "Привет, Хаброжители! ИИ-агент уже умеет выполнять задачи, но как сделать его работу предсказуемой? LLM отвечает на запросы, но как снизить задержки и стоимость инференса, когда нагрузка растет?",
+   "link": "https://habr.com/ru/companies/piter/articles/1113344/?utm_campaign=1113344&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/19/77/1b/19771b493ed6077763a51b5e89d3b6f5.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T11:25:33+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f86ec9c8cd3c",
+   "title": "Жизнь после IT, или конец 2026 года",
+   "summary": "ПРИЛЮДИЯ Человеческая история — это история приспособления. Мы никогда не были хозяевами мира, в котором живем. Стихии, климат и катастрофы всегда могли перечеркнуть всё, что человек строил десятилетиями.",
+   "link": "https://habr.com/ru/articles/1114018/?utm_campaign=1114018&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/48/ec/d2/48ecd27f79138b1476fc644e0a39756f.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T11:24:01+00:00",
+   "category": "other"
+  },
   {
    "id": "3032eb2f1af8",
    "title": "Edge AI in wonderland",
@@ -4309,204 +4507,6 @@
    "lang": "en",
    "date": "2026-11-25T18:22:02+00:00",
    "category": "models"
-  },
-  {
-   "id": "4f0b7bfbd5a5",
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-   "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2237660127.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-25T18:11:46+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "38988953e46b",
-   "title": "Запущен проект по коллективной расшифровке манускрипта Войнича при помощи ИИ‑агентов",
-   "summary": "Пользователь github Ayan Bandyopadhyay запустил проект Voynich Swarm и специальный сайт для этого проекта. Он посвящён эксперименту по организации коллективного научного исследования с помощью роя ИИ‑агентов.",
-   "link": "https://habr.com/ru/articles/1112398/?utm_campaign=1112398&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ec/a4/a0/eca4a0ed0a4b5ce5615c57208cb1f354.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T18:10:40+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "3c8ad07639e9",
-   "title": "Один сотрудник вместо четырех. Как ИИ помог готовить КП за 5 минут",
-   "summary": "Представим альтернативную версию «Железного человека». Тони Старк вместо оружия начал выпускать полимерпесчаные люки. В отделе продаж остался только Сергей. – Джарвис, автоматизируй отдел продаж. – С чего начнем, сэр?",
-   "link": "https://habr.com/ru/articles/1112394/?utm_campaign=1112394&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/25/82/f5/2582f54887ded42ecf1c0b617ea0a0e0.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T18:03:27+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6359c2ce0900",
-   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
-   "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/gettyimages-2269580650.jpg?quality=90&strip=all&crop=0%2C10.756615395926%2C100%2C78.486769208148&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-25T17:44:51+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "16ddaf7683c8",
-   "title": "State AGs fight Character AI’s plan to auction off users’ private chats",
-   "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-   "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/06/Character-Calls-Image-feat.jpg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-25T17:35:58+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "d6d6084d387b",
-   "title": "Как использовать рейтинг брендов в ChatGPT для продвижения в Рунете и что проверять на своих запросах",
-   "summary": "Продвижение сайта в Рунете нельзя строить только на месте бренда в рейтинге ChatGPT: оно не объясняет причину упоминаний. Рейтинг Ahrefs даёт гипотезы, которые нужно проверять на вопросах своей аудитории.",
-   "link": "https://habr.com/ru/articles/1112382/?utm_campaign=1112382&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d3/43/3d/d3433dd7bdb1e1cb00e8b5033473c063.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T17:15:25+00:00",
-   "category": "other"
-  },
-  {
-   "id": "148a75b422c2",
-   "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-   "summary": "Drone attacks on data centers.",
-   "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-25T16:47:14+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "dc8fa3c5c439",
-   "title": "Amazon and Meta are in talks to end the block on Meta's AI shopping agent Muse in Amazon's online store.",
-   "summary": "Amazon and Meta are in talks to bring back Muse, Meta's AI shopping agent that Amazon kicked off its platform in September. The two sides are stuck on ad revenue and who gets to control search results.",
-   "link": "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-25T16:44:37+00:00",
-   "category": "business"
-  },
-  {
-   "id": "d3e408e77b60",
-   "title": "Как создатель Minecraft стал вайбкодером (и почему не стоит над ним смеяться)",
-   "summary": "Если взять два поста Маркуса «Notch» Перссона в социальной сети X с разницей в четыре месяца, получится идеальный мем о шизофрении современной IT-индустрии. 14 июля 2026 года.",
-   "link": "https://habr.com/ru/articles/1112364/?utm_campaign=1112364&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7c/fa/08/7cfa0862e85116ea2711d3f45d58a918.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T16:20:26+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ad76b5fa16ff",
-   "title": "ИИ уничтожит слабый бизнес — кто попадёт под раздачу? И что будет дальше?",
-   "summary": "Недавно состоялась пленарная дискуссия «Новая экономика доверия: ИИ, платформы и человекоцентричность на финансовом рынке» в рамках Четвёртой конференции Банка России «Фокус на клиента».",
-   "link": "https://habr.com/ru/articles/1112360/?utm_campaign=1112360&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/0a/42/c2/0a42c27fdf65a6fd522977c126b81fd6.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T16:08:40+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6b1c4ab3d056",
-   "title": "Nothing offers a full look at its AI earbuds and charging case",
-   "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release.",
-   "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-25T16:00:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b47f021e12d7",
-   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-   "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt.",
-   "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Anita-Verma-Lallian-2.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-25T15:41:43+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "cbe48fd90b4f",
-   "title": "Навык для работы с 1С накладываем на Qwen3.8-27B и получаем отличный результат",
-   "summary": "Под моей прошлой статьёй про навыки для LLM завязался разговор в комментариях.",
-   "link": "https://habr.com/ru/articles/1112346/?utm_campaign=1112346&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cd/b4/ef/cdb4ef0a0b6656edbb8a6d1de76720e1.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-25T15:19:22+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0987b114d816",
-   "title": "Акции бигтехов продолжили падение — эйфория сменилась осознанием того, что «внимание к экосистеме ИИ усилится»",
-   "summary": "Последние дни инвесторы начали избавляться от акций компаний, которые ранее были главными бенефициарами бума в сфере ИИ.",
-   "link": "https://3dnews.ru/1151801",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/25/1151801/stock-market-2-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-25T15:15:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "03aab080bd2f",
-   "title": "Каждый третий пост про цифровой апокалипсис в интернете написали ИИ‑боты",
-   "summary": "За последнюю неделю боты способствовали распространению теорий заговора о волне крупных сбоев в работе технологических компаний, пишет Axios.",
-   "link": "https://habr.com/ru/articles/1112338/?utm_campaign=1112338&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3b/54/54/3b5454a783fa7a2d86451fee9b893d28.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T15:04:02+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f062868cd4f9",
-   "title": "Оживляем картинки: тест аватаров от Kandinsky, Wan, InfiniteTalk и FantasyTalking",
-   "summary": "Одно изображение, одна русская реплика и пять секунд видео. Задача — оживить картинку так, чтобы персонаж произнес заранее озвученную мной реплику.",
-   "link": "https://habr.com/ru/articles/1112328/?utm_campaign=1112328&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/72/74/a8/7274a82a9cc8ec2b3200f7450fd0c178.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-25T14:52:29+00:00",
-   "category": "other"
-  },
-  {
-   "id": "441eb9937a38",
-   "title": "[Перевод] Где исполняется ваш ИИ‑агент?",
-   "summary": "Илья Кучмин, автор курса « Разработка ПО с AI‑агентами » поднимает мысль, о которой в повседневной жизни сложно задуматься: А где на самом деле выполняется код, который пишет ваш агент?",
-   "link": "https://habr.com/ru/companies/spring_aio/articles/1112322/?utm_campaign=1112322&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a0/c3/98/a0c3986a816126bef0334686378583a6.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-25T14:35:19+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "83314d6a53e1",
-   "title": "Разработка в эпоху ИИ: часть 1",
-   "summary": "Разработку без ИИ уже представить сложно. Он помогает быстрее проверять идеи, разбираться в незнакомом коде и справляться с рутиной: от написания тестов до подготовки документации.",
-   "link": "https://habr.com/ru/companies/naumen/articles/1112318/?utm_campaign=1112318&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/21/4e/03/214e03f92566be7ce1e27df39a6dab9e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T14:30:40+00:00",
-   "category": "other"
   }
  ]
 }
