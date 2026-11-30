@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:39:55.539714+00:00",
+ "updated": "2026-11-30T11:20:51.078886+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "Ars Technica",
@@ -54,17 +54,17 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "source": "TechCrunch",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "3032eb2f1af8",
+   "title": "Edge AI in wonderland",
+   "summary": "",
+   "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-11-30T11:16:32+00:00",
+   "category": "other"
+  },
+  {
+   "id": "8c165d57365a",
+   "title": "Большая сила — большая ответственность: чему нас научил Ray Serve. Часть 2",
+   "summary": "Привет, Хабр! На связи ТМ. ТЕХ — техническая команда компании «Платформа Третье Мнение». Здесь рассказываем о технической стороне разработки медицинского ИИ.",
+   "link": "https://habr.com/ru/companies/3opinion/articles/1113900/?utm_campaign=1113900&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c6/21/a2/c621a22608a0c23795da57c7ea440d8b.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T11:07:55+00:00",
+   "category": "other"
+  },
+  {
+   "id": "9af2962087d9",
+   "title": "Сначала Anthropic, теперь Google? Получил письмо об отмене подписки AI Pro",
+   "summary": "Обещанные 18 месяцев за 100 ₽ превратились в 6. На форумах Google появляются сообщения о других отменах, даже от тех, у кого были активны номер и тариф Jio.",
+   "link": "https://habr.com/ru/articles/1114016/?utm_campaign=1114016&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/54/68/07/54680738a5250f61f69dc02a3b0d485a.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T10:58:24+00:00",
+   "category": "other"
+  },
+  {
+   "id": "9334af6943b8",
+   "title": "Художники покидают Facebook** и Instagram** из‑за опасений, что ИИ украдёт их работы",
+   "summary": "Независимые художники и иллюстраторы покидают социальные сети Facebook** и Instagram** из‑за распространения сгенерированного искусственным интеллектом контента и политики Meta* в отношении нейросетей.",
+   "link": "https://habr.com/ru/articles/1114004/?utm_campaign=1114004&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a4/cd/9c/a4cd9c43c9237362f524de63b31d9d6d.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T10:41:26+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d4e72f4b3ed0",
+   "title": "Исследователи разработали зубной датчик для распознавания беззвучной речи",
+   "summary": "Исследователи из лаборатории Sensing, Interaction & Perception Lab (SIPLAB) разработали устройство InvisiSpeech, распознающее слова, которые человек произносит «про себя» — беззвучно, но с естественной артикуляцией.",
+   "link": "https://habr.com/ru/articles/1114000/?utm_campaign=1114000&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/55/61/82/5561822037e7f165643dd79041bbdca2.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T10:37:16+00:00",
+   "category": "research"
+  },
+  {
+   "id": "e188cfb58aab",
+   "title": "Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod",
+   "summary": "В ноябре n8n Labs представила новый продукт — персонального ИИ-агента Nod. В документации к приложению указано, что Nod может взаимодействовать с платформой n8n ( что такое n8n и как с ним работать ).",
+   "link": "https://habr.com/ru/companies/bothub/articles/1112778/?utm_campaign=1112778&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ef/b0/31/efb0318a37d77331f6412cae4629df61.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T10:25:57+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "90e28ea262a9",
+   "title": "Что останется автору, когда первый черновик пишет ИИ?",
+   "summary": "Редакция присылает автору черновик от модели и просит «только сверить цифры и причесать». Редактору надо понять, дешевле ли так выпускать тексты.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1113980/?utm_campaign=1113980&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d7/31/ef/d731ef8d12d84c403e44d3b0b68af8a8.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T10:10:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "764b97b04e88",
+   "title": "AI learns from us. How can we learn from AI?",
+   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science.",
+   "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-11-30T10:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "58ea3ac4e24f",
+   "title": "ИИ-агент запушил в прод, пока у человека шло собеседование",
+   "summary": "22 октября, начало девятого утра. Я попиваю чаек и краем глаза смотрю, как агент докатывает мелкую правку в бэкенд.",
+   "link": "https://habr.com/ru/articles/1113966/?utm_campaign=1113966&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7b/62/e4/7b62e42fa599305b72e6ddae070cb9d2.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T09:51:48+00:00",
+   "category": "tools"
+  },
   {
    "id": "3d42cb8bbd2e",
    "title": "Claude, KYC и рынок аккаунтов: готовим большое коллективное исследование",
@@ -4408,105 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-25T14:30:40+00:00",
    "category": "other"
-  },
-  {
-   "id": "d49c5b30cc63",
-   "title": "Вышла модель Ternary Bonsai 2.5 в которой сжали 27-миллиардов параметров в 5,9 ГБ VRAM",
-   "summary": "Тяжелые модели для кода всегда упирались в дефицит видеопамяти. Чтобы работать, им нужны десятки гигабайт VRAM и желательно без сжатия.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1112284/?utm_campaign=1112284&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b3/d0/f5/b3d0f5c479f96abbd413dc1c80401ae6.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-25T14:16:24+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e1845ee0b548",
-   "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-   "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune.",
-   "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB394_MUSE_AI_CVIRGINIA_D.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-25T14:12:33+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "61cb6e1f95ec",
-   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-   "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-   "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-25T14:10:18+00:00",
-   "category": "business"
-  },
-  {
-   "id": "882ede7d2356",
-   "title": "Мир есть текст. Почему LLM попали прямо в операционную систему цивилизации",
-   "summary": "В дискуссиях об искусственном интеллекте мы спорим о том, понимает ли машина смысл, обладает ли сознанием и можно ли считать её мышление настоящим.",
-   "link": "https://habr.com/ru/articles/1112254/?utm_campaign=1112254&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ca/4d/a0/ca4da076cd715a63ee00155608a0f94f.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T13:39:08+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2b4b85b4ada8",
-   "title": "Закрытый номер не поможет: «Автодор» подключает ИИ к поиску машин с нечитаемыми номерами",
-   "summary": "Технология формирует цифровой отпечаток машины и позволяет сопоставлять ее с более ранними поездками «Автодор» внедряет систему на основе искусственного интеллекта, которая позволяет распознавать автомобили с закрытыми…",
-   "link": "https://www.ixbt.com/news/2026/11/25/zakrytyi-nomer-ne-pomozet-avtodor-podkliucaet-ii-k-poisku-masin-s-necitaemymi-nomerami.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746317/ai-image-0iuhblo2vx7qemthqtyovhvm.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-25T13:35:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7354ff43a60c",
-   "title": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant",
-   "summary": "Google Deepmind uses AI agents to run experiments on their own for upcoming Gemini models. Research chief Koray Kavukcuoglu says the lab is still far from recursive self-improvement.",
-   "link": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/gemini-4-neon__blog-header__sm.width-1600.format-webp.webp",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-25T13:23:36+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6da92e89de01",
-   "title": "Anthropic разрешили ставить артефакты Claude как приложения на Mac и Windows",
-   "summary": "Разработчики десктопного софта годами мучаются с упаковкой, подписью и нотаризацией, а Anthropic спрятала всё это за одну кнопку. 24 ноября в Claude для Mac и Windows вышла бета Install as app .",
-   "link": "https://habr.com/ru/articles/1112294/?utm_campaign=1112294&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7c/e1/b1/7ce1b14e06ec2641b3be6048e471e789.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-25T13:21:46+00:00",
-   "category": "models"
-  },
-  {
-   "id": "688c5fd0ef9d",
-   "title": "Как стоит перестроить IT-образование в эпоху ИИ-агентов",
-   "summary": "Веду занятия по использованию ИИ у студентов выпускного курса IT-специальности.",
-   "link": "https://habr.com/ru/articles/1112288/?utm_campaign=1112288&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2e/a0/b7/2ea0b7e506b672476ccad78eac55c7b4.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T13:16:35+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "1578fa0fd76b",
-   "title": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools",
-   "summary": "Anthropic studied nearly 300 AI deployments across 58 US companies with sobering results.",
-   "link": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/ai_office_paper.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-25T13:14:27+00:00",
-   "category": "research"
   }
  ]
 }
