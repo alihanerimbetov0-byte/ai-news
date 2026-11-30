@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:26:04.876864+00:00",
+ "updated": "2026-11-30T07:50:02.655182+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "Ars Technica",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "e949125b737e",
+   "title": "Скилл для распознавания математических формул, или Послушай умного человека и сделай наоборот",
+   "summary": "Здравствуй, Хабр! Сегодня я расскажу тебе о том, как я учил агента работать с научной публикацией и что из этого в итоге получилось.",
+   "link": "https://habr.com/ru/articles/1113858/?utm_campaign=1113858&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/93/a3/f8/93a3f8db79117626fd39b3d90900b03f.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T07:31:01+00:00",
+   "category": "research"
+  },
+  {
+   "id": "9bfd1ffe5931",
+   "title": "Летать по России без паспорта: от идеи до реализации",
+   "summary": "Про биометрию в аэропортах: регистрация, досмотр, посадка по лицу вместо паспорта. История которую создают в моменте.",
+   "link": "https://habr.com/ru/articles/1112302/?utm_campaign=1112302&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ea/84/d6/ea84d6baf42c53ea0f0516c1feed7b33.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T07:20:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "492016d50ff5",
+   "title": "API нейросетей из России в конце 2026: что подключается напрямую и как не зависеть от одного поставщика",
+   "summary": "Ещё в начале 2026 года многие российские проекты ходили к моделям через один ключ OpenRouter. За лето этот путь закрылся полностью.",
+   "link": "https://habr.com/ru/articles/1111496/?utm_campaign=1111496&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ea/ab/72/eaab72159dd4824d94d46f2fe758358e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T07:00:12+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f21435fbbde9",
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+   "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "image": "https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/master/pass/business_alcoholics_anonymous_ai.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-11-30T07:00:00+00:00",
+   "category": "models"
+  },
   {
    "id": "c800ce4e401d",
    "title": "Трамп: Китай не должен получить доступ к чипам Blackwell",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-25T10:23:36+00:00",
    "category": "models"
-  },
-  {
-   "id": "d0a3a7f662b5",
-   "title": "An Indic Voice Agent with CUGA",
-   "summary": "",
-   "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-11-25T10:22:09+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e861ae4584dd",
-   "title": "В LibreOffice ужесточили правила в отношении ИИ‑кода",
-   "summary": "Организация The Document Foundation, курирующая развитие пакета LibreOffice, объявила о введении более строгих правил в отношении программного кода, созданного с помощью ИИ.",
-   "link": "https://habr.com/ru/articles/1112154/?utm_campaign=1112154&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/be/8b/62/be8b62c93994e03878df08b3b0248f94.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T10:17:58+00:00",
-   "category": "other"
-  },
-  {
-   "id": "43afcbf3cf4d",
-   "title": "GigaChat API на практике: токен на 30 минут, сертификат Минцифры, файлы и JSON",
-   "summary": "Я подключал GigaChat к сервису на Node.js, который уже работал с OpenAI-совместимыми провайдерами. Казалось, хватит сменить base URL и ключ. На деле отличий набралось шесть, и каждое ломает код, написанный под OpenAI.",
-   "link": "https://habr.com/ru/articles/1112158/?utm_campaign=1112158&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a3/a4/23/a3a4235ff3977bb797a77b2db4ece65b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T10:14:07+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "a92a533b0031",
-   "title": "История изменений в Директе: выгрузка в Excel в 3026 году",
-   "summary": "Нужно было разобрать, что прошлый подрядчик менял в аккаунте клиента и как это сказалось на заявках.",
-   "link": "https://habr.com/ru/articles/1112150/?utm_campaign=1112150&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d9/a4/8b/d9a48b33c38dcd2f5cfbe5e08559bf84.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T10:00:46+00:00",
-   "category": "other"
   }
  ]
 }
