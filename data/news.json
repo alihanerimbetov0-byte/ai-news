@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:16:10.856625+00:00",
+ "updated": "2026-11-30T19:19:41.227572+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,7 +39,7 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "DeepMind",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "source": "TechCrunch",
@@ -108,6 +108,138 @@
   }
  ],
  "items": [
+  {
+   "id": "0bb3b29a0dc5",
+   "title": "Архитектура как рельсы для ИИ-агента",
+   "summary": "Привет, Хабр. В этой статье я хочу поделиться наблюдением, к которому пришёл, пока писал на Go сервис для проведения ретроспектив в Agile-командах.",
+   "link": "https://habr.com/ru/articles/1114212/?utm_campaign=1114212&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/57/70/c8/5770c832cb2ea78ac0e7c769fb181df0.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T19:17:30+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "41d8b4af0dd3",
+   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+   "summary": "Anthropic's Claude independently discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA.",
+   "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-30T19:10:31+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d59832443e42",
+   "title": "Процессоры Intel Nova Lake будет некуда ставить — производители материнских плат столкнулись с дефицитом плат",
+   "summary": "Запуск процессоров Intel Nova Lake может столкнуться с масштабной нехваткой материнских плат из-за перегруженности производителей печатных плат заказами для ИИ-индустрии.",
+   "link": "https://3dnews.ru/1151984",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151984/674545.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T18:26:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "e54f248bcbcf",
+   "title": "Я сократил инструкции для Claude Code в семь раз. Он стал на 40% дешевле и решает задачи так же",
+   "summary": "Однажды я посчитал, сколько строк наших правил Claude Code читает перед каждой задачей. Вышло около полутора тысяч.",
+   "link": "https://habr.com/ru/articles/1114200/?utm_campaign=1114200&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8c/ee/20/8cee20b6f656532aa4ed693b6b110bbe.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T18:20:07+00:00",
+   "category": "models"
+  },
+  {
+   "id": "dc902ab0ee5a",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .",
+   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-11-30T18:19:07+00:00",
+   "category": "research"
+  },
+  {
+   "id": "f13a2957f751",
+   "title": "Вайбкодинг как дуалистичный молоток",
+   "summary": "ИИ — это зло. Но зло для цивилизации вообще.",
+   "link": "https://habr.com/ru/articles/1114198/?utm_campaign=1114198&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/02/98/e4/0298e4655886728a3c1d1abe106726ea.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T18:14:08+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a62b95fca48f",
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+   "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-11-30T18:02:03+00:00",
+   "category": "research"
+  },
+  {
+   "id": "a54a0c6200c4",
+   "title": "В России взлетел спрос на старые «Яндекс Станции» — в них кустарно селят ChatGPT и DeepSeek",
+   "summary": "В России вырос интерес к «Яндекс Станциям Мини» первого поколения, которые энтузиасты используют для подключения сторонних ИИ-ассистентов и музыкальных сервисов.",
+   "link": "https://3dnews.ru/1151983",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151983/Yandex_Station_Mini_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T18:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "cd1c07ab7542",
+   "title": "ИИ-бум попал в ценовые ножницы — GPU дорожают, а токены дешевеют",
+   "summary": "Стоимость использования искусственного интеллекта продолжает снижаться, тогда как аренда вычислительных мощностей для работы нейросетей дорожает.",
+   "link": "https://3dnews.ru/1151980",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151980/Nvidia_DGX_B300_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T17:24:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "9bbb49d666bc",
+   "title": "Глава Anthropic решил замедлить развитие ИИ собственным примером — компания будет делать паузы между поколениями моделей",
+   "summary": "Генеральный директор Anthropic Дарио Амодеи (Dario Amodei) вновь призвал замедлить темпы разработки искусственного интеллекта, хотя его компания продолжает регулярно выпускать передовые модели.",
+   "link": "https://3dnews.ru/1151975",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151975/ai-anthropic-7.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T17:23:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f0510b51d3ed",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "summary": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" concerns.",
+   "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-11-30T17:22:08+00:00",
+   "category": "models"
+  },
+  {
+   "id": "557fa2a9e801",
+   "title": "Nvidia будет следить за своими ИИ-чипами по всему миру, чтобы пресечь контрабанду в Китай",
+   "summary": "Nvidia усиливает контроль за продажей и использованием своих ИИ-ускорителей, чтобы предотвратить их контрабанду и использование в странах, на которые распространяются санкции США.",
+   "link": "https://3dnews.ru/1151974",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151974/nvidia-campus.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T17:19:00+00:00",
+   "category": "hardware"
+  },
   {
    "id": "c924a0fa8aab",
    "title": "Как подружить Gemini, Codex и Claude в одном проекте без MCP и слива лимитов",
@@ -1022,6 +1154,17 @@
    "category": "models"
   },
   {
+   "id": "56ed04547c65",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-11-30T08:00:00+00:00",
+   "category": "hardware"
+  },
+  {
    "id": "62f46ce07abd",
    "title": "[Перевод] VC-1K: что получится, если перепроверить датасет для видеозвонков",
    "summary": "В конце октября 2026 года команда Meta выложила на arXiv статью VC-1K: A Diverse Video Test Set for Real-Time Communication (её приняли на VCIP 2026) и открыла сам датасет на GitHub .",
@@ -1097,6 +1240,17 @@
    "lang": "ru",
    "date": "2026-11-30T04:06:00+00:00",
    "category": "tools"
+  },
+  {
+   "id": "e1c113cf7eac",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-11-30T00:00:00+00:00",
+   "category": "other"
   },
   {
    "id": "9966bf7589fb",
@@ -4353,160 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-26T08:16:00+00:00",
    "category": "other"
-  },
-  {
-   "id": "1f2024ed123b",
-   "title": "Сбер вывел умные телевизоры на новый уровень: 85 дюймов, RGB MiniLED, объёмный звук и «ГигаЧат»",
-   "summary": "От 85 тысяч рублей Сбер представил на конференции AI Journey интеллектуальный кинотеатр серии 9000 с подсветкой RGB MiniLED, объёмным звуком Dolby Atmos и голосовым помощником «ГигаЧат».",
-   "link": "https://www.ixbt.com/news/2026/11/26/sber-vyvel-umnye-televizory-na-novyi-uroven-85-diuimov-rgb-miniled-obieemnyi-zvuk-i-gigacat.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746557/media-4be9b16eb9488cafe5e14315064d9ac227140da8a811a556439ad8c1e9cca4e4.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-26T08:15:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "157cf46ceabf",
-   "title": "Nvidia заморозила поставки ИИ-чипов в четыре азиатские страны — чтобы ими не воспользовался Китай",
-   "summary": "Nvidia распорядилась, чтобы её производственные партнёры прекратили поставки серверов в четыре страны Юго-Восточной Азии.",
-   "link": "https://3dnews.ru/1151833",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/26/1151833/nvidia_2.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-26T08:13:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "7d1ec2d26755",
-   "title": "Вместо мощного сервера хватит обычного ноутбука: Сбер выпустил компактный GigaChat 4 37B",
-   "summary": "Модель поддерживает рассуждения, работу с ИИ-агентами и контекст до 1 млн токенов Сбер представил GigaChat 4 37B — компактную языковую модель, рассчитанную на высокую скорость работы и экономное использование…",
-   "link": "https://www.ixbt.com/news/2026/11/26/vmesto-moshhnogo-servera-xvatit-obycnogo-noutbuka-sber-vypustil-kompaktnyi-gigachat-4-37b.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746553/media-777045f63c290bef310d8a90574925bc9505aa87c945a2d78bc24683696a6b5b.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-26T08:08:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b97cdddbc57a",
-   "title": "Локальные LLM на своем сервере: что выбрать и как посчитать экономику",
-   "summary": "В феврале я считал знакомому, во что ему обойдется «своя нейросеть». Восемь человек в бюро, все гоняли через API: договоры, письма, выжимки из встреч. Счет за месяц — 11 тысяч рублей, и его это устраивало.",
-   "link": "https://habr.com/ru/companies/timeweb/articles/1095876/?utm_campaign=1095876&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b2/3b/4a/b23b4ae0f4b154b418d94ebafea99bb4.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T08:05:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ad6c3bf49cd4",
-   "title": "Нужны ли дорогие Claude и GPT, когда есть Deepseek Flash",
-   "summary": "ИИ — та самая аббревиатура из двух букв, которую в конце 2026 года слышно буквально из каждого утюга. Большие языковые модели уже во всю меняют привычные рабочие процессы.",
-   "link": "https://habr.com/ru/companies/domclick/articles/1111484/?utm_campaign=1111484&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f8/4b/92/f84b92d451eecce20b26e7a8938c12eb.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T08:02:12+00:00",
-   "category": "models"
-  },
-  {
-   "id": "844beb7a75e4",
-   "title": "От фото до видео в 2K с несколькими персонажами: Сбер обновил нейросеть Kandinsky",
-   "summary": "Нейросеть научилась объединять людей, предметы и локации с разных фотографий в одном ролике, сохранять внешность персонажей и создавать сцены с заданными начальным и конечным кадрами На конференции AI Journey Сбер…",
-   "link": "https://www.ixbt.com/news/2026/11/26/ot-foto-do-video-v-2k-s-s-neskolkimi-personazami-sber-obnovil-neiroset-kandinsky.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746549/media-26acf12a3f940a9a8f128f4b6c89d2c2562978bd5f41c4d9c6e2efe9e6f140df.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-26T08:02:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "71a4beb55ce4",
-   "title": "Аутентичный ML для самых маленьких: линейная регрессия",
-   "summary": "Напомню, что решить задачу регрессии — значит найти или предсказать по имеющимся данным число. В предыдущей статье мы классифицировали результаты зачета на обман, то есть предсказывали метку списал/не списал.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1111528/?utm_campaign=1111528&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4a/f6/4d/4af64d388a3d903ba0e34dee6cf9f11b.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T08:00:59+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8972ca2bf573",
-   "title": "«Сбер» выпустил телевизоры 9000-й серии с RGB MiniLED, 4K@144 Гц и «ГигаЧатом» — от 84 999 рублей",
-   "summary": "«Сбер» представил на конференции AI Journey модели умных телевизоров новой 9000-й серии. Новинки предлагают экраны размером 55, 65, 75 и впервые в ассортименте «Сбера» — 85 дюймов.",
-   "link": "https://3dnews.ru/1151811",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/25/1151811/photo_2026-11-25_19-59-18.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-26T08:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "fcffe7a415f5",
-   "title": "Миллион токенов и часы автономной работы: Сбер представил GigaChat 4, способную доводить задачи до результата без участия человека",
-   "summary": "Нейросеть может разрабатывать приложения, анализировать большие массивы документов и взаимодействовать с внешними сервисами Сбер представил новую языковую модель GigaChat 4, способную самостоятельно выполнять сложные…",
-   "link": "https://www.ixbt.com/news/2026/11/26/million-tokenov-i-casy-avtonomnoi-raboty-sber-predstavil-gigachat-4-sposobnuiu-dovodit-zadaci-do-rezultata-bez-ucastiia-celoveka.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746548/media-69c884ab2a823e5112a2092c0d399f693a7e9c60d30a4cc9b959f042d98910c7.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-26T07:55:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5a3799f67019",
-   "title": "Чем пахнет безопасность? Учим муху-дрозофилу нюхать SOC-алерты",
-   "summary": "Многие слышали про ученых, которые оцифровали мозг мухи-дрозофилы и выложили модель из 166 тыс нейронов на гитхаб .",
-   "link": "https://habr.com/ru/companies/pt/articles/1090712/?utm_campaign=1090712&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/getpro/habr/upload_files/8e7/957/329/8e795732923bc6a53d2df729b7414ba2.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T07:32:56+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a3abbbc8a304",
-   "title": "О народных ИИ-агентах и платформах",
-   "summary": "Это первая статья в планируемой серии о концепции народного ИИ и о первых результатах попытки реализовать платформу для демонстрации и практического использования всевозможных народных агентов.",
-   "link": "https://habr.com/ru/articles/1112414/?utm_campaign=1112414&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/52/ed/2d/52ed2d1493021601a626a08462605da1.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T07:31:27+00:00",
-   "category": "research"
-  },
-  {
-   "id": "2566ee7a13fb",
-   "title": "[Перевод] Можно ли программировать веса нейросети с помощью линейного программирования?",
-   "summary": "Недавно лаборатория MIT CSAIL опубликовала статью Sparks of Weight-Space Programming . В ней авторы описывают, как по исходным весам небольшой нейросети GPT-6 Astra могла определить, в какую игру её обучали играть.",
-   "link": "https://habr.com/ru/articles/1108982/?utm_campaign=1108982&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/38/d0/8b/38d08b9e688cdbaba7b10ac6130f46d1.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T07:22:21+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7ba356b1083b",
-   "title": "ИИ-тренды 2027–2030: локальный инференс, неязыковые модели и агентный слой в классическом ПО",
-   "summary": "Искусственный интеллект влияет на все отрасли и рынки. Меняются бизнес-модели, рабочие процессы и требования к инфраструктуре.",
-   "link": "https://habr.com/ru/companies/lansoft_career/articles/1112508/?utm_campaign=1112508&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5a/db/bf/5adbbf14bbf6836bca53a0edef69823d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T07:01:53+00:00",
-   "category": "models"
-  },
-  {
-   "id": "168c5c9f7282",
-   "title": "Как я делегировал ИИ-агенту рутину продуктового дизайнера",
-   "summary": "При работе над задачей продуктовый дизайнер в Ozon Tech тратит немало времени на рутину вокруг неё: проверку макетов, оформление файлов в Figma, сбор метрик, актуализацию статусов и другое.",
-   "link": "https://habr.com/ru/companies/ozontech/articles/1111868/?utm_campaign=1111868&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/99/d3/15/99d3155299a1c2af9c87a80b87a6186c.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T07:00:21+00:00",
-   "category": "tools"
   }
  ]
 }
