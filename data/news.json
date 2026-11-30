@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:16:03.490198+00:00",
+ "updated": "2026-11-30T05:26:04.876864+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "c800ce4e401d",
+   "title": "Трамп: Китай не должен получить доступ к чипам Blackwell",
+   "summary": "Администрация США занимает жёсткую позицию Президент США Дональд Трамп заявил, что Китай не должен получить доступ к новейшим ИИ-ускорителям Blackwell компании Nvidia.",
+   "link": "https://www.ixbt.com/news/2026/11/30/tramp-kitai-ne-dolzen-polucit-dostup-k-cipam-blackwell.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748055/media-3637321f3800fc9035843a693448f6cceabbce1f8eba91b11d27608f0764d065.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-30T04:35:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "1c9b96ad9ebc",
+   "title": "DevOps-гараж Meetup: 9 декабря, онлайн",
+   "summary": "Заглянем под капот инфраструктуры на DevOps-гараж Meetup 😎 У каждой сложной системы есть своя история: как её собирали, почему выбрали именно такие инструменты, что пришлось переделать и какие решения в итоге прижились.",
+   "link": "https://habr.com/ru/companies/docdoc/articles/1113144/?utm_campaign=1113144&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/53/ce/22/53ce22a26c19f83382f9c8b5f9d561fe.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T04:06:00+00:00",
+   "category": "tools"
+  },
   {
    "id": "9966bf7589fb",
    "title": "Nvidia обязала неооблака раскрывать списки клиентов перед покупкой ИИ-ускорителей",
@@ -4485,28 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-25T10:00:46+00:00",
    "category": "other"
-  },
-  {
-   "id": "cb4782794f2f",
-   "title": "AI is straining America’s open records systems",
-   "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer.",
-   "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/loc-sales2a.jpg?resize=1200,600",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-11-25T10:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "16430f7b1db8",
-   "title": "Автономный агент Dots от OpenAI собрал мне Midnight Commander, но не дал мне в нём покомандовать, добровольно…",
-   "summary": "Оказывается, Dots помимо всего прочего выделяет пользователю «вкусную» виртуальную машину: CPU: 9 логических процессоров, Intel Xeon Platinum 8573C. RAM: 9,7 ГиБ всего, 8,8 ГиБ было доступно. Свопа нет.",
-   "link": "https://habr.com/ru/articles/1112148/?utm_campaign=1112148&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/51/bb/f1/51bbf1b838cc9e395eed7252a2bb58bb.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-25T09:57:17+00:00",
-   "category": "hardware"
   }
  ]
 }
