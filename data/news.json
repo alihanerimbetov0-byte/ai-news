@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:19:41.227572+00:00",
+ "updated": "2026-11-30T20:59:13.272229+00:00",
  "categories": [
   {
    "id": "models",
@@ -49,7 +49,7 @@
   {
    "source": "Google AI",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "source": "Hugging Face",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -109,6 +109,138 @@
  ],
  "items": [
   {
+   "id": "13c9dcf0ce97",
+   "title": "Что ждёт IT в 2027 году",
+   "summary": "Посмотрел пару видео о будущем IT и решил, что ошибаться публично я тоже умею. Собрал десять прогнозов о том, как мы будем делать софт и пользоваться им. Если видите следующий год иначе, пишите в комментариях.",
+   "link": "https://habr.com/ru/articles/1114258/?utm_campaign=1114258&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e5/f8/b2/e5f8b256da4925fe96058d524a387607.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-11-30T20:44:49+00:00",
+   "category": "other"
+  },
+  {
+   "id": "abd4926eaff0",
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-11-30T20:32:52+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b7e956352c49",
+   "title": "Первый ИИ со сквозным шифрованием: модель не раскрывает запросы серверу, но работает в 70 раз медленнее обычных моделей",
+   "summary": "Стартап Belfort Labs представил экспериментальную ИИ-модель Bel-0, которая способна обрабатывать запросы и выдавать ответы, не раскрывая их содержимое серверу.",
+   "link": "https://3dnews.ru/1151988",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151988/54663.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T20:32:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6783b72822a6",
+   "title": "IoU 99,9% и лишние 10 сантиметров: почему ML-метрики врут при обмере коробок по 3D-облакам точек",
+   "summary": "При IoU 99,9% модель сегментации принято считать почти идеальной.",
+   "link": "https://habr.com/ru/articles/1114236/?utm_campaign=1114236&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/01/cb/99/01cb9972866a5d485a0e680820852f78.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-11-30T20:26:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "26ef05114dc1",
+   "title": "ИИ Claude взломал одну из самых сложных систем шифрования в мире — защиту от квантовых компьютеров",
+   "summary": "Стандарт шифрования ML-KEM был создан для защиты от квантовых компьютеров Anthropic, создатель ИИ Claude, обнаружила способ взлома криптографического алгоритма ML-KEM, предназначенного для защиты данных от атак будущих…",
+   "link": "https://www.ixbt.com/news/2026/11/30/ii-claude-vzlomal-odnu-iz-samyx-sloznyx-sistem-sifrovaniia-v-mire-zashhitu-ot-kvantovyx-kompiuterov.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748495/media-f4a1d1257cbb96f0c23b9ee2236904ddb991b75a908a97ff8606516d811ffdf8.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-30T20:25:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1b819ce6dafb",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "summary": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.",
+   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-11-30T20:13:36+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "3eadcaf1eff8",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-11-30T20:09:28+00:00",
+   "category": "models"
+  },
+  {
+   "id": "903bb66aa632",
+   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use.",
+   "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-30T20:00:35+00:00",
+   "category": "models"
+  },
+  {
+   "id": "817193565e66",
+   "title": "Google собралась превратить поисковик в ИИ-агента — он будет знать планы пользователей",
+   "summary": "Google намерена превратить свою поисковую систему в персонального ИИ-агента, который будет учитывать интересы, привычки и планы пользователя, а также самостоятельно выполнять поручения.",
+   "link": "https://3dnews.ru/1151987",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151987/Google_Personal_Intelligence_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T19:40:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "eb0fad5dcaad",
+   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+   "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds.",
+   "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-30T19:38:08+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "4fed8b740f7b",
+   "title": "Nvidia ограничит удалённый доступ к своим ускорителям для ИИ по всему миру",
+   "summary": "Компания ужесточит проверки Компания Nvidia объявила о расширении своих программ по соблюдению экспортного контроля.",
+   "link": "https://www.ixbt.com/news/2026/11/30/nvidia-ogranicit-udalennyi-dostup-k-svoim-uskoriteliam-dlia-ii-po-vsemu-miru.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748483/media-b1a923115bb10f70ad57e58733cfb8e5b286c0a7ffe7ea5182ab68897260088a.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-11-30T19:33:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "ae4866d8b702",
+   "title": "Amazon бросила вызов Microsoft, представив аналоги Word и Excel со встроенным ИИ",
+   "summary": "Облачное подразделение Amazon Web Services (AWS) анонсировало собственный пакет офисных приложений со встроенными ИИ-агентами.",
+   "link": "https://3dnews.ru/1151985",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151985/aws_title.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-11-30T19:27:00+00:00",
+   "category": "tools"
+  },
+  {
    "id": "0bb3b29a0dc5",
    "title": "Архитектура как рельсы для ИИ-агента",
    "summary": "Привет, Хабр. В этой статье я хочу поделиться наблюдением, к которому пришёл, пока писал на Go сервис для проведения ретроспектив в Agile-командах.",
@@ -117,6 +249,17 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-11-30T19:17:30+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "374dcb223cd1",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-11-30T19:14:07+00:00",
    "category": "tools"
   },
   {
@@ -261,6 +404,17 @@
    "lang": "en",
    "date": "2026-11-30T17:00:00+00:00",
    "category": "other"
+  },
+  {
+   "id": "8aca65860ea3",
+   "title": "How agents are reshaping software engineering",
+   "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-11-30T17:00:00+00:00",
+   "category": "models"
   },
   {
    "id": "92f5c5934749",
@@ -1251,6 +1405,17 @@
    "lang": "en",
    "date": "2026-11-30T00:00:00+00:00",
    "category": "other"
+  },
+  {
+   "id": "42e75c4eeacc",
+   "title": "People must remain in control of the future",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-11-30T00:00:00+00:00",
+   "category": "policy"
   },
   {
    "id": "9966bf7589fb",
@@ -4342,171 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-26T11:11:12+00:00",
    "category": "tools"
-  },
-  {
-   "id": "4d2b88c4a8c6",
-   "title": "Take‑Two добилась закрытия 3007 репозиториев с фанатскими портами GTA VI",
-   "summary": "Take‑Two Interactive добилась от GitHub блокировки неофициального порта Grand Theft Auto VI на ПК под названием Leonida, а также связанной с ним сети из 3007 репозиториев в соответствии с Законом об авторском праве в…",
-   "link": "https://habr.com/ru/articles/1112640/?utm_campaign=1112640&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6d/f1/4d/6df14d23df9eea98c706249e8960d13b.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T10:56:11+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "40603fc3c1ac",
-   "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-   "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-   "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-   "image": "https://media.wired.com/photos/6b07201067745997b8ffd8ed/master/pass/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-11-26T10:51:27+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "1a0c45bda502",
-   "title": "Зачем вам ElevenLabs, когда есть Qwen TTS (и как научить его русским ударениям)",
-   "summary": "Всем привет! Я фронтенд-разработчик. В марте я писал здесь, как сделал голосовых NPC в Unity с помощью LLM . Голос там шёл через edge-tts, и для прототипа этого хватало.",
-   "link": "https://habr.com/ru/articles/1112584/?utm_campaign=1112584&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ed/7e/1a/ed7e1abb6f67783aecafc9e7ad192118.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T10:41:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6d57a3a7d4a6",
-   "title": "RuDecider-0.8B: как я учу модель принятия решений (System 1) на AMD Strix Halo — и почему внутренние метрики врут",
-   "summary": "Зачем гонять тяжёлую генеративную LLM с рассуждениями на каждой развилке пайплайна, если выбор из вариантов, бинарную проверку и оценку по шкале можно делать за один прямой проход за десятки миллисекунд?",
-   "link": "https://habr.com/ru/articles/1112620/?utm_campaign=1112620&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5c/fb/91/5cfb91617d208b7817a06f47a36cb906.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T10:30:09+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ee1a9c9c4d54",
-   "title": "GigaChat 4: новые агентные навыки и первый миллион",
-   "summary": "Привет, Хабр! Представляем GigaChat 4 — две новые модели: на 37 и 708 миллиардов параметров.",
-   "link": "https://habr.com/ru/companies/sberbank/articles/1112118/?utm_campaign=1112118&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f9/9d/e9/f99de97c756bb565bc1b42288c6eea06.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T10:00:10+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c0f2de19f056",
-   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings.",
-   "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-26T09:54:40+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "d1285c46285f",
-   "title": "Как мы перестали вручную приклеивать кастрюли к кухне",
-   "summary": "Есть особый вид дизайнерской медитации: сидеть над макетом и пытаться сделать так, чтобы кастрюля не выглядела как кастрюля, которую только что вырезали из одного файла и приклеили в другой.",
-   "link": "https://habr.com/ru/companies/X5Tech/articles/1108268/?utm_campaign=1108268&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ce/17/f8/ce17f8394a0f9fb7e5819e9ba5900e0c.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T09:28:11+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2bbb18c0d8ed",
-   "title": "Как я вытащил свою медицинскую историю из Медси и ИНВИТРО и собрал ИИ-медика на OpenCode",
-   "summary": "Привет, Хабр! Я внедряю ИИ-агентов не только в рабочие процессы, но и в свою личную жизнь. Один из экспериментов перерос состояние \"игрушки\" и дозрел.",
-   "link": "https://habr.com/ru/articles/1112308/?utm_campaign=1112308&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bb/79/6f/bb796f0f359c2631e27a53faa52be600.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T09:23:01+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "527313567132",
-   "title": "От задержки письма до переключения базы: о чем поговорить на Продуктовой аллее HighLoad++ 2026",
-   "summary": "На Продуктовую аллею HighLoad++ 2026 стоит заглянуть, если вы подбираете инструмент для своего проекта и хотите узнать, как он работает в реальных условиях.",
-   "link": "https://habr.com/ru/companies/oleg-bunin/articles/1112502/?utm_campaign=1112502&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/30/8c/eb/308ceb886d15de7c34cfdec443aeff89.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T09:20:06+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "c32be0c9caba",
-   "title": "Корпоративный ИИ на видеокарте с 12 ГБ: фантастика или новая реальность? Разбираем Ternary Bonsai 2.5",
-   "summary": "Мощный ИИ на вашей простой видеокарте? Появилась фантастическая возможность запуска 27B-модели на массовых видеокартах с 12 ГБ VRAM?",
-   "link": "https://habr.com/ru/articles/1112562/?utm_campaign=1112562&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c2/f8/ab/c2f8abc64badc299dea31d5b7673728f.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T09:14:39+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a22a9c911688",
-   "title": "Облако или On-Premise для ИИ: как выбрать GPU-инфраструктуру и не переплатить",
-   "summary": "Компания определила бизнес-задачу, выбрала архитектуру ИИ-сервиса и протестировала модель.",
-   "link": "https://habr.com/ru/companies/orion_soft/articles/1112556/?utm_campaign=1112556&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9a/27/83/9a2783baed1e9705d26396f2b61f997e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T09:02:34+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2f9c7bf3a712",
-   "title": "Мини-ПК с двумя манипуляторами и локальным ИИ — комплект ASRock Industrial RBK-100 Robotics-in-a-Box",
-   "summary": "ASRock Industrial совместно с Intel анонсировали программно-аппаратный комплекс RBK-100 Robotics-in-a-Box.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1112306/?utm_campaign=1112306&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/71/9e/15/719e15f92c531d65fdb5a55299284de4.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T09:01:04+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "188ad778818d",
-   "title": "Работаем с данными с помощью ИИ-агентов на DataLens Platform",
-   "summary": "Yandex B2B Tech обновила аналитическую платформу DataLens Platform . Встроенный Нейроаналитик и внешние ИИ-агенты теперь могут выполнять задачи на всех этапах работы с данными по запросу на естественном языке.",
-   "link": "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1112340/?utm_campaign=1112340&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d3/3e/9f/d33e9fe45282888034fcc55e580d7f6b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T08:56:37+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0d25549e7332",
-   "title": "Американские писатели обвинили Nvidia в незаконном распространении их произведений",
-   "summary": "Несколько американских авторов книг обвинили Nvidia в незаконном распространении их произведений.",
-   "link": "https://habr.com/ru/articles/1112548/?utm_campaign=1112548&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cb/c8/7e/cbc87ecf5d456be4a4ebfbc8d1ebc5cb.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T08:44:09+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "09a116d7200d",
-   "title": "Сбер представил «интеллектуальные кинотеатры» с «ГигаЧатом» и подсветкой RGB MiniLED: 85 тыс. рублей за 55 дюймов",
-   "summary": "Тонкие телевизоры оснащены экранами 4К с кадровой частотой до 288 Гц Сбер представил линейку телевизоров серии 9000, которые компания называет «интеллектуальным кинотеатром».",
-   "link": "https://www.ixbt.com/news/2026/11/26/sber-predstavil-intellektualnye-kinoteatry-s-gigacatom-i-podsvetkoi-rgb-miniled-85-tys-rublei-za-55-diuimov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1746559/media-3869509d4bb468030aa9bb0dae51c08c9207ac46144d9e6dabcf09c9edfafb48.webp",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-26T08:16:00+00:00",
-   "category": "other"
   }
  ]
 }
