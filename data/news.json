@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:15:22.204916+00:00",
+ "updated": "2026-12-01T06:37:37.406711+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -108,6 +108,127 @@
   }
  ],
  "items": [
+  {
+   "id": "886217f9ccc4",
+   "title": "В Anthropic нашли способ взламывать постквантовое шифрование — но подходящего компьютера пока нет",
+   "summary": "Anthropic сообщила, что обнаружила способ взламывать мощные алгоритмы шифрования, которые считались устойчивыми к атакам даже со стороны перспективных квантовых компьютеров.",
+   "link": "https://3dnews.ru/1152008",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152008/lock.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-01T06:30:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "84db26badb39",
+   "title": "«Сервер в карман не спрячешь»: Gigabyte проследила путь, но так и не поняла, как её системы на Blackwell оказались в Китае",
+   "summary": "Тайваньская компания Gigabyte Technology сообщила в понедельник, 30 ноября, что проверила происхождение ИИ-серверов с запрещёнными для экспорта чипами Nvidia, которые, по сообщениям СМИ, были обнаружены в Шанхае.",
+   "link": "https://3dnews.ru/1151999",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1151999/Nvidia_Blackwell_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-01T06:25:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "ad99d60bca17",
+   "title": "Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах из‑за наплыва AI‑отчётов",
+   "summary": "Автор книги «Искусство программирования» Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах. Автора завалили сгенерированными отчётами, которые он просто не успевает вовремя изучать.",
+   "link": "https://habr.com/ru/articles/1114364/?utm_campaign=1114364&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5c/2e/15/5c2e1532e7da44e8bd642912feefee2b.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T06:23:08+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f7ebd5f248a5",
+   "title": "От табуретки до роевой агентной [операционной?] системы",
+   "summary": "Как я начал делать ресёрч‑агента и докатился до открытой мультимодальной агентной системы на голом stdlib со встроенным недо САПР во встроенном 3DsMAX, двумя гормональными Питонами на Питоне, видеодекодером H264 с нуля,…",
+   "link": "https://habr.com/ru/articles/1105070/?utm_campaign=1105070&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d9/e8/ab/d9e8ab0e164603b0c4a6ed4475a14401.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T06:11:15+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "64467683a02e",
+   "title": "Проверяем русскую речь в сгенерированном видео через Whisper: один реальный брак и одна галлюцинация",
+   "summary": "Мы делаем Aigena — агрегатор видеонейросетей. В конце ноября вышла MAGI-2 от Sand AI: 1080p со звуком и речью, в несколько раз дешевле Seedance 2.5 за секунду.",
+   "link": "https://habr.com/ru/articles/1114336/?utm_campaign=1114336&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b5/90/8a/b5908a0d4e1135e880a24d109641e74d.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T06:10:23+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f4614221aab5",
+   "title": "Как мы научились тестировать RAG: от API-автотестов до Eval-Driven Development",
+   "summary": "Когда мы начинали работать с тестированием RAG, то казалось, что задача не сильно отличается от автоматизации обычного микросервисного приложения.",
+   "link": "https://habr.com/ru/companies/alfa/articles/1112762/?utm_campaign=1112762&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/0f/5e/21/0f5e214fa46e7754368f950ec92bfda0.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T06:08:36+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "64adb95b4e8b",
+   "title": "Valve отменила следующий фестиваль демоверсий «Играм быть» в Steam — предыдущий оказался парадом ИИ-мусора",
+   "summary": "Прошедший в Steam октябрьский фестиваль демоверсий «Играм быть» (Steam Next Fest) оказался настоящим парадом ИИ-мусора, и, похоже, в компании Valve не намерены допускать повторения случившегося.",
+   "link": "https://3dnews.ru/1152007",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152007/00.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-01T05:44:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "13d3b9616b80",
+   "title": "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD",
+   "summary": "Когда одну языковую модель обучают сразу для нескольких областей задач, прогресс в математике или программировании может сопровождаться просадкой в других навыках.",
+   "link": "https://habr.com/ru/companies/otus/articles/1110884/?utm_campaign=1110884&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3e/0f/ca/3e0fcabb534fc4c2e9d62e2266f43e59.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T05:20:48+00:00",
+   "category": "models"
+  },
+  {
+   "id": "62bd79e47d9c",
+   "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам",
+   "summary": "Как сделать так, чтобы ИИ-агент следовал требованиям, не забывал о договорённостях и не терял контекст в процессе разработки?",
+   "link": "https://habr.com/ru/articles/1113968/?utm_campaign=1113968&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/63/cf/d8/63cfd8592484dcbd501fae0314ccf47c.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T05:00:47+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "78bdea2f5692",
+   "title": "Проблема операционной устойчивости. Зачем агентам оркестратор?",
+   "summary": "Традиционное программное обеспечение хорошо и надежно позволяет автоматизировать предсказуемые процессы. Но мир меняется, он становится все более сложным, все менее предсказуемым и хаотичным.",
+   "link": "https://habr.com/ru/companies/haulmont/articles/1113152/?utm_campaign=1113152&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cd/3f/71/cd3f71157a23d12c6bc8118afbed33f8.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T04:39:16+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "03f5e1c77142",
+   "title": "Продвинутый SystemVerilog: строить микроархитектурные блоки и писать тестовое окружение студент должен параллельно",
+   "summary": "На днях увидел интересную структурную ошибку в планировании учебного курса по продвинутому SystemVerilog и микроархитектуре аппаратных блоков.",
+   "link": "https://habr.com/ru/articles/1113484/?utm_campaign=1113484&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/25/df/ec/25dfec48c6b0e7d8ae65c538e321eef7.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T04:25:14+00:00",
+   "category": "other"
+  },
   {
    "id": "2fae69c17870",
    "title": "Как я использую нейросети, часть 1: рабочее место, агенты, панель проектов и операционка в компании",
@@ -4385,127 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-11-26T13:20:35+00:00",
-   "category": "other"
-  },
-  {
-   "id": "03dc7bb1c259",
-   "title": "Развитие китайского ИИ забуксовало: санкции США и борьба с дистилляцией сбивают график выхода новых моделей",
-   "summary": "Китайская Z.AI отстала от графика выпуска своей новой модели искусственного интеллекта; а её конкурент Moonshot AI прогнозирует, что в случае потери доступа к зарубежным вычислительным мощностям интервал между крупными…",
-   "link": "https://3dnews.ru/1151851",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/26/1151851/ai_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-26T13:20:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "430f9d47ca9a",
-   "title": "Пользователь обнаружил в Google Chrome потребляющую оперативную память настройку",
-   "summary": "Один из пользователей выяснил , что встроенный в Chrome ИИ‑помощник Gemini может незаметно потреблять оперативную память, даже когда сам браузер закрыт.",
-   "link": "https://habr.com/ru/articles/1112740/?utm_campaign=1112740&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/43/47/75/434775f3666286e7d3c100b22b18b68c.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T13:17:09+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1cc2d63b5259",
-   "title": "[Перевод] Оверинжиниринг продолжается, пока не наскучит",
-   "summary": "Привет, Хабр! В начале этого месяца у нас вышло сразу несколько давно назревших новинок, авторы которых не только активно для нас пишут, но и ведут крутые информативные блоги.",
-   "link": "https://habr.com/ru/companies/bhv_publishing/articles/1112750/?utm_campaign=1112750&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e2/8b/fc/e28bfcc4b1d9d327928369b93cfdcca2.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T13:12:10+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a0656c622b6d",
-   "title": "[Перевод] Как модернизировать унаследованный код с помощью ИИ‑агентов и не перенести старые архитектурные ошибки",
-   "summary": "Перевести 300 000 строк Fortran на C++ — уже сложная задача. Но даже если ИИ‑агенты справляются с переносом, результат может оказаться прежней системой с глобальными переменными и GOTO, только на другом языке.",
-   "link": "https://habr.com/ru/companies/otus/articles/1106686/?utm_campaign=1106686&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/22/52/ab/2252abf95852cda7e456732e256b964e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T13:05:25+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7905e53256b4",
-   "title": "«Не надо, сам сделаю». Что мы доверим ИИ‑агентам, а что нет?",
-   "summary": "Попросить ИИ составить письмо или найти ошибку в коде — одно дело.",
-   "link": "https://habr.com/ru/specials/1112580/?utm_campaign=1112580&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/fa/4f/97/fa4f974f42363894268e9a75ed140d8a.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T13:02:09+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "f64e7045d0e3",
-   "title": "Как я распознал и диаризировал 8 000 телефонных звонков быстро и дёшево",
-   "summary": "Я решил распознать и диаризировать свой аудиоархив на 8000 телефонных разговоров для создания своего сайдлоада.",
-   "link": "https://habr.com/ru/companies/ruvds/articles/1112632/?utm_campaign=1112632&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a6/fa/9c/a6fa9cac5cf17fe087eb342957e65863.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T13:01:24+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6e688c411463",
-   "title": "Какой шлюз к языковым моделям поставить на свой сервер — LiteLLM или OmniRoute",
-   "summary": "Сравнили LiteLLM и OmniRoute под нагрузкой. Задержка, запросы в секунду, память и процессор, и настройки, которые стоит поменять сразу после установки.",
-   "link": "https://habr.com/ru/companies/hostkey/articles/1112742/?utm_campaign=1112742&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b6/8f/2b/b68f2bc7c8c3428afaa848440e3f9878.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T12:58:44+00:00",
-   "category": "models"
-  },
-  {
-   "id": "dd06badab518",
-   "title": "На шаг раньше клика: как мы учим банк предугадывать действия",
-   "summary": "Бухгалтер каждую пятницу скачивает выписку за прошедшую неделю: открывает банк, находит нужный раздел, выбирает счёт, период, получает файл, а через неделю проходит тот же маршрут.",
-   "link": "https://habr.com/ru/companies/alfa/articles/1111356/?utm_campaign=1111356&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1a/77/c0/1a77c0d25642112124e2113c32e115f4.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-26T12:56:07+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8d5a77b92fb8",
-   "title": "Федеральная комиссия по связи США одобрила проект орбитальных дата‑центров Starmind",
-   "summary": "Федеральная комиссия по связи США (FCC) предоставила SpaceX условное разрешение на развёртывание до 1 млн спутников в рамках проекта Starmind .",
-   "link": "https://habr.com/ru/articles/1112736/?utm_campaign=1112736&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bb/62/d6/bb62d673d7d655ec80cc808a0d8442c3.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T12:50:48+00:00",
-   "category": "business"
-  },
-  {
-   "id": "46bcfba781cd",
-   "title": "Минцифры предложило создать открытую платформу для поиска уязвимостей в российском ПО",
-   "summary": "В России следует создать открытую для специалистов по информационной безопасности платформу, которая позволит выявлять уязвимости в отечественном программном обеспечении.",
-   "link": "https://habr.com/ru/articles/1112730/?utm_campaign=1112730&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1112730/6fb7477643dc1b54e55f4c2d772534ff/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T12:46:19+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "7f04d30fd991",
-   "title": "[Перевод] Почему человеческое сознание может оказаться недоступным искусственному интеллекту",
-   "summary": "Фундаментальное различие между человеческим и искусственным интеллектом может быть связано не столько с вычислительной мощностью, сколько с химическими механизмами памяти.",
-   "link": "https://habr.com/ru/articles/1112716/?utm_campaign=1112716&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1112716/f7a34065f6eb5813b801a2b015a9899d/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T12:37:43+00:00",
    "category": "other"
   }
  ]
