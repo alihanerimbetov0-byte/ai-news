@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:24:00.531120+00:00",
+ "updated": "2026-12-01T02:00:32.766804+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "2fae69c17870",
+   "title": "Как я использую нейросети, часть 1: рабочее место, агенты, панель проектов и операционка в компании",
+   "summary": "Так уж получилось, что частично приходится отвечать за продукт, продажи, маркетинг и всякую операционку, а в свободное время занимаюсь ерундой вроде написания дистрибутивов Kubernetes, веду пару медийных проектов…",
+   "link": "https://habr.com/ru/companies/aenix/articles/1114324/?utm_campaign=1114324&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ae/e1/3c/aee13c79f1b49c43319e7f8604de8a72.gif",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T01:58:51+00:00",
+   "category": "tools"
+  },
   {
    "id": "aee7a0c119df",
    "title": "A mystery cybersecurity paper is sowing panic in the AI world",
@@ -4496,17 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-26T12:37:43+00:00",
    "category": "other"
-  },
-  {
-   "id": "3c63fa435145",
-   "title": "SAGE на практике: как направлять длинные рассуждения LLM",
-   "summary": "В прошлых статьях мы разобрали, как LLM решают задачи через длинные цепочки рассуждений. Модели дробят проблемы на этапы, проверяют промежуточные результаты разными способами и шаг за шагом идут к финальному ответу.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1108662/?utm_campaign=1108662&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8b/2f/d8/8b2fd8fa7a2b5c9da5446492aab4bc30.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-26T12:16:20+00:00",
-   "category": "models"
   }
  ]
 }
