@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:11:02.338508+00:00",
+ "updated": "2026-12-01T20:16:28.509152+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -108,6 +108,127 @@
   }
  ],
  "items": [
+  {
+   "id": "fb6e47976a17",
+   "title": "Meta’s Muse Charm is officially on sale",
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+   "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/meta-muse-charm.png?resize=1200,667",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-01T20:11:18+00:00",
+   "category": "other"
+  },
+  {
+   "id": "40d4ffc3962d",
+   "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+   "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs.",
+   "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-01T19:57:20+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3a70503621be",
+   "title": "«ИИ может расплавить интернет»: в OpenAI предупредили об опасности математических прорывов Anthropic",
+   "summary": "Успехи ИИ-моделей компании Anthropic в решении сложных математических задач, в том числе связанных с шифрованием, вызвали обеспокоенность специалистов в связи с тем, что эти возможности могут быть использованы…",
+   "link": "https://3dnews.ru/1152048",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152048/chirayu-trivedi-M1yPeeHZ08w-unsplash.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-01T19:24:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "181ebe261a02",
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "summary": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \" It’s the End of the World as We Know It .\" Now that the…",
+   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-01T19:17:08+00:00",
+   "category": "research"
+  },
+  {
+   "id": "014c31aa9562",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-01T18:59:25+00:00",
+   "category": "models"
+  },
+  {
+   "id": "db742044b053",
+   "title": "Да будь проклят этот ваш LEAN",
+   "summary": "Представьте, что вы посвятили свою жизнь решению математических задач. Получили степень, написали несколько десятков научных статей, стали признанным специалистом в достаточно узкой области знаний.",
+   "link": "https://habr.com/ru/articles/1114740/?utm_campaign=1114740&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1114740/b11757120aa949c81afb510fe0fbb561/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-01T18:52:21+00:00",
+   "category": "research"
+  },
+  {
+   "id": "e6b26c60be08",
+   "title": "[Перевод] Я отдал управление домашней лабораторией ИИ‑агенту — и сам стал его помощником",
+   "summary": "Что, если передать ИИ‑агенту управление инфраструктурой — от развёртывания Kubernetes‑кластера до диагностики отказов дисков?",
+   "link": "https://habr.com/ru/companies/otus/articles/1104714/?utm_campaign=1104714&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/62/12/23/6212237a3324726e5a137fc12c7840f7.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T18:45:55+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "8537fdb17043",
+   "title": "Учёные из Принстона создали компьютер с живыми клетками мозга, который может преобразить искусственный интеллект",
+   "summary": "Исследователи из Принстонского университета разработали новое вычислительное устройство, объединяющее живые клетки мозга крыс и передовую электронику в трёхмерной структуре.",
+   "link": "https://habr.com/ru/articles/1114726/?utm_campaign=1114726&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1114726/1a724e31bb8754595fdbc20d57a1406f/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T18:42:55+00:00",
+   "category": "research"
+  },
+  {
+   "id": "8c9cf0c02a1e",
+   "title": "Тесты зелёные, а поиск не работает: 27 дефектов в восьми проектах, написанных ИИ",
+   "summary": "Скрипт переиндексации напечатал «ЗАГРУЗКА ЗАВЕРШЕНА УСПЕШНО», в коллекции легло 4937 чанков.",
+   "link": "https://habr.com/ru/articles/1114734/?utm_campaign=1114734&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5c/57/f6/5c57f608cf0f4a55566592805a912ba5.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T18:33:05+00:00",
+   "category": "other"
+  },
+  {
+   "id": "829fef51e0ab",
+   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+   "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses.",
+   "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-01T18:19:21+00:00",
+   "category": "research"
+  },
+  {
+   "id": "50427b6a091b",
+   "title": "Балансировка трафика в ИИ-кластерах по законам Кирхгофа: в 50 раз быстрее классических алгоритмов",
+   "summary": "Привет, Хабр! В 2008 году в своей кандидатской диссертации я занимался разработкой алгоритма оптимальной маршрутизации потоков в сетях передачи данных.",
+   "link": "https://habr.com/ru/articles/1114294/?utm_campaign=1114294&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1114294/31f669c57cda988b2eaf84f1eb39bea0/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-01T18:18:46+00:00",
+   "category": "policy"
+  },
   {
    "id": "851e743a3000",
    "title": "ИИ-атаки перегрузили киберзащитников — жертвам взломов всё чаще отказывают в помощи",
@@ -219,6 +340,17 @@
    "category": "tools"
   },
   {
+   "id": "5568840391b0",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "summary": "",
+   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+   "source": "DeepMind",
+   "lang": "en",
+   "date": "2026-12-01T17:01:46+00:00",
+   "category": "research"
+  },
+  {
    "id": "86e5d5ad2a9d",
    "title": "Nvidia представила Nemotron 4 — открытые LLM для корпоративных агентов и программирования, работающие в 5 раз быстрее",
    "summary": "Nvidia представила новое семейство открытых ИИ-моделей Nemotron 4 для корпоративных ИИ-агентов, программирования и автоматизации рабочих процессов. Первая модель серии, Nemotron 4 Super, должна выйти в начале 2027 года.",
@@ -228,6 +360,17 @@
    "lang": "ru",
    "date": "2026-12-01T17:01:00+00:00",
    "category": "models"
+  },
+  {
+   "id": "64c64f6e043c",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+   "source": "DeepMind",
+   "lang": "en",
+   "date": "2026-12-01T16:58:29+00:00",
+   "category": "research"
   },
   {
    "id": "574d73863e27",
@@ -4364,149 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-27T14:00:54+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "24644713102c",
-   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-   "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house.",
-   "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-27T14:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "a4df825563b1",
-   "title": "Nvidia остановила поставки ИИ-серверов сразу в четыре страны Азии",
-   "summary": "Dell и Supermicro предупредили покупателей в Малайзии, Сингапуре, Таиланде и Индонезии, что заказы с ускорителями Nvidia не будут отгружены **Текст новости:** Nvidia распорядилась остановить поставки серверов с её…",
-   "link": "https://www.ixbt.com/news/2026/11/27/nvidia-ostanovila-postavki-ii-serverov-srazu-v-cetyre-strany-azii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747059/media-cf69f31c544b3debc7a6480ec3d903fbc6e5dd7f7a86270c4f29453c577e14c1.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-27T13:55:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "97ffb57abce1",
-   "title": "Huawei начала продавать ИИ-ускорители в Южной Корее",
-   "summary": "На новый рынок вышли чипы Ascend 950PR и 950DT, а также вычислительная система Atlas 950 для больших ИИ-нагрузок.",
-   "link": "https://www.ixbt.com/news/2026/11/27/huawei-nacala-prodavat-ii-uskoriteli-v-iuznoi-koree.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747055/media-7bba20a47efb86b2a79a7bae2709d42aeaef1f2bcf1321bed88f8a2db98f9228.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-27T13:48:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "8cf73692dbf6",
-   "title": "ИИ-агенты взломали критическую инфраструктуру Швейцарии: успешными оказались 2 из 3 атак",
-   "summary": "Национальный центр кибербезопасности Швейцарии подтвердил 5 атак с использованием автономных ИИ-систем Швейцария впервые подтвердила кибератаки с применением автономных ИИ-агентов, в результате которых злоумышленники…",
-   "link": "https://www.ixbt.com/news/2026/11/27/ii-agenty-vzlomali-kriticeskuiu-infrastrukturu-sveicarii-uspesnymi-okazalis-2-iz-3-atak.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747047/media-ea1d107963c3ec23b6f78501d423157ac7e5a9081e72c9a9161b5c600808b91d.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-27T13:25:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "88e4f92bfec5",
-   "title": "Сотрудники Volvo начали обучать роботов на заводе по производству автомобилей",
-   "summary": "Сотрудники шведской Volvo начали обучать человекоподобных роботов Aeon своей работе на заводе по производству автомобилей в бельгийском Генте.",
-   "link": "https://habr.com/ru/articles/1113194/?utm_campaign=1113194&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/65/5c/50/655c500ba1d5d4442a42042eee16dd0a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-27T13:18:31+00:00",
-   "category": "other"
-  },
-  {
-   "id": "96504f008306",
-   "title": "Не все нейросети одинаково российские: в России появятся два статуса для ИИ-моделей",
-   "summary": "Для получения статуса нейросетям предстоит пройти экспертизу и согласование с органами безопасности Минцифры подготовило пакет документов, определяющих правила регулирования и развития больших фундаментальных моделей…",
-   "link": "https://www.ixbt.com/news/2026/11/27/ne-vse-neiroseti-odinakovo-rossiiskie-v-rossii-poiaviatsia-dva-statusa-dlia-ii-modelei.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747046/ai-image-jqlz2f8nusvkbpzzkrh5dedj.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-27T13:17:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8177eca453c5",
-   "title": "Как я MCP изобретал",
-   "summary": "Ноябрь. Вечер. Я дописываю статью, которая должна была выйти в феврале 2025-го. На календаре, мягко говоря, уже не февраль 2025-го. Причина банальна: я не всегда успеваю заниматься своими соцсетями.",
-   "link": "https://habr.com/ru/articles/1113168/?utm_campaign=1113168&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5e/46/7a/5e467a72817f8bf1c1d3ae1c906b211d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-27T12:27:18+00:00",
-   "category": "other"
-  },
-  {
-   "id": "26183d36944e",
-   "title": "Как ИИ анализирует логи, работает в песочнице и экономит токены. Что показали на двенадцатом митапе MWS",
-   "summary": "ИИ-агенты все чаще получают доступ к инструментам, с помощью которых могут не только отвечать на вопросы, но и выполнять инженерные задачи.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1113132/?utm_campaign=1113132&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/14/a1/66/14a1661c3f447e72220d0e68c1168a39.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-27T12:26:07+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "d82df0395cba",
-   "title": "ИИ в информационной безопасности: какие задачи стоит автоматизировать и где нужен человек",
-   "summary": "Утро аналитика SOC начинается с очереди оповещений: подозрительные входы, обращения к незнакомым адресам, срабатывания средств защиты. Часть из них — ложные срабатывания и безвредные действия.",
-   "link": "https://habr.com/ru/companies/beeline_tech/articles/1113160/?utm_campaign=1113160&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1113160/71cb3e27054613300f9f9b6e50c5765d/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-27T12:20:29+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "25ec12b5aa1c",
-   "title": "Умный дом своими руками: Сбер дал энтузиастам «мозг» для голосового помощника",
-   "summary": "С помощью открытых моделей Сбера энтузиасты смогут самостоятельно создать голосового помощника, который понимает обычную речь и управляет бытовой техникой без интернета Сбер представил открытый набор ИИ-моделей и…",
-   "link": "https://www.ixbt.com/news/2026/11/27/umnyi-dom-svoimi-rukami-sber-dal-entuziastam-mozg-dlia-golosovogo-pomoshhnika.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747029/media-0079e3b41f5a52ed4713359a40dfdc5839f046935e3badc7047ebba4d55a429b.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-27T12:19:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f94f7e1ca752",
-   "title": "Куда выгоднее вкладывать деньги — в кожаные мешки или ИИ-агентов?",
-   "summary": "Кажется, чем больше разработчик тратит на токены, тем больше кода он генерит с помощью ИИ-агента и тем быстрее проект развивается. Но это не всегда так.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1108908/?utm_campaign=1108908&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/96/ae/ba/96aebadcdf6aa467c4c958718c61d887.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-27T12:15:45+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0f46faa4a805",
-   "title": "Продавцы стали закрывать магазины на Etsy в ответ на новую политику в отношении обучения ИИ",
-   "summary": "В Etsy внедрили новые правила в отношении продавцов товаров. Теперь те обязаны согласиться на использование их работ для обучения искусственного интеллекта, а также на перепродажу этих данных третьим лицам.",
-   "link": "https://habr.com/ru/articles/1113126/?utm_campaign=1113126&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/18/63/d3/1863d3e6084184f9c687c721bdaa58a1.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-27T12:07:45+00:00",
-   "category": "other"
-  },
-  {
-   "id": "90b2a76d97ad",
-   "title": "Глава Epic Games назвал фильтр Claude «мусором» после блокировки задачи по теории множеств",
-   "summary": "Основатель Epic Games Тим Суини рассказал, что Claude прервала его работу по теории множеств. По его словам, сервис Anthropic заподозрил дистилляцию — попытку использовать ответы одной нейросети для обучения другой.",
-   "link": "https://habr.com/ru/companies/speshu_ai/articles/1113148/?utm_campaign=1113148&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/07/71/de/0771de2e4dab93120a010474291bf9b1.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-27T12:02:57+00:00",
-   "category": "models"
   }
  ]
 }
