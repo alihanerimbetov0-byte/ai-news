@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:26:22.931652+00:00",
+ "updated": "2026-12-02T06:16:26.095040+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "6c905906ce9f",
+   "title": "white-box или black-box: сколько стоит нагрузочное тестирование в токенах",
+   "summary": "Я дал одному и тому же ИИ-агенту найти проблемы производительности в моём сервисе двумя способами: читая код (white-box) и только через API (black-box). Замерил токены, время и посчитал баги за каждый подход.",
+   "link": "https://habr.com/ru/articles/1114758/?utm_campaign=1114758&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4c/81/d8/4c81d8daac1e2bbb5c68366630f8da53.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T06:00:39+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "9d9b458686fe",
+   "title": "Разработчик представил LED‑значок для борьбы с дипфейками",
+   "summary": "Разработчик Дэвид Крамер представил The Protector — значок со светодиодами для борьбы с дипфейками. Устройство крепится к одежде и раз в секунду высвечивает комбинацию цветов.",
+   "link": "https://habr.com/ru/articles/1114818/?utm_campaign=1114818&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7c/c9/d7/7cc9d77375711b4e6b6e2a64b0728cda.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T04:58:53+00:00",
+   "category": "other"
+  },
+  {
+   "id": "48c34f6f8b42",
+   "title": "Почему один фильтр не защитит LLM-бота от prompt injection: шесть уроков с собственного эксперимента",
+   "summary": "Когда речь заходит о защите чат-бота от prompt injection, разговор обычно сводится к вопросу «какой фильтр поставить». Регулярные выражения, классификаторы, LLM-судья - каждый вариант обещает закрыть проблему.",
+   "link": "https://habr.com/ru/articles/1114808/?utm_campaign=1114808&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ca/04/36/ca04369a6e6c469c433af59f51df036d.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-02T04:20:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0b80c640d048",
+   "title": "Kandinsky Image SR 2.0",
+   "summary": "Kandinsky Image SR 2.0— модель повышения разрешения изображений. Она увеличивает ширину и высоту изображения в два или четыре раза.",
+   "link": "https://habr.com/ru/companies/sberbank/articles/1112616/?utm_campaign=1112616&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5e/b5/17/5eb5177445c9256e31c7c0c17d07b53b.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-02T04:04:31+00:00",
+   "category": "models"
+  },
   {
    "id": "1d4e63292176",
    "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-27T22:11:00+00:00",
    "category": "tools"
-  },
-  {
-   "id": "4891d829f40d",
-   "title": "Вайбкодинг для дизайнеров: разрешить нельзя запретить",
-   "summary": "Раньше дизайнер приносил макет в Figma и гифку с Dribbble: «Тут карточка выезжает с пружинкой, а при свайпе — лёгкий хаптик».",
-   "link": "https://habr.com/ru/articles/1113430/?utm_campaign=1113430&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/73/98/e2/7398e2e425d30f2f635007fe2082a80b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-27T21:28:42+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "13e999b1b57b",
-   "title": "ИИ-стоматолог для Planmeca: от поиска патологий на всей панораме к анализу каждого зуба",
-   "summary": "Исследовательский эксперимент на открытых данных. Это не медицинское изделие и не инструмент диагностики. Мне нужна была модель, которая работает на снимках конкретного оборудования, Planmeca 3D.",
-   "link": "https://habr.com/ru/articles/1113422/?utm_campaign=1113422&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/87/11/ab/8711ab3fb66164e9c88b891d774f0490.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-27T20:48:50+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3ab9a2a3c501",
-   "title": "OpenAI пошла в контратаку и обвинила Apple в краже секретов и попытках задушить конкурента",
-   "summary": "Компания OpenAI подала встречный иск против Apple, обвинив производителя iPhone в незаконном использовании коммерческих секретов и давлении на поставщиков оборудования.",
-   "link": "https://3dnews.ru/1151916",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/27/1151916/OpenAI_logo_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-27T20:31:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "dfe2badd460b",
-   "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-   "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer.",
-   "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_apple.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-27T19:38:37+00:00",
-   "category": "policy"
   }
  ]
 }
