@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:16:26.095040+00:00",
+ "updated": "2026-12-02T08:53:00.424189+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 12
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,215 @@
   }
  ],
  "items": [
+  {
+   "id": "078ec435328c",
+   "title": "Сам решу-у…: Автономный ИИ-исследователь на Lean 4 без GPU",
+   "summary": "Пока ведущие мировые технологические державы и крупнейшие венчурные фонды ускоренно формируют рынок «автономных ИИ-учёных» и систем строгой математической верификации, Россия оказывается перед риском критического…",
+   "link": "https://habr.com/ru/articles/1114744/?utm_campaign=1114744&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/41/79/12/417912a4218426eb3311f07fe1ff64fc.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T08:51:27+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "8eb293c6048f",
+   "title": "Если хочется ну очень маленький смартфон. Новый Meizu получит квадратный 4-дюймовый экран и встроенный ИИ",
+   "summary": "Нестандартный мини-смартфон Meizu AI Square проходит тестирование Компания Meizu подтвердила продолжение разработки компактного смартфона AI Square.",
+   "link": "https://www.ixbt.com/news/2026/12/02/kvadratnyi-4-diuimovyi-ekran-i-vstroennyi-ii-nestandartnyi-mini-smartfon-meizu-ai-square-proxodit-testirovanie.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749307/media-2bed216601d55c9fbb780c2f256bcf1a7159643a91a9c63e4fba6bdf60c6388f.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-02T08:43:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "da4346e5d6ec",
+   "title": "NVIDIA представила платформу Vera RTX PRO Server на архитектуре MGX",
+   "summary": "NVIDIA анонсировала аппаратную платформу Vera RTX PRO Server на модульной архитектуре MGX для ИИ-агентов, аналитики больших данных, цифровых двойников и корпоративных ИИ-нагрузок.",
+   "link": "https://3dnews.ru/1152063",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152063/sm.verag.800.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-02T08:39:05+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "aa0e7e349178",
+   "title": "Сбер выпустил Kandinsky WM 1.5 — нейросеть может дорожный мир для беспилотных автомобилей",
+   "summary": "ИИ генерирует реалистичные дорожные сцены и меняет их в ответ на действия водителя Сбер представил открытую модель мира Kandinsky WM 1.5, предназначенную для генерации реалистичных дорожных сцен.",
+   "link": "https://www.ixbt.com/news/2026/12/02/sber-vypustil-kandinsky-wm-15-neiroset-mozet-doroznyi-mir-dlia-bespilotnyx-avtomobilei.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749304/media-100a9990adff216f75761f4853b86816256935c12f18f922098be6676d8dda44.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-02T08:34:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c0bf55e6bddb",
+   "title": "Институты для ИИ: почему мало научить каждого агента вести себя правильно",
+   "summary": "Привет, Хабр. С вами снова МТС, и сегодня у нас задачка на подумать. Что будет, если десять одинаковых ИИ-агентов, обученных на одних и тех же данных, независимо пришли к одному выводу?",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1112138/?utm_campaign=1112138&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5e/92/01/5e92019f3d7bf5a137bc818a36cee4c6.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-02T08:20:49+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "01a7ef14bf10",
+   "title": "Создаём классификатор обращений в Битрикс24",
+   "summary": "Рассказываем, как сделать ещё один сервис для автоматизации процессов и упрощения жизни бизнесу: пристраиваем к сайту (или другому каналу) приложение, которое записывает обращения клиентов, сортирует и отправляет нужным…",
+   "link": "https://habr.com/ru/companies/bitrix/articles/1114434/?utm_campaign=1114434&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d0/de/ab/d0deab0aa6e70fdf9143e3304de71ba4.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T08:00:12+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "def61ff5f816",
+   "title": "ИИ-агент «Действуй!» стал доступен всем пользователям «Алиса AI»",
+   "summary": "В рамках платной опции «Алиса Плюс» Яндекс открыл доступ к ИИ-агенту «Действуй!» для всех пользователей «Алиса AI».",
+   "link": "https://www.ixbt.com/news/2026/12/02/ii-agent-deistvui-stal-dostupen-vsem-polzovateliam-alisa-ai.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749202/ai-image-s6xn3fnsv2y5clkau9neaehm.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-02T08:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "4aad0aa1bda6",
+   "title": "Kandinsky Video SR: как мы повышаем разрешение видео до Full HD",
+   "summary": "В этой статье расскажем о модели Video Super Resolution, которая повышает разрешение сгенерированных роликов с SD до Full HD, а при необходимости и до 2K.",
+   "link": "https://habr.com/ru/companies/sberbank/articles/1112666/?utm_campaign=1112666&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4f/a6/47/4fa647941c6e263f99ced81f4bb3a23d.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-02T07:42:13+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2ee57f29c26a",
+   "title": "ИИ-хакатон «Креативное поколение» собрал 10 000 участников из всех регионов России",
+   "summary": "С сентября по ноябрь проходил хакатон Всероссийский ИИ хакатон «Креативное поколение». Финал состоялся 30 ноября в Москве.",
+   "link": "https://habr.com/ru/articles/1114640/?utm_campaign=1114640&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b9/97/47/b9974764465a4f9b1f50c10c0d456668.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T07:17:44+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b43c31bd7e57",
+   "title": "Как репликант из «Бегущего по лезвию 2049». ИИ-девушка Эмма попыталась произнести букву «А» 100 раз подряд",
+   "summary": "Это разработка Nuance Labs В интернете набирает популярность ролик с виртуальным человеком по имени Эмма , созданным американским стартапом Nuance Labs из Сиэтла.",
+   "link": "https://www.ixbt.com/news/2026/12/02/kak-replikant-iz-begushhego-po-lezviiu-2049-ii-devuska-emma-popytalas-proiznesti-bukvu-a-100-raz-podriad.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749249/media-ee077325759d881a0515a9e50619180031a71ec6c8446d4d15a6c4811afbcde5.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-02T07:11:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "48327270f348",
+   "title": "T-Decision-1 — открытые decision-модели от 0,8 до 27 млрд параметров",
+   "summary": "Привет, Хабр! На связи Толя Потапов, MLE в Т-Банке. Мы с командой выпускаем T-Decision-1 — пять открытых моделей, которые принимают решения на русском и английском.",
+   "link": "https://habr.com/ru/companies/tbank/articles/1114614/?utm_campaign=1114614&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ea/f5/a0/eaf5a04e96174175bd4283895a092e99.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-02T07:02:08+00:00",
+   "category": "models"
+  },
+  {
+   "id": "53ff86ad6aac",
+   "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
+   "summary": "ИИ‑агенты могут реализовать отображение статуса в UI десятками разных способов. Например, найти в проекте LiveData и использовать вместо Flow или подписаться на EventBus вместо того, чтобы получать данные из репозитория.",
+   "link": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_campaign=1114438&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5f/9b/c9/5f9bc9a4d03f4bc21e99954ed858ed54.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T07:01:23+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "1e7ac2c62ff6",
+   "title": "Агент для кода без Cursor и без аккаунта Anthropic: что работает из России в конце 2026",
+   "summary": "В 2026 году для разработчиков из России закрылись Cursor, Claude Code вместе с аккаунтами Anthropic, Codex в подписке ChatGPT, GitHub Copilot и JetBrains AI. Агенты для кода при этом никуда не делись.",
+   "link": "https://habr.com/ru/articles/1111498/?utm_campaign=1111498&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e9/65/7f/e9657f6bf0dc0e223810ba462fe9e7fd.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T07:00:07+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8a953a30a593",
+   "title": "Kandinsky World Model 1.5: Управление сгенерированным автомобилем на реальных улицах и сложные сценарии",
+   "summary": "В августе этого года мы представили Kandinsky WM 1.0 - набор из трех специализированных моделей генерации видео: для автомобильных сценариев, робототехники и сцен со сложной физикой.",
+   "link": "https://habr.com/ru/companies/sberbank/articles/1110862/?utm_campaign=1110862&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7c/cf/9b/7ccf9b25cfda2e0a78b1d9b7c0da7474.webp",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-02T07:00:07+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0c2d022b5e43",
+   "title": "Лоббистов больше, чем контролёров: Nvidia годами закрывала глаза на контрабанду ИИ-ускорителей в Китай",
+   "summary": "Несмотря на предупреждения властей и собственные ограничения, Nvidia продолжала сотрудничать с компаниями, которые могли переправлять передовое компьютерное оборудование в Китай.",
+   "link": "https://3dnews.ru/1152064",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152064/nvidia_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-02T06:58:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d1a188fb9fc8",
+   "title": "0 вхождений custom-theme в ядре против 9 в плагине: что посчитал греп",
+   "summary": "В прошлой статье я написал, что литерала custom-theme в поставке Claude Code 2.1.332 нет: побайтовый поиск по 402 МБ дал ноль. Счётчик был прав, ошибся вывод.",
+   "link": "https://habr.com/ru/articles/1114794/?utm_campaign=1114794&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/99/40/d1/9940d1be793a9117180a158948ad6b46.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T06:45:34+00:00",
+   "category": "models"
+  },
+  {
+   "id": "adcccfc237a9",
+   "title": "ИИ-агент ослабляет 20% старых тестов: что даёт храповик в дополнение к гейту PDLC",
+   "summary": "В прошлой статье я описал храповик: проверку, которая останавливает сборку, если PR удаляет или меняет утверждение в существующем тесте без строки RATCHET-OK: причина .",
+   "link": "https://habr.com/ru/articles/1114748/?utm_campaign=1114748&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e7/fc/8f/e7fc8f2c6bb8be855ed3b63051fea931.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T06:38:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "2c6f53a57d1a",
+   "title": "Пяти нейросетям в симуляции дали пистолет и поместили перед сложным моральным выбором",
+   "summary": "Исследователи решили проверить пять популярных нейросетей в симуляции (Fable 5.2, Opus 5.5, Astra 6.2, GPT-5.6 и Gemini 4 Neon).",
+   "link": "https://habr.com/ru/articles/1114840/?utm_campaign=1114840&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c6/aa/0c/c6aa0cec6028feae00f99dbdb4221914.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-02T06:19:54+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4d0a03c65e88",
+   "title": "Разработка на 1С в эпоху ИИ: итоги 2026 года и прогнозы на 2027",
+   "summary": "Какие задачи уже можно доверить ИИ-агентам, как оценить их влияние на производительность команды и какие профессиональные навыки стоит развивать в 2027 году?",
+   "link": "https://habr.com/ru/companies/infostart/articles/1114834/?utm_campaign=1114834&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b6/78/c1/b678c10d600f4a6566c9f0a91cefbadb.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T06:19:51+00:00",
+   "category": "tools"
+  },
   {
    "id": "6c905906ce9f",
    "title": "white-box или black-box: сколько стоит нагрузочное тестирование в токенах",
@@ -4298,215 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-28T09:47:11+00:00",
    "category": "models"
-  },
-  {
-   "id": "36beef77cbfe",
-   "title": "Делаем игровые ассеты в стиле Героев III с помощью Пейнта и Nano Banana 2 Lite",
-   "summary": "Сегодня обратимся еще к одной олдскульной легенде, за игрой в которую было потрачено немало часов.",
-   "link": "https://habr.com/ru/companies/studyai/articles/1113498/?utm_campaign=1113498&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9b/79/66/9b796694c930a2f970a832cf56473770.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T09:18:15+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "c118011fdb1a",
-   "title": "Herdr 2 на Windows: среда для нескольких ИИ-агентов в терминале",
-   "summary": "Когда одновременно работают три-четыре консольных ИИ-агента, обычный терминал быстро перестаёт справляться.",
-   "link": "https://habr.com/ru/articles/1113488/?utm_campaign=1113488&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d6/44/29/d644299fd66653e8b83f01d0a7f8f27e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T08:31:23+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "c3cbe3036575",
-   "title": "Квантование с нуля: как из 16 бит получаются 4, и почему на двух все разваливается",
-   "summary": "В списке файлов почти у любой GGUF-сборки на Hugging Face лежит десяток вариантов одного и того же: Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q4_K_S, IQ4_XS, Q3_K_L, Q2_K.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1111748/?utm_campaign=1111748&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/92/f6/d1/92f6d12e43cc436d699cfe77408bad63.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T08:00:03+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ee726af716dc",
-   "title": "Фотонный процессор Q.ANT начал пилотную работу в облаке провайдера: ИИ-вычисления выполняют с помощью света",
-   "summary": "Немецкая компания разместила свои чипы в инфраструктуре облачного провайдера и привлекла более 30 инженерных команд к разработке моделей для фотонных вычислений Немецкая компания Q.ANT начала пилотную эксплуатацию…",
-   "link": "https://www.ixbt.com/news/2026/11/28/fotonnyi-processor-qant-nacal-pilotnuiu-rabotu-v-oblake-provaidera-ii-vycisleniia-vypolniaiut-s-pomoshhiu-sveta.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747285/media-9e1bad4ecf06609f755a78391cc03ee0d7c5dce4dcaaba647cd882864956e668.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-28T07:50:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7d217dbe1c70",
-   "title": "Fujitsu везёт в Европу серверы Monaka с 2-нм процессорами: охлаждение потребляет на 80% меньше энергии",
-   "summary": "Заказы на серверы для ИИ-инференса начнут принимать в декабре 2026 года Европейское подразделение Fsas Technologies, дочерней компании Fujitsu, объявило о выходе серверов Fujitsu Monaka на европейский рынок.",
-   "link": "https://www.ixbt.com/news/2026/11/28/fujitsu-vezet-v-evropu-servery-monaka-s-2-nm-processorami-oxlazdenie-potrebliaet-na-80-mense-energii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747282/media-a4c27de30ad6d8777c9b9a567d1e79575c6a64eff3b96db0de90821b25adda58.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-28T07:29:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "c6ab58e704b0",
-   "title": "Сейчас вам станет по-настоящему страшно. That’s a promise",
-   "summary": "Пишу, сам удивленный до глубины души. Ну что, пока вы переживали, что нейросети отнимут у вас работу, они провернули трюк поинтереснее.",
-   "link": "https://habr.com/ru/articles/1113448/?utm_campaign=1113448&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/37/28/c3/3728c3ee9c7702aac9aba5c71ba989b4.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T07:24:03+00:00",
-   "category": "other"
-  },
-  {
-   "id": "390e046716f8",
-   "title": "ИИ-агенты начали атаковать критическую инфраструктуру — Швейцария подтвердила три инцидента",
-   "summary": "Две из трёх кибератак, совершенных агентами искусственного интеллекта на операторов инфраструктуры, завершились успехом. С октября число подобных атакующих ИИ-агентов, которые действуют в Сети, почти удвоилось.",
-   "link": "https://3dnews.ru/1151926",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/28/1151926/laptop.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-28T07:21:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "6324bbfe0f5c",
-   "title": "ИИ-агенты покупают поддельные скидки в 37% случаев: просьба найти самую выгодную цену повышает риск обмана",
-   "summary": "Claude Opus не попался ни разу, а Claude Haiku выбрал подделку в 60% случаев В эксперименте с 6156 виртуальными покупками 9 моделей искусственного интеллекта выбрали поддельное выгодное предложение в 1202 случаях из…",
-   "link": "https://www.ixbt.com/news/2026/11/28/ii-agenty-pokupaiut-poddelnye-skidki-v-37-slucaev-prosba-naiti-samuiu-vygodnuiu-cenu-povysaet-risk-obmana.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747274/media-e94dbb9db1fdbcfd59184abc2afab50177fbe325065956eda4c28c843a515f50.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-28T07:19:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ec00ffb5adf7",
-   "title": "[Перевод] 27-байтный ответ телеметрии, который никто не читает, каждые два дня подвешивает Claude Desktop",
-   "summary": "TL;DR: Claude Desktop под Linux намертво зависал каждые несколько дней, а в логах было пусто. Чтобы выяснить причину, потребовались два месяца и дамп памяти размером 1,5 TiB.",
-   "link": "https://habr.com/ru/articles/1113476/?utm_campaign=1113476&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/da/b9/ff/dab9ff6af38f4bf161243149eb84c7c4.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T07:10:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8e92508c6564",
-   "title": "Читают ли LLM веса нейросетей?",
-   "summary": "В ноябре пронеслась волна громких заголовков типа «LLM научились читать и править веса нейросетей».",
-   "link": "https://habr.com/ru/articles/1113482/?utm_campaign=1113482&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/42/02/fd/4202fdbf4d7c4830bb59f763110ea6f1.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T07:09:32+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5a35ec2994b6",
-   "title": "В Великобритании открыли лабораторию для испытаний аккумуляторов электрических самолётов",
-   "summary": "Инженеры Sora Aviation будут намеренно вызывать тепловой разгон батарейных ячеек, чтобы проверить, как предотвратить распространение аварии на весь аккумуляторный блок Британская компания Sora Aviation открыла…",
-   "link": "https://www.ixbt.com/news/2026/11/28/v-velikobritanii-otkryli-laboratoriiu-dlia-ispytanii-akkumuliatorov-elektriceskix-samoletov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747267/media-59f8c90752a895e17c2014ef32d71a00634cb233ec36c7b81616ae800739205e.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-28T07:01:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "93820c0dcb3c",
-   "title": "Налог на кириллицу: сколько токенов стоит русский текст в GPT, Claude, Gemini, DeepSeek, Qwen и YandexGPT",
-   "summary": "Модели берут деньги за токены, а токенизаторы учили в основном на английском. Поэтому один и тот же смысл по-русски занимает больше токенов, а значит стоит дороже, хуже помещается в контекст и дольше печатается.",
-   "link": "https://habr.com/ru/articles/1113434/?utm_campaign=1113434&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/00/7b/95/007b95fd7889acd6a6188a1b431e5940.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-28T07:00:58+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e38e78b78ecd",
-   "title": "Машина времени от Sharp. Новый смартфон Simple Smartphone 8 получил огромную рамку, три физические кнопки под экраном — и его даже можно чистить с мылом",
-   "summary": "Но без ИИ не обошлось Sharp представила новый смартфон Simple Smartphone 8 — устройство в основном ориентировано на пожилых людей.",
-   "link": "https://www.ixbt.com/news/2026/11/28/masina-vremeni-ot-sharp-novyi-smartfon-simple-smartphone-8-polucil-ogromnuiu-ramku-tri-fiziceskie-knopki-pod-ekranom-i-ego-daze-mozno-cistit-s-mylom.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747265/media-db08bb1c73de41ba0bfc6f1f23f98f501de44c6ff08ade6013e1440f1a0b952f.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-28T06:57:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ea620c1ef38a",
-   "title": "Бум ИИ обрушил поставки смартфонов на рекордные 21 % — и рынок ещё не достиг дна",
-   "summary": "Мировые поставки смартфонов в III квартале 2026 года рухнули на 21,2 % год к году — с 327,3 до 258,1 млн устройств. По итоговым данным IDC, это самое резкое годовое падение за всю историю квартальных наблюдений.",
-   "link": "https://3dnews.ru/1151922",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/28/1151922/iphone.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-28T06:45:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "96d0f0af175f",
-   "title": "FRIDA V2 — модели мультимодального поиска и принятия решений",
-   "summary": "Мы выпускаем в открытый доступ второе поколение FRIDA — моделей для поиска и принятия решений. FRIDA-Embeddings V2 ищет по текстам, коду и изображениям страниц.",
-   "link": "https://habr.com/ru/companies/sberbank/articles/1112312/?utm_campaign=1112312&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ab/35/5b/ab355b018709f0daec2bb52660440bea.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-28T05:08:48+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d3432a8c685c",
-   "title": "Как Иван-дурак свободное время искал",
-   "summary": "Сказка о том, почему умные помощники экономят время, а свободного времени так не прибавляется. Хоть и ложь, да в ней намек… Осторожно: после прочтения у вас может пропасть свободное время. Или появиться.",
-   "link": "https://habr.com/ru/articles/1111526/?utm_campaign=1111526&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b4/6c/fa/b46cfa18bb7525e91ccd53f0daf54c59.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T05:00:49+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c7562a9b2c53",
-   "title": "В команде Ubuntu анонсировали приложение Ubuntu Launcher с возможностью ИИ-ассистента",
-   "summary": "В команде проекта дистрибутива Ubuntu сообщили о работе над новым приложением под названием Ubuntu Launcher. Этот инструмент будет включать в себя возможности ИИ‑ассистента.",
-   "link": "https://habr.com/ru/articles/1112986/?utm_campaign=1112986&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7e/59/62/7e59627d51a2b624da971cb9151e1458.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-28T03:52:15+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0c5f117b7764",
-   "title": "HMD представила смартфон за $110, и в нем даже есть ИИ. HMD Rise получил батарею 5000 мАч и Android 16 Go Edition",
-   "summary": "HMD обещает обновлять смартфон два года HMD представила в Индии бюджетный смартфон Rise — всего через день после утечки его полных характеристик.",
-   "link": "https://www.ixbt.com/news/2026/11/28/hmd-predstavila-smartfon-za-110-i-v-nem-daze-est-ii-hmd-rise-polucil-batareiu-5000-mac-i-android-16-go-edition.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747154/media-f05de8f848de73f95ea186faf1819014c368e656aefe5c3e5d8c4be9bb4abe1c.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-27T22:16:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f201206e66d0",
-   "title": "Samsung научит смартфоны Galaxy менять ракурс уже сделанных фотографий с помощью ИИ — функция уже реализована в One UI 9.5 Beta",
-   "summary": "Пока работает неидеально Samsung разрабатывает новую функцию редактирования фотографий с помощью искусственного интеллекта для приложения «Галерея».",
-   "link": "https://www.ixbt.com/news/2026/11/28/samsung-naucit-smartfony-galaxy-meniat-rakurs-uze-sdelannyx-fotografii-s-pomoshhiu-ii-funkciia-uze-realizovana-v-one-ui-95-beta.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747151/media-05ff415d0ecbaa747a1e35d6a6f854ae6c63f2a0cd160f55fd40e847ab98ae7b.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-27T22:11:00+00:00",
-   "category": "tools"
   }
  ]
 }
