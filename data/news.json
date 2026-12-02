@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:08:16.338867+00:00",
+ "updated": "2026-12-02T22:07:59.291723+00:00",
  "categories": [
   {
    "id": "models",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "MIT Tech Review",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "TechCrunch",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "b83fa775fd78",
+   "title": "Kioxia рванула на 40 % и обошла Micron — рынок NAND вырос на четверть на спросе со стороны ИИ",
+   "summary": "Совокупная выручка пяти крупнейших производителей флеш-памяти NAND по итогам III квартала 2026 года превысила $86,25 млрд, увеличившись на 25,2 % по сравнению с предыдущим кварталом.",
+   "link": "https://3dnews.ru/1152110",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152110/Kioxia_NAND_Flash_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-02T20:54:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "757b7357537d",
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-02T20:46:53+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d14cd1248cfc",
+   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+   "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon.",
+   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-02T20:37:49+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a6c9f6cac822",
+   "title": "Tesla и SpaceX представили ИИ-модель Groktimus — она может играть в Diablo IV, но предназначена не для этого",
+   "summary": "Tesla и SpaceX представили Groktimus — новую ИИ-модель, которая способна играть в Diablo IV, наблюдая за экраном и используя мышь и клавиатуру так же, как это делает человек.",
+   "link": "https://3dnews.ru/1152109",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152109/qwdqwdqdqd.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-02T20:29:00+00:00",
+   "category": "models"
+  },
   {
    "id": "f2921a416040",
    "title": "The demand for frontier intelligence",
@@ -1253,6 +1297,17 @@
    "category": "models"
   },
   {
+   "id": "a7ba952ed867",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-02T01:05:00+00:00",
+   "category": "business"
+  },
+  {
    "id": "472e764eb88a",
    "title": "Bringing dots to more people in ChatGPT",
    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
@@ -1262,6 +1317,17 @@
    "lang": "en",
    "date": "2026-12-02T00:00:00+00:00",
    "category": "tools"
+  },
+  {
+   "id": "d477ee79a8a9",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "summary": "",
+   "link": "https://huggingface.co/blog/voice-code-bench",
+   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-02T00:00:00+00:00",
+   "category": "other"
   },
   {
    "id": "1d4e63292176",
@@ -4441,72 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-29T14:23:56+00:00",
    "category": "models"
-  },
-  {
-   "id": "67a5b7d0f284",
-   "title": "MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение",
-   "summary": "Года два назад подключение любого внешнего инструмента к LLM было сложной ручной работой — свой формат, свои костыли, свои обёртки и интеграции.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1113750/?utm_campaign=1113750&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4a/59/94/4a5994aaaf94e5ca14c60b7ee3bd4d14.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T14:21:51+00:00",
-   "category": "models"
-  },
-  {
-   "id": "06516d19cf37",
-   "title": "Прогноз клиентской базы, или Туда и обратно: от простых моделей до нейросетей",
-   "summary": "«Всё уже работает, нужно просто немного улучшить» – самая подозрительная формулировка задачи.",
-   "link": "https://habr.com/ru/articles/1104300/?utm_campaign=1104300&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1c/7a/f4/1c7af4072bf9f218bff8583cdbf7b2f1.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-29T14:11:49+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8b3104494f90",
-   "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-   "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's…",
-   "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-29T14:00:22+00:00",
-   "category": "models"
-  },
-  {
-   "id": "12f3ea2465d4",
-   "title": "Доказал бы да Lean: как мы строим гибридную верификацию и почему ИИ-пруверы ломаются о реальность",
-   "summary": "Строим Q-Space - гибридную систему поиска и верификации доказательств на Lean 4, работающую на обычном процессоре, без видеокарт.",
-   "link": "https://habr.com/ru/articles/1113746/?utm_campaign=1113746&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6c/9f/9a/6c9f9a3c676be99d1831bf92e16af7fc.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T13:33:24+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "efd8786e052d",
-   "title": "Кто вправе замедлить ИИ?",
-   "summary": "Структурная власть на скорости машин, часть вторая. 29 ноября 2026 года. 14 сентября Дональду Трампу для контроля над ИИ хватало « сильного и умного президента ».",
-   "link": "https://habr.com/ru/articles/1113742/?utm_campaign=1113742&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1113742/65cdd60795d1d436c28bbe5c0c2e4ea0/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T13:32:36+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b186f38ac9c5",
-   "title": "Google готовит ИИ-ускоритель с 512 ГБ памяти на одном чипе",
-   "summary": "Десятое поколение TPU может получить кастомную память HBM5, а к разработке её управляющей логики привлекут MediaTek Google, по данным южнокорейского издания Economy Tribune, разрабатывает специальную версию…",
-   "link": "https://www.ixbt.com/news/2026/11/29/google-gotovit-ii-uskoritel-s-512-gb-pamiati-na-odnom-cipe.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747786/media-edcfe33bfddcb364208a4a5918e191af57efb4111110377980a4e768f27189f5.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-29T12:51:00+00:00",
-   "category": "hardware"
   }
  ]
 }
