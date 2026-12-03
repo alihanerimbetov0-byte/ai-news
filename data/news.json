@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:06:44.216279+00:00",
+ "updated": "2026-12-03T02:37:36.051141+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "c3f4a4d6dd26",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-03T02:10:36+00:00",
+   "category": "business"
+  },
+  {
+   "id": "836cbb513607",
+   "title": "Как я работаю с нейросетями, часть 2: дистрибутивы Kubernetes, языки программирования и управление инфораструктурой",
+   "summary": "Это вторая часть гайда о том, как я работаю с нейросетями. В первой части я рассказал о правилах, памяти, панели проектов, связке Claude с Codex и Kimi и о работе с клиентами.",
+   "link": "https://habr.com/ru/companies/aenix/articles/1115298/?utm_campaign=1115298&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b4/3d/ef/b43defe32bd140c8f7ac8ec1ca830755.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T01:48:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8530e62e0bf6",
+   "title": "Два KMP-приложения для Android и iOS за два дня с помощью OpenCode, GigaChat 4 и Figma",
+   "summary": "Решил протестировать связку OpenCode с бесплатным в тестовом режиме GigaChat-4-708B-A41t в реальной разработке.",
+   "link": "https://habr.com/ru/articles/1113826/?utm_campaign=1113826&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f1/de/12/f1de12d2924921f4f80c10023f6f3a86.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T01:46:42+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "960e668ee7a3",
+   "title": "Нейрослоп на досуге, или Где всё-таки обитают человекопауки",
+   "summary": "На досуге я иногда общаюсь с ИИ на разные, зачастую совершенно фантастические темы.",
+   "link": "https://habr.com/ru/articles/1115296/?utm_campaign=1115296&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/04/5f/85/045f85cd4f3224a33f9e3db97c349c6a.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T01:04:17+00:00",
+   "category": "other"
+  },
   {
    "id": "a5fd687388c6",
    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -195,6 +239,17 @@
    "lang": "en",
    "date": "2026-12-02T20:00:00+00:00",
    "category": "models"
+  },
+  {
+   "id": "94e1925493f4",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "link": "https://openai.com/business/customer-stories/leave-a-nest",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-02T20:00:00+00:00",
+   "category": "other"
   },
   {
    "id": "7dd042b502ca",
@@ -1361,6 +1416,28 @@
    "lang": "en",
    "date": "2026-12-02T00:00:00+00:00",
    "category": "other"
+  },
+  {
+   "id": "257bab04e1f6",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "link": "https://openai.com/business/customer-stories/godaddy",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-02T00:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f9f78bf75028",
+   "title": "Momentic builds software tests that adapt as products change",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-02T00:00:00+00:00",
+   "category": "models"
   },
   {
    "id": "1d4e63292176",
@@ -4430,83 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-29T17:11:02+00:00",
    "category": "other"
-  },
-  {
-   "id": "a697c9ace7bb",
-   "title": "В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запрещено",
-   "summary": "Пока непонятно, самостоятельная это разработка, или китайцы помогли В Северной Корее представили собственный ИИ-чат-бот под названием AI Service System 1.0, Fountain of Wisdom» («Источник мудрости»).",
-   "link": "https://www.ixbt.com/news/2026/11/29/v-severnoi-koree-predstavili-ii-cat-bot-istocnik-mudrosti-politiku-emu-obsuzdat-zapreshheno.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747881/media-8d76bf37a1d4493370fb90832eb5e3391a10d7e109acee88736130db7bf10d6f.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-29T16:58:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ff21e804603c",
-   "title": "Композиция состояний RWKV7",
-   "summary": "https://github.com/RafaelUI/state-composition Аннотация Рекуррентная языковая модель считывает документ в состояние фиксированного размера.",
-   "link": "https://habr.com/ru/articles/1113782/?utm_campaign=1113782&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/49/eb/7b/49eb7b1e69c73a492cfb01362cd57c2d.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-29T16:44:56+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6b79766b8bac",
-   "title": "Мой метод работы с ИИ. Почему хайповый агент хорош не во всём, где теряется замысел",
-   "summary": "Эта статья - не про Skill промпты и не про “заработок на нейросетях за выходные”.",
-   "link": "https://habr.com/ru/articles/1113778/?utm_campaign=1113778&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/95/25/ee/9525eee81f80aeb1905e6ebc9ea78e0e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T16:09:27+00:00",
-   "category": "research"
-  },
-  {
-   "id": "bb2354217e56",
-   "title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-   "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet.",
-   "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-29T15:40:31+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ab5e1d380a43",
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-29T15:36:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "48426388bbe4",
-   "title": "Google вернулась в лидеры гонки ИИ — глава DeepMind рассказал, что именно помогло",
-   "summary": "После успеха новых версий большой языковой модели Gemini — Argon, Carbon, Hydrogen и Neon — компания Google (входит в холдинг Alphabet) вернулась в число лидеров ИИ, заявил изданию Financial Times Корай Кавукджуоглу…",
-   "link": "https://3dnews.ru/1151943",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/29/1151943/1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-29T15:26:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a00ae726622a",
-   "title": "Phasm: зачем я написал свою нативную IDE вокруг терминала и AI-агентов",
-   "summary": "Почти год из всей Android Studio я пользуюсь только терминалом с CLI-агентами, деревом файлов и git diff.",
-   "link": "https://habr.com/ru/articles/1113764/?utm_campaign=1113764&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2f/27/33/2f27330b0a5b604d362e2853a9fef006.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T15:19:37+00:00",
-   "category": "tools"
   }
  ]
 }
