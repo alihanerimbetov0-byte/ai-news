@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:07:59.291723+00:00",
+ "updated": "2026-12-03T00:06:44.216279+00:00",
  "categories": [
   {
    "id": "models",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "MIT Tech Review",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "a5fd687388c6",
+   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+   "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/master/pass/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-03T00:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d103859337e6",
+   "title": "Как я с помощью ИИ добавил в grub4dos 0.46 поддержку разделов NT 3.1 и заодно починил другие баги NTFS",
+   "summary": "В мире ретрокомпьютинга Grub4DOS — главный швейцарский нож для мультизагрузки на старом железе. Но в его драйвере файловых систем годами оставалось одно обидное слепое пятно.",
+   "link": "https://habr.com/ru/articles/1115286/?utm_campaign=1115286&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b1/14/ff/b114ff335909e1f10309a2c133efb5d5.PNG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-02T23:41:12+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5d59fe2e3648",
+   "title": "Новая статья: ИИтоги ноября 2026 г.: Элис? Да кто такая Элис?!",
+   "summary": "Имя шпионки, которая всего через несколько дней оказалась вроде как и не шпионкой, для мирового рынка ИИ в актуальном его состоянии — более чем говорящее",
+   "link": "https://3dnews.ru/1151994",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1151994/sm.ai-nov-01.800.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-02T21:00:01+00:00",
+   "category": "research"
+  },
   {
    "id": "b83fa775fd78",
    "title": "Kioxia рванула на 40 % и обошла Micron — рынок NAND вырос на четверть на спросе со стороны ИИ",
@@ -4474,39 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-29T15:19:37+00:00",
    "category": "tools"
-  },
-  {
-   "id": "f849ac5a8870",
-   "title": "Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest",
-   "summary": "В первой части я считал, какие кнопки наши UI-тесты ни разу не нажали. Отчёт получился, но остался вопрос: что делать с его результатами.",
-   "link": "https://habr.com/ru/articles/1113752/?utm_campaign=1113752&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/93/1a/d6/931ad69d3bc1e02b03b3a13fa215478c.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T14:37:17+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b02fc1d8f907",
-   "title": "Когнитивный симбиот человека и AI",
-   "summary": "При работе с AI можно заметить, как меняется процесс мышления. Вы начинаете с идеи. Машина предлагает интерпретацию, вы уточняете мысль, обнаруживаете неожиданные решения.",
-   "link": "https://habr.com/ru/articles/1113684/?utm_campaign=1113684&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4e/0d/9d/4e0d9d504a9c2424499185b1fa587b06.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T14:31:15+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8c8bd6b6eb31",
-   "title": "Claude встроил в себя четыре сервиса: что из ноябрьских обновлений правда закрывает рутину",
-   "summary": "Anthropic за ноябрь добавила в Claude заметки со встреч, доски, таблицы и дашборды, а следом — единый каталог плагинов, Claude Ship, темы и Code Mode в Claude Code и советника на Fable.",
-   "link": "https://habr.com/ru/articles/1113708/?utm_campaign=1113708&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6a/d6/20/6ad6201cb794343c36b927e56e79c5f5.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T14:23:56+00:00",
-   "category": "models"
   }
  ]
 }
