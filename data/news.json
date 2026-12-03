@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:03:07.981882+00:00",
+ "updated": "2026-12-03T23:57:25.645763+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "7b3f4e64074c",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-03T22:22:38+00:00",
+   "category": "business"
+  },
+  {
+   "id": "49a5d19d0478",
+   "title": "Google сделала редактор для вайб-геймдева — Pillowfort позволяет собирать 2D- и 3D-игры по текстовым описаниям или эскизам",
+   "summary": "Компания Google представила Pillowfort — экспериментальную онлайн-платформу от Google Labs, созданную для совместной работы разработчиков и искусственного интеллекта над видеоиграми.",
+   "link": "https://3dnews.ru/1152174",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152174/fwfqwedqwdqwd.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T22:14:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d574763301c7",
+   "title": "Jensen Huang’s Story Keeps Changing",
+   "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+   "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+   "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-03T22:13:08+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "ee362564c42a",
+   "title": "Приватность покинула чат: новые ИИ-помощники в Apple Watch незаметно записывают разговоры окружающих",
+   "summary": "Изучение грядущих ИИ-функций Siri Recap и Live Rewind для Apple Watch вызвало у журналистов и первых тестировщиков серьёзные вопросы в части конфиденциальности.",
+   "link": "https://3dnews.ru/1152171",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152171/apple_watch.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T22:01:00+00:00",
+   "category": "tools"
+  },
   {
    "id": "fd57f5328964",
    "title": "Ни строчки кода без правила, или Как держать ИИ‑агентов в рамках спецификации",
@@ -4462,50 +4506,6 @@
    "source": "3DNews",
    "lang": "ru",
    "date": "2026-11-30T19:40:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "eb0fad5dcaad",
-   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-   "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds.",
-   "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-30T19:38:08+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "4fed8b740f7b",
-   "title": "Nvidia ограничит удалённый доступ к своим ускорителям для ИИ по всему миру",
-   "summary": "Компания ужесточит проверки Компания Nvidia объявила о расширении своих программ по соблюдению экспортного контроля.",
-   "link": "https://www.ixbt.com/news/2026/11/30/nvidia-ogranicit-udalennyi-dostup-k-svoim-uskoriteliam-dlia-ii-po-vsemu-miru.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748483/media-b1a923115bb10f70ad57e58733cfb8e5b286c0a7ffe7ea5182ab68897260088a.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-30T19:33:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ae4866d8b702",
-   "title": "Amazon бросила вызов Microsoft, представив аналоги Word и Excel со встроенным ИИ",
-   "summary": "Облачное подразделение Amazon Web Services (AWS) анонсировало собственный пакет офисных приложений со встроенными ИИ-агентами.",
-   "link": "https://3dnews.ru/1151985",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151985/aws_title.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T19:27:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0bb3b29a0dc5",
-   "title": "Архитектура как рельсы для ИИ-агента",
-   "summary": "Привет, Хабр. В этой статье я хочу поделиться наблюдением, к которому пришёл, пока писал на Go сервис для проведения ретроспектив в Agile-командах.",
-   "link": "https://habr.com/ru/articles/1114212/?utm_campaign=1114212&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/57/70/c8/5770c832cb2ea78ac0e7c769fb181df0.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T19:17:30+00:00",
    "category": "tools"
   }
  ]
