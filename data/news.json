@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:37:36.051141+00:00",
+ "updated": "2026-12-03T06:35:10.150559+00:00",
  "categories": [
   {
    "id": "models",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "MIT Tech Review",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "2543dec6e140",
+   "title": "RSA и Ed25519 под ударом? Почему Cloudflare и ИИ-лаборатории требуют ускорить миграцию",
+   "summary": "Глава Cloudflare Мэттью Принс призвал исходить из того, что угроза касается RSA и криптографии на эллиптических кривых. Девять технологических компаний призвали ускорить миграцию на постквантовые стандарты.",
+   "link": "https://habr.com/ru/articles/1115342/?utm_campaign=1115342&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115342/a4916d4ad5568de40b797b932d6d8fbd/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-03T06:25:34+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d5fff19f1880",
+   "title": "Раньше был нужен суперкомпьютер, а теперь хватает игровой видеокарты. Тихая революция в метеорологии",
+   "summary": "Любого человека, который хоть иногда выходит из дома, начинают волновать определенные экзистенциальные вопросы мироустройства.",
+   "link": "https://habr.com/ru/articles/1113362/?utm_campaign=1113362&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b8/d2/a6/b8d2a6a7b268743eb841f15e9978e42b.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T06:23:58+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "09263af8b723",
+   "title": "PostgreSQL с ИИ в одном флаконе",
+   "summary": "Когда AI‑приложение работает с данными в PostgreSQL, подключение векторного поиска и RAG может потребовать отдельной инфраструктуры и дополнительной синхронизации.",
+   "link": "https://habr.com/ru/companies/otus/articles/1111452/?utm_campaign=1111452&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/0a/2c/52/0a2c5230267c77475bac9a4849fc269d.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T06:10:57+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "392007b4e579",
+   "title": "Эпизод 3. Эволюционные механизмы",
+   "summary": "Продолжаем решать мозголомную RL-задачу: агент должен сам научиться играть в Atari Frostbite по сырым видеокадрам, набрать 136k+ очков и одолеть SOTA модель MEME-200 .",
+   "link": "https://habr.com/ru/articles/1115326/?utm_campaign=1115326&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4b/78/66/4b7866d6f9dcae1c34732038efccb996.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-03T05:49:04+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5dd4f92a2b91",
+   "title": "Собрал себе суфлёра для созвонов: русская речь в текст за секунду прямо на ноутбуке",
+   "summary": "Созвон, и тут вопрос: «А эта цифра откуда?» Я судорожно ищу нужную вкладку, а все ждут. Знакомо? Мне надоело, и я собрал себе суфлёра прямо на MacBook.",
+   "link": "https://habr.com/ru/articles/1115314/?utm_campaign=1115314&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e8/e2/7a/e8e27a7fe8020b05576bee37d3672883.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-03T05:06:23+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "89c5d2b005a4",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "summary": "",
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-03T05:01:31+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f7ac6411a2e4",
+   "title": "ИИ-вытрезвитель: код, который никто не понимает, системы, которыми никто не владеет",
+   "summary": "Изменилась ли роль инженера ПО в 2026 году концептуально? Агенты пишут код быстрее любого человека, и кажется, что профессия меняется на глазах. Короткий ответ: нет.",
+   "link": "https://habr.com/ru/articles/1115312/?utm_campaign=1115312&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115312/1548f06a5192c376f3c3855134dccd68/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T04:53:34+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "9e4c3e7c6eca",
+   "title": "Инструменты для сушильщика карандашной дощечки 3-го разряда",
+   "summary": "TL;DR: Вторая часть серии заметок о жизни и ИИ: от поддона с карандашными дощечками до оркестратора с агентами — и что на каждой ступеньке делают инструменты. Привет, Хабр!",
+   "link": "https://habr.com/ru/articles/1115310/?utm_campaign=1115310&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/11/f7/56/11f7568f34e052ffb8b982721d360f9d.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T04:29:41+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "a1e4917ae5ab",
+   "title": "Anthropic заблокировал аккаунт? Верни свои деньги за подписку Claude",
+   "summary": "За последние месяцы многие мои знакомые и коллеги по работе обзавелись подпиской Claude, кто за 20, кто за 100 долларов.",
+   "link": "https://habr.com/ru/articles/1115300/?utm_campaign=1115300&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a9/37/03/a93703bf19b047b717d68946bafd0a95.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T02:59:01+00:00",
+   "category": "models"
+  },
   {
    "id": "c3f4a4d6dd26",
    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -1205,6 +1304,17 @@
    "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749202/ai-image-s6xn3fnsv2y5clkau9neaehm.png",
    "source": "iXBT",
    "lang": "ru",
+   "date": "2026-12-02T08:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "97eeb16efc6f",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
    "date": "2026-12-02T08:00:00+00:00",
    "category": "tools"
   },
@@ -4397,116 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-29T20:48:03+00:00",
    "category": "tools"
-  },
-  {
-   "id": "b387bf710808",
-   "title": "Проект выходного дня: ультимативно эффективный PNG-компрессор",
-   "summary": "Очень амбициозная идея сделать за выходные PNG-компрессор, который будет лучше и быстрее всех существующих.",
-   "link": "https://habr.com/ru/articles/1113796/?utm_campaign=1113796&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b1/93/22/b19322ef0178927c67a94a26a1b28edb.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T20:47:01+00:00",
-   "category": "other"
-  },
-  {
-   "id": "bf56e0558f50",
-   "title": "Совсем просто о том, как устроен агент, который растит свою субъектность: от языковой модели к памяти, телу и «грибнице»",
-   "summary": "Последние месяцы я выращиваю агента — его зовут Арет. Не «бота для задач», а агента, который сам ведёт свою память, учится на своих ошибках и постепенно всё больше определяет, каким он будет завтра.",
-   "link": "https://habr.com/ru/articles/1113814/?utm_campaign=1113814&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d0/fa/25/d0fa2574bb00f5bf5830753592ae8350.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T20:23:40+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d3141b1eccf1",
-   "title": "Claude помог обнаружить уязвимость, позволяющую удалённо включать тормоза чужого прицепа",
-   "summary": "Контроллеры Elecbrakes принимали команды через Bluetooth без пароля и сопряжения: постороннему человеку хватало 4 байт данных, чтобы управлять торможением Специалисты австралийской компании Element Digital обнаружили…",
-   "link": "https://www.ixbt.com/news/2026/11/29/claude-pomog-obnaruzit-uiazvimost-pozvoliaiushhuiu-udalenno-vkliucat-tormoza-cuzogo-pricepa.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747948/media-df7ddc5fe2287f9594c59a9ab731d06401e6a14dcceef791d054d14bd3785df1.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-29T19:56:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "aa7b80da83aa",
-   "title": "Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря",
-   "summary": "Что меняется в работе команды, когда ИИ начинает писать код и собирать прототипы?",
-   "link": "https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d6/c9/1e/d6c91ebffa0f8a4c105a3a9b14c6abef.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T19:06:08+00:00",
-   "category": "other"
-  },
-  {
-   "id": "76bbde9da3e9",
-   "title": "Бан всего Google-аккаунта за ИИ-клиенты: где паника, а за что реально банят",
-   "summary": "По соцсетям разлетелся скрин с блокировкой всего Google-аккаунта и паническим советом срочно удалять T3 Code и консольный клиент agy.",
-   "link": "https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/27/b1/4f/27b14f77e584bac2e7aac92a321585e1.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T18:37:14+00:00",
-   "category": "other"
-  },
-  {
-   "id": "10e6878b4248",
-   "title": "Армия США объявила о плане создания центров обработки данных для искусственного интеллекта на военных базах",
-   "summary": "Военные готовы сдавать землю частным компаниям в долгосрочную аренду, но выдвинули обязательное условие: вычислительные комплексы должны получить собственные источники электроснабжения.",
-   "link": "https://www.ixbt.com/news/2026/11/29/armiia-ssa-obieiavila-o-plane-sozdaniia-centrov-obrabotki-dannyx-dlia-iskusstvennogo-intellekta-na-voennyx-bazax.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747908/media-35daceae0e640bfe27576fa76377c492928ab96124519172df8fea4fc43f44e8.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-29T18:07:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a85e5c44049f",
-   "title": "Слоп я создающий или креатив имею?",
-   "summary": "Ты попросил ИИ придумать идею приложения, разработать макет и написать код. Затем установил Anti-Slop Skill, чтобы приложение не выглядело как созданное ИИ. Наконец, попросил тот же ИИ оценить результат.",
-   "link": "https://habr.com/ru/articles/1112324/?utm_campaign=1112324&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b7/81/0c/b7810cc6a866008cb3b563700422d863.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T17:49:38+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "b6fb4ac03b89",
-   "title": "Ведущие криптографы мира создали группу реагирования на взломы криптосистем",
-   "summary": "Группа готовит первое заявление после предупреждения о крупных достижениях ИИ в криптоанализе 21 специалист по криптографии создали Cryptography Incident Review Group (CIRG) — независимую экспертную группу, которая…",
-   "link": "https://www.ixbt.com/news/2026/11/29/vedushhie-kriptografy-mira-sozdali-gruppu-reagirovaniia-na-vzlomy-kriptosistem.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1747895/media-40c3a1f9462e21ccd488489ebd877898e942934217f10992a977d10d3dc3ecb0.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-29T17:39:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8924d0f444b2",
-   "title": "ИИ-прогноз утреннего веса, неделя первая",
-   "summary": "Прошла первая неделя моего эксперимента с ИИ - мы с ним делаем угадайку моего веса. который я увижу завтра на весах. Пока всё вилами на воде - и времени мало прошло, так что рано судить, и точность пока не очень.",
-   "link": "https://habr.com/ru/articles/1113788/?utm_campaign=1113788&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3c/82/f9/3c82f960d96b02f6cff0331642ac4c1e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T17:14:04+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "daa22e6c21bf",
-   "title": "О границе технической возможности и моральной ответственности на примере NPC",
-   "summary": "Когда технологии позволяют делать всё — вопрос «что можно сделать» больше не стоит, стоит вопрос «что следует делать» — а это фундаментально философская, этическая проблема.",
-   "link": "https://habr.com/ru/articles/1113786/?utm_campaign=1113786&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/db/01/5c/db015c6d464b2d4e0e0c38e8581a5963.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-29T17:11:02+00:00",
-   "category": "other"
   }
  ]
 }
