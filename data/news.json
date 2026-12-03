@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:09:40.198489+00:00",
+ "updated": "2026-12-03T22:03:07.981882+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,13 +43,13 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "Hugging Face",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "fd57f5328964",
+   "title": "Ни строчки кода без правила, или Как держать ИИ‑агентов в рамках спецификации",
+   "summary": "Вайб-кодинг быстрый, но подходит главным образом для разовых задач , не требующих долгосрочной поддержки и понимания технической реализации. Традиционный подход часто сфокусирован на коде и технологии.",
+   "link": "https://habr.com/ru/articles/1115708/?utm_campaign=1115708&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ac/fa/db/acfadb7ae7d4fdaed27cce43f8569994.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T21:38:35+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "179f3baca034",
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "summary": "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform.",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-03T21:38:30+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "576cbe2da952",
+   "title": "Как я за неделю (с перерывами) с помощью DeepSeek написал нативный ZIP‑архиватор для смартфонов и КПК на чистом 1С8x",
+   "summary": "После того как я собрал плагин оператора Выполнить и универсальную библиотеку побайтовой работы с двоичными данными от 1С 8.0.5 (благодаря которой код заводится вплоть до 1С 8.5 последней версии ), стало понятно, что на…",
+   "link": "https://habr.com/ru/articles/1115702/?utm_campaign=1115702&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/58/b9/2e/58b92eb93fa93b059d0e7e5f747e4503.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T21:16:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "452c04ba7fbd",
+   "title": "BiVox: локальный Wispr Flow на Rust и Сбер GigaAM‑v4 для Ubuntu на Wayland",
+   "summary": "Привет, Хабр! Моя основная рабочая система уже давно — Ubuntu с GNOME и Wayland.",
+   "link": "https://habr.com/ru/articles/1115706/?utm_campaign=1115706&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115706/aefbc4e3515d8ac8a2ba51bc58a4f9c2/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T21:08:22+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a61bccb75ba2",
+   "title": "Новая статья: Обзор MSI Prestige 13 AI+ A3M: как ноутбуки легче килограмма перестали быть немощными",
+   "summary": "Не просто так легкие и компактные лэптопы называли в свое время нетбуками. По сути, эти мобильные компьютеры годились только для неспешного веб-серфинга.",
+   "link": "https://3dnews.ru/1151893",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/27/1151893/sm.intro.800.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T21:00:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "c17c744b8004",
+   "title": "Запустил Claude Code, GigaCode и ещё кучу ИИ‑агентов 1337 раз. Почти через раз мои пароли улетали в облако без спроса",
+   "summary": "Я проверил, что ИИ-ассистенты в харнессах отправляют в облако, когда я работаю с ними на своём кремниевом друге. Как часто происходят утечки чувствительной информации и почему это должно волновать?",
+   "link": "https://habr.com/ru/articles/1115700/?utm_campaign=1115700&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/df/66/f2/df66f2efa2126e647bf8d38b05708809.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T20:57:03+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a48834fbe0ff",
+   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+   "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments.",
+   "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-03T20:52:29+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "ab5b16fc0761",
+   "title": "M**a снова захотела создать смартфон и смарт-часы — но вместо приложений там будет ИИ-агент Muse",
+   "summary": "Выход ИИ-агента Muse кардинально изменил планы M**a Platforms. Теперь она допускает разработку устройства, напоминающего смартфон, и намерена вернуться к работе над ранее отложенными аппаратными проектами.",
+   "link": "https://3dnews.ru/1152168",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152168/33.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T20:51:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "868471174bd5",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T20:22:46+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "46f46d04cc2b",
+   "title": "Intel выпустила 260-ваттную видеокарту Arc Pro B65 Super с 32 ГБ памяти",
+   "summary": "Производительность в задачах ИИ-инференса может достигать 91% от уровня более мощной Arc Pro B70 Intel представила новую видеокарту Arc Pro B65 Super, рассчитанную на профессиональное применение в составе рабочих…",
+   "link": "https://www.ixbt.com/news/2026/12/03/intel-vypustila-260-vattnuiu-videokartu-arc-pro-b65-super-s-32-gb-pamiati.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750104/media-bd6b12c65ef190ff6714bdeb3812a2d8bb04abeab3c43152f1c77ddffe9415a2.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-03T20:16:00+00:00",
+   "category": "hardware"
+  },
   {
    "id": "7f7949af0e25",
    "title": "The most important indicator in AI hasn’t turned red yet",
@@ -349,6 +459,17 @@
    "lang": "en",
    "date": "2026-12-03T17:30:05+00:00",
    "category": "models"
+  },
+  {
+   "id": "37e2b0d2c2bf",
+   "title": "The latest AI news we announced in November 2026",
+   "summary": "Here are Google’s latest AI updates from November 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-03T17:00:00+00:00",
+   "category": "tools"
   },
   {
    "id": "c9425e103013",
@@ -4386,127 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-30T19:17:30+00:00",
    "category": "tools"
-  },
-  {
-   "id": "374dcb223cd1",
-   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-30T19:14:07+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "41d8b4af0dd3",
-   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-   "summary": "Anthropic's Claude independently discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA.",
-   "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-30T19:10:31+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d59832443e42",
-   "title": "Процессоры Intel Nova Lake будет некуда ставить — производители материнских плат столкнулись с дефицитом плат",
-   "summary": "Запуск процессоров Intel Nova Lake может столкнуться с масштабной нехваткой материнских плат из-за перегруженности производителей печатных плат заказами для ИИ-индустрии.",
-   "link": "https://3dnews.ru/1151984",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151984/674545.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T18:26:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "e54f248bcbcf",
-   "title": "Я сократил инструкции для Claude Code в семь раз. Он стал на 40% дешевле и решает задачи так же",
-   "summary": "Однажды я посчитал, сколько строк наших правил Claude Code читает перед каждой задачей. Вышло около полутора тысяч.",
-   "link": "https://habr.com/ru/articles/1114200/?utm_campaign=1114200&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8c/ee/20/8cee20b6f656532aa4ed693b6b110bbe.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T18:20:07+00:00",
-   "category": "models"
-  },
-  {
-   "id": "dc902ab0ee5a",
-   "title": "AI has helped crack the No. 1 problem in math. What now?",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .",
-   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-11-30T18:19:07+00:00",
-   "category": "research"
-  },
-  {
-   "id": "f13a2957f751",
-   "title": "Вайбкодинг как дуалистичный молоток",
-   "summary": "ИИ — это зло. Но зло для цивилизации вообще.",
-   "link": "https://habr.com/ru/articles/1114198/?utm_campaign=1114198&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/02/98/e4/0298e4655886728a3c1d1abe106726ea.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T18:14:08+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a62b95fca48f",
-   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-   "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-   "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-   "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-11-30T18:02:03+00:00",
-   "category": "research"
-  },
-  {
-   "id": "a54a0c6200c4",
-   "title": "В России взлетел спрос на старые «Яндекс Станции» — в них кустарно селят ChatGPT и DeepSeek",
-   "summary": "В России вырос интерес к «Яндекс Станциям Мини» первого поколения, которые энтузиасты используют для подключения сторонних ИИ-ассистентов и музыкальных сервисов.",
-   "link": "https://3dnews.ru/1151983",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151983/Yandex_Station_Mini_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T18:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "cd1c07ab7542",
-   "title": "ИИ-бум попал в ценовые ножницы — GPU дорожают, а токены дешевеют",
-   "summary": "Стоимость использования искусственного интеллекта продолжает снижаться, тогда как аренда вычислительных мощностей для работы нейросетей дорожает.",
-   "link": "https://3dnews.ru/1151980",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151980/Nvidia_DGX_B300_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T17:24:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "9bbb49d666bc",
-   "title": "Глава Anthropic решил замедлить развитие ИИ собственным примером — компания будет делать паузы между поколениями моделей",
-   "summary": "Генеральный директор Anthropic Дарио Амодеи (Dario Amodei) вновь призвал замедлить темпы разработки искусственного интеллекта, хотя его компания продолжает регулярно выпускать передовые модели.",
-   "link": "https://3dnews.ru/1151975",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151975/ai-anthropic-7.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T17:23:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f0510b51d3ed",
-   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-   "summary": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" concerns.",
-   "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-30T17:22:08+00:00",
-   "category": "models"
   }
  ]
 }
