@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:27:58.306865+00:00",
+ "updated": "2026-12-03T18:11:07.072685+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,292 @@
   }
  ],
  "items": [
+  {
+   "id": "fedddc22261c",
+   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+   "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it.",
+   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T18:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "bbcf717f9eec",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-03T18:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "47233ef5e695",
+   "title": "OpenAI и Anthropic пресекли дистилляцию своих моделей — теперь китайцы набросились на Google Gemini",
+   "summary": "Китайские разработчики ИИ начали использовать новые модели Google Gemini 4 Carbon и Neon для дистилляции, поскольку Anthropic и OpenAI усилили защиту собственных нейросетей от подобной практики.",
+   "link": "https://3dnews.ru/1152155",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152155/784544.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T17:46:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "016489a39aed",
+   "title": "My AI shopping agent failed me on Black Friday",
+   "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf.",
+   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T17:42:52+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "1c806ea541cd",
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-03T17:36:34+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "79edbc5665c3",
+   "title": "ИИ-стоматолог для Planmeca. Часть 2",
+   "summary": "Исследовательский эксперимент на открытых данных. Это не медицинское изделие и не инструмент диагностики. В первой части я разделил задачу на два шага: найти зуб, присвоить номер FDI и классифицировать кроп отдельно.",
+   "link": "https://habr.com/ru/articles/1115672/?utm_campaign=1115672&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/61/99/39/6199395d9bca9f3fca59c87ce5c84272.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-03T17:32:46+00:00",
+   "category": "research"
+  },
+  {
+   "id": "09a2823483df",
+   "title": "LinkedIn still has a ton of AI posts",
+   "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T17:30:05+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c9425e103013",
+   "title": "От 12 дней разработки с ИИ до четырёх месяцев отладки: как я пытался связать Desktop и Android без собственного сервера",
+   "summary": "В июне я опубликовал статью о том, как за 12 дней превратил несколько лет Excel-таблиц в локальное фитнес-приложение на Electron, FastAPI и SQLite. Проект получил название Forma.",
+   "link": "https://habr.com/ru/articles/1115670/?utm_campaign=1115670&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115670/8325ff17806b9c8a65d1842b6b816267/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T16:56:17+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "f87e4b793237",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen…",
+   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-03T16:40:08+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "6f8cabe9a17b",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-03T16:27:49+00:00",
+   "category": "business"
+  },
+  {
+   "id": "8530445f2e0d",
+   "title": "Студенты жалуются: трудно найти работу после вуза. Как это выглядит с другой стороны в декабре 2026 года",
+   "summary": "Каждый декабрь мне начинают стучатся на почту и в LinkedIn студенты, которые хотят получить рекомендацию для практики. Два года назад, в декабре 2024, я предлагал им решить задачку.",
+   "link": "https://habr.com/ru/articles/1115664/?utm_campaign=1115664&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/94/02/08/94020868a917931860f257c2e3ff17c6.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-03T16:24:34+00:00",
+   "category": "other"
+  },
+  {
+   "id": "20e06bbc9ff7",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children.",
+   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T16:24:27+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "9be68211b0d6",
+   "title": "«Моей компанией управляют 30 AI агентов» или самая бесполезная фраза 2026 года",
+   "summary": "«Моей компанией управляют 30 AI агентов» или самая бесполезная фраза 2026 года. Я уверен, что вы отовсюду слышите эти слова и постоянно наблюдаете в рилсах видосы AI-офисов, где все крутится и мигает, как в казино.",
+   "link": "https://habr.com/ru/articles/1114704/?utm_campaign=1114704&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9b/46/d2/9b46d28085c48e9c1d8035672fe4fe29.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T16:18:06+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "a808d420cee8",
+   "title": "Как на FunPay продают DeepSeek под видом Claude Fable 5.2 и GPT-6.2",
+   "summary": "Проверил серые ключи к флагманским моделям с барахолки по отпечатку токенизатора, распределению случайных чисел и работе prompt caching.",
+   "link": "https://habr.com/ru/articles/1115660/?utm_campaign=1115660&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e8/7a/5d/e87a5df5a2114b667c63677b0dbaa131.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T16:15:37+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c794660dc50f",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "summary": "",
+   "link": "https://huggingface.co/blog/allenai/molmo3",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-03T15:55:32+00:00",
+   "category": "models"
+  },
+  {
+   "id": "01e04018a78a",
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+   "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-03T15:48:02+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "c2a83d20c200",
+   "title": "ИИ проверяет чтение вслух. А кто проверит ИИ?",
+   "summary": "Мы делаем тренажёр для устной части ОГЭ и ЕГЭ по английскому. В одном из заданий ученик видит на экране готовый текст, читает его вслух и получает разбор.",
+   "link": "https://habr.com/ru/articles/1115644/?utm_campaign=1115644&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c1/38/2f/c1382f82475b20e6208cf12a1371792a.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-03T15:39:43+00:00",
+   "category": "other"
+  },
+  {
+   "id": "2bc23da3fae4",
+   "title": "ИИ помог проследить, как тропические циклоны меняют химический состав атмосферы",
+   "summary": "Модель выявила ослабление окислительных процессов в нижних слоях атмосферы при приближении циклонов.",
+   "link": "https://www.ixbt.com/news/2026/12/03/ii-pomog-prosledit-kak-tropiceskie-ciklony-meniaiut-ximiceskii-sostav-atmosfery.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750053/media-4c99416ef545730d72280bfda5a92af6c435366bbf668a7797b66ff4122c8d61.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-03T15:18:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8bf746c01fd1",
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-03T15:17:42+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "79ba6ee54a20",
+   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid…",
+   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T15:16:24+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "3f3b0fb39fe2",
+   "title": "Tesla отказалась от разработки автомобильного чипа AI4.5 из-за безумных цен на память",
+   "summary": "Tesla вынуждена отказаться от разработки чипа ИИ следующего поколения под кодовым названием AI4.5 для автомобильной отрасли.",
+   "link": "https://3dnews.ru/1152148",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152148/tesla-logo-car-unsplash.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T15:09:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "411b6144846a",
+   "title": "Второй аналитик на проекте: как ИИ перестал быть игрушкой",
+   "summary": "Привет, Хабр! На нашем ИТ-митапе для технического комьюнити руководитель группы аналитиков в ГК «Корус Консалтниг» рассказал, как за два года ИИ прошёл путь от игрушки до полноценного помощника тимлида.",
+   "link": "https://habr.com/ru/companies/infotecs_tech/articles/1115496/?utm_campaign=1115496&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/78/ad/c5/78adc525554f5a0af7845ec7fd53a170.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-03T15:07:41+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5e6ab1f876d7",
+   "title": "Claude ворвался туда, где правят открытые модели: Anthropic договорилась с Amazon о локальном запуске закрытого ИИ",
+   "summary": "Платформа Amazon Web Services и компания Anthropic объявили, что корпоративные клиенты теперь смогут запускать ИИ-модели Claude в своих собственных центрах обработки данных.",
+   "link": "https://3dnews.ru/1152146",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152146/691.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T15:07:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0b7f5687130a",
+   "title": "«Развитие превыше всего»: Китай отверг призывы Anthropic и OpenAI притормозить разработку передового ИИ",
+   "summary": "Ведущие китайские специалисты уверены, что стране не следует без необходимости замедлять исследования в сфере искусственного интеллекта.",
+   "link": "https://3dnews.ru/1152144",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152144/china-labor-old-picture-unsplash.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-03T15:05:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "d56b770f5c7f",
+   "title": "The head of Zocdoc is preparing for a world without websites",
+   "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments.",
+   "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T15:00:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "c31f3ba7b854",
+   "title": "Что должен помнить ИИ-агент: когда хватает истории чатов, а когда нужна внешняя память",
+   "summary": "«Вспомни, как я люблю оформлять документы». «Покажи, где я попросил это изменить». «Открой версию, которую я утвердил». Для меня это три способа сказать «ты же помнишь?». Для агента — три разных задания.",
+   "link": "https://habr.com/ru/articles/1115632/?utm_campaign=1115632&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/df/92/54/df92548998e6b09f6eaea807c1297b3f.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-03T14:42:46+00:00",
+   "category": "tools"
+  },
   {
    "id": "cd518954016d",
    "title": "Germany's BSI joins US agencies in pushing post-quantum encryption and approves hybrid TLS 1.3 key exchanges",
@@ -217,6 +503,17 @@
    "lang": "en",
    "date": "2026-12-03T14:00:00+00:00",
    "category": "policy"
+  },
+  {
+   "id": "cf4c73d79350",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "link": "https://openai.com/business/customer-stories/intuit",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-03T14:00:00+00:00",
+   "category": "business"
   },
   {
    "id": "b03625d021eb",
@@ -4210,303 +4507,6 @@
    "lang": "en",
    "date": "2026-11-30T15:15:41+00:00",
    "category": "business"
-  },
-  {
-   "id": "c5cf33ff366e",
-   "title": "MAGI-2 против Seedance 2.5 и Kling 4.0 на тех же промптах: что показал мой тест",
-   "summary": "Новая видеомодель MAGI-2 от Sand AI встала на первое место лидерборда Artificial Analysis по оживлению кадра.",
-   "link": "https://habr.com/ru/companies/syntx_ai/articles/1114066/?utm_campaign=1114066&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/48/e2/43/48e243074b2ef9c54c840669d22dcb4c.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-30T15:13:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2442d21926f8",
-   "title": "Anthropic заблокировала доступ к ИИ Claude для 90 % аккаунтов из России",
-   "summary": "В связи с обновлением Anthropic правил использования и политики поддерживаемых регионов для нейросети Claude, до 90 % аккаунтов жителей России потеряли к ней доступ, сообщили опрошенные ТАСС представители отрасли.",
-   "link": "https://3dnews.ru/1151971",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151971/brecht-corbeel-W56tWqJ0Azo-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T15:11:06+00:00",
-   "category": "models"
-  },
-  {
-   "id": "bce8acca81d3",
-   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-   "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-30T15:10:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7d9b2122caf5",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "summary": "",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-11-30T15:10:01+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0ae7b38ff651",
-   "title": "Nvidia, подвинься: Amazon начнёт продавать собственные чипы для ИИ",
-   "summary": "В прошлом месяце в ходе отчёта о квартальных финансовых результатах гендиректор Amazon Энди Джасси (Andy Jassy) заявил о решении начать продажу собственных ИИ-чипов сторонним организациям.",
-   "link": "https://3dnews.ru/1151969",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151969/77.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T15:09:56+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "5f7e63feb792",
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-   "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-   "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-30T15:05:53+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "ec9d988113d5",
-   "title": "Долг в несколько миллионов рублей: микросаасы не помогали, а вывезла школа Data Science",
-   "summary": "Всем привет! Это Денис Сметнев. Я пишу про вайбкодинг, маркетинг и про то, как айтишники пытаются перейти из найма в свой бизнес. В нашем бизнес-клубе «Твоя Опора» есть Дима Савелко — основатель школы Savelkoteam.",
-   "link": "https://habr.com/ru/articles/1114130/?utm_campaign=1114130&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b5/1a/49/b51a499f27130efe773079ada1f8ffc1.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-30T15:05:35+00:00",
-   "category": "other"
-  },
-  {
-   "id": "5061806588bf",
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-30T15:03:11+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "35b69391322d",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-11-30T15:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4c309fc41628",
-   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-   "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams.",
-   "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-30T14:55:18+00:00",
-   "category": "models"
-  },
-  {
-   "id": "eaa5641d53af",
-   "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-   "summary": "OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers, in an effort to “compete unfairly by any means available.”…",
-   "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-30T14:40:03+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "0599c5d6e0e9",
-   "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-   "summary": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza.",
-   "link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/pangram_literature.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-30T14:23:14+00:00",
-   "category": "business"
-  },
-  {
-   "id": "80ee505f242e",
-   "title": "This startup uses AI to predict building and bridge collapses from space",
-   "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
-   "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/amit-helman-tech-wide.png?resize=1200,670",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-30T14:23:06+00:00",
-   "category": "business"
-  },
-  {
-   "id": "f29e0c690520",
-   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-   "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
-   "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-30T14:11:43+00:00",
-   "category": "business"
-  },
-  {
-   "id": "bfe894da7bd4",
-   "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
-   "summary": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations.",
-   "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-30T13:57:13+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "2a3339b9b7ae",
-   "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
-   "summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google.",
-   "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-   "image": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-30T13:56:35+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "39c5aa0c0843",
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "summary": "",
-   "link": "https://huggingface.co/blog/nvidia/autofa",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-11-30T13:56:10+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d65e012765b4",
-   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-   "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps.",
-   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-30T13:47:50+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "a37752ca67c9",
-   "title": "Как проверить несколько LLM одним тест-набором",
-   "summary": "Выбор моделей — это боль, знакомая каждому, кто решил воспользоваться LLM для интеграций их в свои сервисы или в агентские системы.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1114094/?utm_campaign=1114094&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/05/e4/eb/05e4eb5fd754227e3f8bd209897c2f01.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T13:37:57+00:00",
-   "category": "models"
-  },
-  {
-   "id": "706c956c47f0",
-   "title": "Анатомия рассуждающих моделей и RLVR для чайников",
-   "summary": "Можно много спорить о различиях мышления человека и нейросети. Модель думает последовательностью токенов, каждый раз предсказывая, какой токен лучше ляжет в общий ряд.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1113328/?utm_campaign=1113328&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5f/a2/a9/5fa2a9153f8ab21efb170f84df9dd1f9.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-30T13:16:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b497ed89e6c3",
-   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-   "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
-   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-30T13:14:30+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "53fe903d7858",
-   "title": "Как развернуть навайбкоженный проект на сервере и не уронить продакшен",
-   "summary": "Собрать рабочий проект с помощью ИИ-агента сегодня можно за пару вечеров. После завершения работы хочется сразу отправить другу ссылку с гордой подписью «зацени, что я тут собрал» .",
-   "link": "https://habr.com/ru/companies/timeweb/articles/1109108/?utm_campaign=1109108&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c5/a3/bc/c5a3bc4b507d0ff00489ed5521b6e101.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T13:05:46+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "6002031d3643",
-   "title": "Нейросеть — новое ГДЗ? Как учиться с ИИ, а не списывать у него",
-   "summary": "Всем привет! Я Марченко Елена. Я окончила ВУЗ по IT специальности и осталась там преподавать. Сейчас я мама, и за последние шесть лет с головой окунулась в жизнь детских садов.",
-   "link": "https://habr.com/ru/companies/beeline_tech/articles/1113946/?utm_campaign=1113946&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1113946/db85fe6bf39537d8fe13e27ea7642c20/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T13:02:36+00:00",
-   "category": "other"
-  },
-  {
-   "id": "4cee7fa859f7",
-   "title": "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
-   "summary": "Я занял второе место в Large Text Compression Benchmark (на момент подачи результата 7 сентября 2026 года). Этот бенчмарк проводится уже более 20 лет.",
-   "link": "https://habr.com/ru/companies/ruvds/articles/1112868/?utm_campaign=1112868&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/31/64/d2/3164d28c34ad5bf33ae378812908002f.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-30T13:01:45+00:00",
-   "category": "models"
-  },
-  {
-   "id": "08654c12bf15",
-   "title": "Greater Zurich: A frontier lab for physical AI",
-   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf.",
-   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-11-30T13:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8289a627ec0b",
-   "title": "Как ИИ-агенты создают проблемы, и почему это иногда весело",
-   "summary": "Привет, Хабр! И снова третье тридцатое ноября, а значит — международный день защиты информации.",
-   "link": "https://habr.com/ru/companies/infowatch/articles/1114072/?utm_campaign=1114072&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b7/71/62/b77162f775a5fe4dbed6c4f04860da39.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-30T12:53:02+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7e23a2b782dc",
-   "title": "AI-агент отлаживает STM32 сам: отдаём отладчик VS Code в руки Claude через MCP",
-   "summary": "Вы замечали, что AI-ассистенты уже неплохо пишут код, но как только дело доходит до железа - беспомощны?",
-   "link": "https://habr.com/ru/articles/1114064/?utm_campaign=1114064&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/65/0f/5b/650f5b43c6977de07b927fc948623dd5.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T12:38:53+00:00",
-   "category": "models"
   }
  ]
 }
