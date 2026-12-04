@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:21:12.972718+00:00",
+ "updated": "2026-12-04T21:01:36.718577+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,7 +39,7 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "DeepMind",
@@ -108,6 +108,94 @@
   }
  ],
  "items": [
+  {
+   "id": "9b3e71dd75c4",
+   "title": "ИИ Google решил геометрическую задачу, над которой математики бились 69 лет — это упростит работу с 3D в виртуальном и реальном мирах",
+   "summary": "Искусственный интеллект Google Gemini 4 Carbon с помощью группы исследователей компании обосновал математическое утверждение, выдвинутое почти 70 лет назад.",
+   "link": "https://3dnews.ru/1152223",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152223/math.png",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T20:53:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "87f5741f8f83",
+   "title": "ИИ захватывает соцсети: в каждой пятой публикации обнаружены признаки работы нейросетей",
+   "summary": "Компания GPTZero обнаружила признаки работы искусственного интеллекта в 18 % публикаций, проверенных с июля по октябрь 2026 года в пяти социальных сетях.",
+   "link": "https://3dnews.ru/1152221",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152221/GPTZero_18_no_footer_800x600.png",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T20:49:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d11da8cbbe9c",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "summary": "A cash crunch has led a humanoid robotics company to miss payroll periods and to fire one of its co-founders after he asked the CEO to repay a company loan to purchase a luxury home.",
+   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-04T20:37:49+00:00",
+   "category": "business"
+  },
+  {
+   "id": "0def228c51b4",
+   "title": "Биткоин рухнул ниже $50 тыс. — инвесторов сильно напугало то, что ИИ когда-то может взломать шифрование криптовалюты",
+   "summary": "Стоимость биткоина в пятницу впервые за два года опустилась ниже отметки в $50 тыс. Инвесторы опасаются, что искусственный интеллект однажды сможет взломать его систему шифрования, пишет CNBC.",
+   "link": "https://3dnews.ru/1152220",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152220/bitcoin-champion-unsplash.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T20:22:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "e4b395c252db",
+   "title": "[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования",
+   "summary": "Код я сам не пишу. Я работаю в закупках, отвечаю за внедрение ИИ, и всё, что я делаю для коллег, пишет агент на моём ноутбуке. На случай, если с ним что-то случится, настроен запасной агент другого производителя.",
+   "link": "https://habr.com/ru/articles/1116160/?utm_campaign=1116160&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/89/49/c9/8949c9bfca4acdac3a7185839728c48f.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T20:10:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ef03ebd7b561",
+   "title": "Как проверить сайт для нейросетей: что исправлять по правилам OpenAI, Google и Яндекса",
+   "summary": "Я собрал порядок технической проверки сайта по документации OpenAI, Google и Яндекса: от разрешений для роботов до основного адреса страницы. Начинать стоит с того, что получает робот.",
+   "link": "https://habr.com/ru/articles/1116154/?utm_campaign=1116154&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a7/93/27/a79327b5337eabc32068d0b6542968a8.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T20:04:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bc43c86f3078",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "summary": "The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on. But they've been unanimous on one thing: that society will be upended by the technology they're developing.",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-04T19:48:39+00:00",
+   "category": "other"
+  },
+  {
+   "id": "6310c897dc80",
+   "title": "В начале был промпт…",
+   "summary": "Каждая заповедь написана кровью. Иногда — токенами. С ИИ мы пишем код уже пару лет. Около девяти месяцев назад начали складывать накопленный опыт в отдельный свод правил.",
+   "link": "https://habr.com/ru/articles/1116152/?utm_campaign=1116152&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116152/bbfaa20c9f7cc9f9047df3236de817fc/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T19:36:29+00:00",
+   "category": "other"
+  },
   {
    "id": "6a964fdf8df0",
    "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
@@ -315,6 +403,17 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-04T15:47:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8fefe50e0a2e",
+   "title": "Скачать локальный ИИ: Ollama, LM Studio, Jan или llama.cpp. Что выбрать компании в 2027 году для внедрения ИИ",
+   "summary": "Чтобы скачать локальный ИИ и запустить модель на своём железе, в конце 2026 года хватает одного из четырёх инструментов. Нужен API за пять минут — берите Ollama.",
+   "link": "https://habr.com/ru/companies/speshu_ai/articles/1116074/?utm_campaign=1116074&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/1a/da/3c1adabc31d58b509d825e103b91a671.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T15:44:06+00:00",
    "category": "models"
   },
   {
@@ -4408,105 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-01T15:57:00+00:00",
    "category": "business"
-  },
-  {
-   "id": "8ce253a3f85c",
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "summary": "",
-   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-01T15:56:55+00:00",
-   "category": "research"
-  },
-  {
-   "id": "5a07b36b19a2",
-   "title": "А вы говорите «спасибо»?",
-   "summary": "Нашим электронным помощникам)) Иногда. Или только что-то в духе: Задолбал тупить! Пиши молча! А х ты *** и подобное. То боюсь, как бы не вызвало это массовое привыкание и \"мне обязаны\"..",
-   "link": "https://habr.com/ru/articles/1114690/?utm_campaign=1114690&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1114690/fbcd78a42015ed655f88f18e0ee9f0cd/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T15:55:13+00:00",
-   "category": "other"
-  },
-  {
-   "id": "9481c9bad7bc",
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "summary": "",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-01T15:50:26+00:00",
-   "category": "other"
-  },
-  {
-   "id": "cc56645d7076",
-   "title": "Границы применимости ИИ-агентов в разработке: где делегировать, а где повременить",
-   "summary": "Недавно мы поручили ИИ-агенту унифицировать обработку ошибок в нескольких API. Задача выглядела типовой: изменения однотипные, агент быстро подготовил PR, сборка и тесты прошли.",
-   "link": "https://habr.com/ru/companies/cloud_ru/articles/1114676/?utm_campaign=1114676&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3e/97/66/3e9766308c601a24ab0431049f82ceb2.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T15:31:05+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7407e5910cc4",
-   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her.",
-   "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-01T15:21:28+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "45bdf8729ddc",
-   "title": "Почему сеньоры медленнее всех осваивают ИИ-агентов и почему их опыт стал стоить дороже",
-   "summary": "В Figma заметили, что лучшие инженеры компании осваивают ИИ-агентов медленнее всех, а в Яндексе каждый день кодят с ИИ только 36% разработчиков.",
-   "link": "https://habr.com/ru/articles/1114662/?utm_campaign=1114662&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f2/af/cc/f2afcc07b6b0f97a28253e6a86325c1d.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T15:12:29+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "91808a9b191a",
-   "title": "Huang defends China chip strategy, denies national security violations",
-   "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security…",
-   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-01T15:10:22+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "7fe94f26333c",
-   "title": "Цифровой рентген: выявление пустот в выводах микросхем BGA",
-   "summary": "Автоматическое выявление дефектов пайки является мечтой любого оператора системы рентгеновского контроля печатных плат. Для корпусов BGA особый интерес представляет поиск пустот внутри шариковых выводов микросхем.",
-   "link": "https://habr.com/ru/articles/1114642/?utm_campaign=1114642&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/79/db/f1/79dbf19823c49d449d9fcb5c82a43572.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T15:02:49+00:00",
-   "category": "other"
-  },
-  {
-   "id": "625f1ada0c45",
-   "title": "Агенты ускорили код. Где теперь застревает delivery",
-   "summary": "Недавно мне попался юмористический пост, где Компания заменила почти всех людей агентами, оставила руководителей, и те проводят агентам дейли, 1:1 и ретро.",
-   "link": "https://habr.com/ru/articles/1114546/?utm_campaign=1114546&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c1/5e/ea/c15eea9f8bedc226926adcd7db3b579e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T15:00:40+00:00",
-   "category": "tools"
   }
  ]
 }
