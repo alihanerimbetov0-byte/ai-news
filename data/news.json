@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:01:36.718577+00:00",
+ "updated": "2026-12-04T23:06:00.953860+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -58,8 +58,8 @@
   },
   {
    "source": "MIT Tech Review",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0
   },
   {
    "source": "OpenAI",
@@ -68,8 +68,8 @@
   },
   {
    "source": "TechCrunch",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0
   },
   {
    "source": "The Decoder",
