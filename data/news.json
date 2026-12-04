@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:22:14.080279+00:00",
+ "updated": "2026-12-04T17:17:21.534838+00:00",
  "categories": [
   {
    "id": "models",
@@ -49,7 +49,7 @@
   {
    "source": "Google AI",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "Hugging Face",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,149 @@
   }
  ],
  "items": [
+  {
+   "id": "8339a48e48e5",
+   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+   "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place.",
+   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/hugging_face_blue.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T17:12:56+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f4cb6af35dc8",
+   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+   "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects.",
+   "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T17:01:32+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9a0e9fb1f2d8",
+   "title": "Три дня разбирался, как работает Алиса AI. Спойлер: кажется, разобрался, там ещё много подводных камней",
+   "summary": "На созвоне клиент спросил, есть ли смысл вкладываться в нейровидимость в Алисе AI, если она каждый день советует разные компании, а сверху ещё и крутит рекламу.",
+   "link": "https://habr.com/ru/articles/1116104/?utm_campaign=1116104&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6a/d0/f3/6ad0f308027d039016f7a0029baaad95.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T16:39:53+00:00",
+   "category": "other"
+  },
+  {
+   "id": "76638f3eb1c9",
+   "title": "ИИ‑агенты стирают приватность",
+   "summary": "В работе AI Agents Enable Mass Profiling исследователи показали, что ИИ способен собирать подробные досье на уровне детективов, но в 18 раз дешевле — примерно за $100.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1116060/?utm_campaign=1116060&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/01/7c/54/017c541d046b229dccd89e00ba8a9762.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T16:35:20+00:00",
+   "category": "research"
+  },
+  {
+   "id": "9ddbe6d5918d",
+   "title": "Вайбкодинг против Rockstar: история неофициального порта GTA VI",
+   "summary": "Релиз GTA VI разделил игровое сообщество не хуже, чем хрестоматийная война консолей 7 и 8 поколения. В тренде вновь громкая ругань про 30 кадров, бета-тест, ПК за 60 тысяч потянет и прочее всё вот это вот.",
+   "link": "https://habr.com/ru/companies/timeweb/articles/1115282/?utm_campaign=1115282&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/96/5a/aa/965aaa3a5a0d65c80295c89789f8b95e.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T16:05:31+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9d2088865661",
+   "title": "Expanding AI access for California’s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-04T16:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fbef5711e040",
+   "title": "27B в 6 ГБ. Что даёт Ternary Bonsai 2.5 на одной RTX 5090",
+   "summary": "Bonsai 2.5 на базе Qwen3.8-27B весит около 6 ГБ, а на контексте 256K один только FP16 KV-кэш занимает 16 ГиБ по расчёту.",
+   "link": "https://habr.com/ru/companies/gpugo/articles/1116084/?utm_campaign=1116084&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5b/73/ed/5b73edf27b2e5205c046999b103f9ac8.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T15:57:25+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3c0191118b2a",
+   "title": "Mistral представила Crashtral — модель для прогнозирования деформации автомобилей при столкновениях",
+   "summary": "Stellantis уже проверяет модель на собственных данных об авариях, а открытые веса планируется выпустить в январе 2027 года Французская компания Mistral представила Crashtral — модель искусственного интеллекта для…",
+   "link": "https://www.ixbt.com/news/2026/12/04/mistral-predstavila-crashtral-model-dlia-prognozirovaniia-deformacii-avtomobilei-pri-stolknoveniiax.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750528/media-8253220c091890f2cdaec3cf8ec683aa5b2da572fb2ca1ec5c33bd1a1517ff65.gif",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T15:47:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "99c64db0754d",
+   "title": "Адаптивная глубина прогонов в looped-трансформере Inkling 2",
+   "summary": "Модель Inkling 2 (TML-d24-varloop-research, 26.4B) гоняет средние 12 слоёв по кругу одинаковое число раз для каждого токена, и для пробела, и для сложной формулы.",
+   "link": "https://habr.com/ru/articles/1116070/?utm_campaign=1116070&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/12/ce/38/12ce38123a4ecc076a0c581fc585bada.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T15:41:08+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6589280013a0",
+   "title": "Китай наступает на пятки США в гонке ИИ — открытые модели отстают от лучших проприетарных всего на полгода",
+   "summary": "За последние три года китайские ИИ-модели с открытыми весами (open-weight models) значительно сократили отставание от проприетарных американских моделей, в то время как аналогичные разработки из США развиваются менее…",
+   "link": "https://3dnews.ru/1152207",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152207/us-china-magnific-com-2.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T15:36:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "176d3fa9a733",
+   "title": "Как я подключил LLM к действиям приложения без управления DOM",
+   "summary": "Я хотел, чтобы пользователь мог написать «найди проекты Лео, оставь только Planning и открой Harbor», а приложение выполнило это так же, как если бы он воспользовался интерфейсом.",
+   "link": "https://habr.com/ru/articles/1116064/?utm_campaign=1116064&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f1/9a/52/f19a52d406823dcda15aa9ba7df9510c.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T15:32:01+00:00",
+   "category": "models"
+  },
+  {
+   "id": "294380d1fa5d",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "summary": "",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-04T15:30:06+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a408aceec3c7",
+   "title": "InfoWatch OCR повысит качество извлечения текста",
+   "summary": "Привет, Хабр! Мы разработали собственную технологию оптического распознавания текста InfoWatch OCR, которая уже применяется в продуктах компании.",
+   "link": "https://habr.com/ru/companies/infowatch/articles/1116056/?utm_campaign=1116056&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116056/763d3f2c29ffcf459cb7aa416c16ffc7/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T15:25:33+00:00",
+   "category": "other"
+  },
   {
    "id": "5383725d35cf",
    "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
@@ -4364,149 +4507,6 @@
    "lang": "en",
    "date": "2026-12-01T14:00:00+00:00",
    "category": "research"
-  },
-  {
-   "id": "1b49b4899dfe",
-   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-   "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO.",
-   "link": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_anthropic.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-01T13:29:36+00:00",
-   "category": "business"
-  },
-  {
-   "id": "d7dee388ae41",
-   "title": "Два ИИ‑агента в разных ветках проверяют один и тот же сервис",
-   "summary": "В статье разбираем, как два ИИ‑агента в разных рабочих деревьях Git получают зеленые тесты на одном запущенном сервисе.",
-   "link": "https://habr.com/ru/companies/otus/articles/1101918/?utm_campaign=1101918&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/0d/98/0b/0d980b383573cdd7f18b785f5dc5204c.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T13:11:30+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7c037d355316",
-   "title": "SpaceX и Nvidia создают «Кибергалактику» — тысячи орбитальных дата-центров с 72 GPU Nvidia Rubin и 32 CPU Vera в каждом",
-   "summary": "Компании создают вычислительную систему для работы ИИ на орбите Nvidia представила платформу Space Computing и сообщила о совместной работе со SpaceX над Kyber Galaxy — вычислительной системой на архитектуре Vera Rubin,…",
-   "link": "https://www.ixbt.com/news/2026/12/01/spacex-i-nvidia-sozdaiut-kibergalaktiku-tysiaci-orbitalnyx-data-centrov-s-72-gpu-nvidia-rubin-i-32-cpu-vera-v-kazdom.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748919/media-41cfa5da6cc4d9b2ab926370616256e08997ebc9e891e49fc3837a626a54c415.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-01T13:11:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "a599c67566d2",
-   "title": "Securing the enterprise with AI detection and response",
-   "summary": "A sales manager asks an AI agent to prepare a customer briefing.",
-   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-12-01T13:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "62b4405f4623",
-   "title": "ИИ вместо примерочной: в «Авито» запустили виртуальную примерку одежды",
-   "summary": "ИИ создаёт изображение за 3–5 секунд Команда «Авито» запустила виртуальную примерку одежды по фотографиям из объявлений.",
-   "link": "https://www.ixbt.com/news/2026/12/01/ii-vmesto-primerocnoi-avito-zapustilo-virtualnuiu-primerku-odezdy.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748915/media-f112f1b22ce3cf3c3a86c3a0233d6b6e6e119434beee51eda90730ea7cadba85.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-01T12:51:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "b8df560c9b51",
-   "title": "Запрет на обучение: Google меняет правила использования пользовательских данных в ИИ",
-   "summary": "Новые параметры появятся на странице истории сервисов поиска Компания Google объявила о запуске новых настроек конфиденциальности, которые позволят пользователям точнее управлять использованием личных данных для…",
-   "link": "https://www.ixbt.com/news/2026/12/01/zapret-na-obucenie-google-meniaet-pravila-ispolzovaniia-polzovatelskix-dannyx-v-ii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748902/media-d02e9dae407dbb0ef40bd5087253c47ebab6cc61b077780fe0cbe993c9a9ded9.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-01T12:41:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "7acb6f62069e",
-   "title": "[Перевод] «Ситуативный софт» — перевод эссе, предвосхитившего вайбкодинг",
-   "summary": "Что, если я скажу, что у той одноразовой чухни, которую мы сейчас так активно вайбкодим, вот уже 22 года есть название?",
-   "link": "https://habr.com/ru/articles/1114582/?utm_campaign=1114582&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/49/6d/26/496d268d1ab43252e1d1a0f417a49810.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T12:32:25+00:00",
-   "category": "other"
-  },
-  {
-   "id": "3d25f3a5f22b",
-   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-   "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year.",
-   "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Nvidia-SpaceX-title-scaled.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-01T12:31:34+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "fb328273330f",
-   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-   "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
-   "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-01T12:28:12+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "cddc0963080b",
-   "title": "Выбираем облачные GPU: сколько стоит аренда и как выбрать машину под свою задачу",
-   "summary": "Дизайнер может восемь часов выставлять свет и подбирать материалы. Вдвое более мощная видеокарта вряд ли отпустит его домой к обеду. Зато когда сцена готова, доплата за скорость вполне может окупиться.",
-   "link": "https://habr.com/ru/articles/1114580/?utm_campaign=1114580&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/58/30/59/5830591ea90a2b1864e290e4121610b3.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-01T12:25:13+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "b676fbac52a1",
-   "title": "Фрейд для ИИ, или Зачем ИИ-агенту свое Оно",
-   "summary": "Агент, который закончил задачу, не обязан останавливаться. Он помнит вчерашнюю работу, сам решает, продолжить ему начатое или бросить, и действует от вашего имени.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1111794/?utm_campaign=1111794&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bb/50/d1/bb50d195750d5f493ebbbddea2e4c43d.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-01T12:15:25+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "0c61b7b91f84",
-   "title": "Агентный ИИ против чиплетов: зачем NVIDIA сделала ставку на быстрые ядра",
-   "summary": "При выборе GPU-сервера процессор в конфигураторе обычно пролистывают: смотрят на модель карты, объем видеопамяти и цену.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1113920/?utm_campaign=1113920&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3d/63/81/3d63819cc1976015a9b29d6aa4a7dd13.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T12:00:24+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9a96ec1d4535",
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is adding to the load.",
-   "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-12-01T12:00:00+00:00",
-   "category": "hardware"
   }
  ]
 }
