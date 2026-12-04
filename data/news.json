@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:17:21.534838+00:00",
+ "updated": "2026-12-04T19:21:12.972718+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,7 +39,7 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "source": "DeepMind",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,127 @@
   }
  ],
  "items": [
+  {
+   "id": "6a964fdf8df0",
+   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+   "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion.",
+   "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T19:11:44+00:00",
+   "category": "business"
+  },
+  {
+   "id": "b8ef15878878",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-04T18:52:15+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "4e02ed2490cf",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-04T18:45:03+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "fc4e44f89d9d",
+   "title": "Intel и AMD объединились против Arm и RISC-V — процессоры x86 получат новые ИИ-инструкции",
+   "summary": "Intel и AMD совместно подготовили очередное расширение набора инструкций x86, представив спецификации ACE v2 и AVX10.3.",
+   "link": "https://3dnews.ru/1152217",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152217/Roadmapy-AMD-z-Financial-An.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T18:39:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "8a51cd2f997a",
+   "title": "Полиция Редмонда подключила к ИИ-системе наблюдения более 115 дорожных камер. По данным местного издания Eastside Watch, полиция не раскрыла жителям полный набор возможностей системы",
+   "summary": "Платформа Axon Fusus позволяет в реальном времени анализировать видеопотоки, распознавать автомобильные номера и отправлять уведомления о людях и машинах, соответствующих заданным параметрам Полицейское управление…",
+   "link": "https://www.ixbt.com/news/2026/12/04/policiia-redmonda-podkliucila-k-ii-sisteme-nabliudeniia-bolee-115-doroznyx-kamer-po-dannym-mestnogo-izdaniia-eastside-watch-policiia-ne-raskryla-ziteliam-polnyi-nabor-vozmoznostei-sistemy.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750570/media-b90ebc94e112b7359db6994717a5a9f03739267e8a5b54b182b951d1adb21c09.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T18:28:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "29d5ef5c8fb8",
+   "title": "Крупнейшие ИИ-компании совместно поддержали призыв американских властей ускорить переход на постквантовую криптографию и стандарты NIST",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta*, Microsoft, OpenAI и Oracle совместно поддержали рекомендации властей США ускорить переход на алгоритмы шифрования, способные противостоять будущим атакам квантовых…",
+   "link": "https://www.ixbt.com/news/2026/12/04/krupneisie-ii-kompanii-sovmestno-podderzali-prizyv-amerikanskix-vlastei-uskorit-perexod-na-postkvantovuiu-kriptografiiu-i-standarty-nist.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750559/media-04bc9dfd3aabfbf5c874351da2d72dfdb5a08b5c41bf9bd483e44ecc871dfe07.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T18:10:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "807580af0300",
+   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+   "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image.",
+   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+   "image": null,
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T17:56:52+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "7a0ce3d0c1cf",
+   "title": "Lockheed Martin вложилась в ИИ, который проектирует спутники за минуты",
+   "summary": "Proteus Space разработала платформу, генерирующую сотни вариантов конструкции космического аппарата и способную подготовить предварительную инженерную документацию менее чем за 100 дней Lockheed Martin инвестировала в…",
+   "link": "https://www.ixbt.com/news/2026/12/04/lockheed-martin-vlozilas-v-ii-kotoryi-proektiruet-sputniki-za-minuty.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750549/media-8b63e3a2f4e9d5c3f229475ded0fe9ca5d519fe78224b8c64e8e0db3fdb6620f.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T17:45:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "34ee0d2518be",
+   "title": "«Можно ли по одному тексту вопроса понять, хватит ли фотографии для ответа?»",
+   "summary": "По названию статьи может быть не совсем понятно, о чем речь, звучит немного мудрёно, но все просто: «Что может сказать модель про вопрос пользователя(можно ли на него ответить или нет)?».",
+   "link": "https://habr.com/ru/articles/1116124/?utm_campaign=1116124&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/50/9a/c9/509ac92290a080034dc462aeeb3cf679.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T17:23:12+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6db50eda5589",
+   "title": "Почему ИИ-генераторы ломаются на фразе «поверни объект на 45°» и как собрать честные 360° из одной плоской картинки",
+   "summary": "Один красивый кадр ИИ-генератор рисует за полминуты, но стоит попросить повернуть этот же плоский 2D-объект под точными углами для 360°-крутки или игровых 8-dir спрайтов — всё сыпется.",
+   "link": "https://habr.com/ru/articles/1116122/?utm_campaign=1116122&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8a/70/88/8a70885c2e208eb9db87792405e48b3d.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T17:21:58+00:00",
+   "category": "other"
+  },
+  {
+   "id": "484674e18371",
+   "title": "AMD готовит ответ DLSS 5 — нейронный рендеринг сделает графику Radeon реалистичнее без потери FPS",
+   "summary": "AMD подтвердила, что разрабатывает собственную технологию нейронного рендеринга для видеокарт Radeon.",
+   "link": "https://3dnews.ru/1152214",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152214/2645.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T17:18:00+00:00",
+   "category": "hardware"
+  },
   {
    "id": "8339a48e48e5",
    "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
@@ -4386,127 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-01T15:00:40+00:00",
    "category": "tools"
-  },
-  {
-   "id": "f80019656b29",
-   "title": "Вышла Xiaomi-Lens-0. Похоже, у Скайнет появились глаза",
-   "summary": "Xiaomi представила Lens-0 — компактную мультимодальную модель, способную не просто распознавать объекты на изображениях, но и определять их точное местоположение до пикселей.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1114572/?utm_campaign=1114572&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/54/9e/2c/549e2c8f361a8b74eb5de30efb3e8ec6.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-01T15:00:40+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a3190c09669c",
-   "title": "Building the next cognitive network",
-   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology.",
-   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-12-01T15:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a628224de142",
-   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-   "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
-   "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-01T14:55:32+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "954235b77d33",
-   "title": "Глава ИИ-подразделения Microsoft назвал опасными попытки Anthropic защитить чувства Claude",
-   "summary": "Подход Anthropic к обеспечению благополучия моделей искусственного интеллекта Claude является «совершенно ошибочным» и «очень опасным», считает гендиректор ИИ-направления в Microsoft Мустафа Сулейман (Mustafa Suleyman).",
-   "link": "https://3dnews.ru/1152027",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152027/mustafa.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-01T14:43:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e81aa8d9ae6b",
-   "title": "Меня задолбал Obsidian — и за 4 месяца я сделал бесплатную замену Obsidian, Notion, Miro и Xmind с поддержкой ИИ-агентов",
-   "summary": "В какой-то момент меня задолбал Obsidian. По функционалу он норм, но по интерфейсу — отвратительный. Ты словно пользуешься кнопочным телефоном в мире, где уже существует айфон.",
-   "link": "https://habr.com/ru/articles/1114526/?utm_campaign=1114526&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6c/4c/93/6c4c934d45c479b7740e7ce2d93d0a13.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T14:33:03+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "75956a5e3a10",
-   "title": "Mistral выпустила Clipstral — мультимодальную модель для поиска по изображениям и видео",
-   "summary": "Mistral AI, французская лаборатория, выложила Mistral Multimodal Embed — сами они называют ее просто Clipstral.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1114566/?utm_campaign=1114566&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/36/e3/ae/36e3aeb0a5a8328395cf68164cde7c63.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-01T14:30:37+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3eb52fcb0794",
-   "title": "Claude взломал шифрование RSA-2048: Что случилось, откуда пошёл слух и что с ним не так",
-   "summary": "В понедельник утром руководители служб безопасности по всему миру открыли свои дашборды и обнаружили, что главный вопрос дня пришёл из соцсетей. Илон Маск написал, что «слышал об этом от нескольких человек».",
-   "link": "https://habr.com/ru/companies/gptunnel/articles/1114644/?utm_campaign=1114644&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e9/02/fc/e902fc736189f86951c2665d8f11283c.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T14:29:15+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6550a05cece6",
-   "title": "Стратегии TradingView: можно ли на них заработать?",
-   "summary": "🌲 Стратегии TradingView: можно ли на них заработать? На TradingView опубликованы сотни тысяч индикаторов и торговых стратегий. У каждого: лайки, красивые графики и описание от автора.",
-   "link": "https://habr.com/ru/articles/1114636/?utm_campaign=1114636&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f4/16/51/f41651c9727ff78055337137a2efec5f.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-01T14:08:33+00:00",
-   "category": "other"
-  },
-  {
-   "id": "306be9580a50",
-   "title": "Телематика автоматизирует взвешивание зерна",
-   "summary": "Продолжаю убеждать, что транспортная телематика – это гораздо больше, чем трек на карте. Сегодня разберем, как работает терминал, прикрученный к весам на агропредприятии.",
-   "link": "https://habr.com/ru/articles/1114634/?utm_campaign=1114634&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/87/bf/ef/87bfef213127a4b6f227f4b8105fbf95.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T14:08:09+00:00",
-   "category": "other"
-  },
-  {
-   "id": "4554733ce433",
-   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-   "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-   "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/01.png?resize=1200,1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-01T14:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "be7a26125d21",
-   "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-   "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
-   "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-   "image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/master/pass/Cover%20-%20YouTube%20Recap.png",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-01T14:00:00+00:00",
-   "category": "research"
   }
  ]
 }
