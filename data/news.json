@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:25:32.305968+00:00",
+ "updated": "2026-12-04T07:39:46.109523+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 10
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,94 @@
   }
  ],
  "items": [
+  {
+   "id": "0e8d2ad04c9f",
+   "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
+   "summary": "Сложные режимы Алисы AI, такие как «Действуй!» и «Эксперт», не сводятся к одному вызову модели. За одним запросом может стоять целое дерево агентов, инструментов и моделей, которые работают в разных сервисах.",
+   "link": "https://habr.com/ru/companies/yandex/articles/1115528/?utm_campaign=1115528&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f7/d1/85/f7d185399e7ed08111d769c6fbabb77c.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T07:03:15+00:00",
+   "category": "models"
+  },
+  {
+   "id": "12ddce7b4743",
+   "title": "Локальная LLM на домашнем железе в конце 2026: считаем память и скорость до покупки видеокарты",
+   "summary": "Перед покупкой видеокарты под локальную модель полезно посчитать три вещи: сколько места займут веса, сколько съест контекст и с какой скоростью модель будет писать. Всё это считается на бумаге за пять минут.",
+   "link": "https://habr.com/ru/articles/1111502/?utm_campaign=1111502&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/44/5a/55/445a55796d8a113e9ffd8f31a517db70.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T07:00:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4d8dbd0cd4f9",
+   "title": "Представлены очки Xiaomi нового поколения. В подарок предлагают чемодан или трекер Xiaomi Tag",
+   "summary": "Цена пока не сообщается Компания Xiaomi открыла предварительную регистрацию на новое поколение умных очков с искусственным интеллектом.",
+   "link": "https://www.ixbt.com/news/2026/12/04/predstavleny-ocki-xiaomi-novogo-pokoleniia-v-podarok-predlagaiut-cemodan-ili-treker-xiaomi-tag.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750290/media-a86c43fee73a6b8d455929a32b1ae44072ba9163d79346a37a4adb511679aa84.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T06:19:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "e4bf73c0f8ca",
+   "title": "Prusa выпустила MCP для управления 3D‑принтерами с помощью LLM",
+   "summary": "Команда Prusa Research запустила Prusa MCP — сервис для управления 3D‑печатью с помощью ChatGPT, Claude и других нейросетевых чат‑ботов.",
+   "link": "https://habr.com/ru/articles/1115762/?utm_campaign=1115762&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/31/01/b0/3101b071268066c0c47a7c58964e4a80.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T06:13:47+00:00",
+   "category": "models"
+  },
+  {
+   "id": "fb9c6dde8071",
+   "title": "Вышла Qwen 4–35B‑A3B: 1 млн. токенов контекста, открытые веса и новая архитектура",
+   "summary": "4 декабря 2026 года команда Qwen представила Qwen4-35B-A3B — первую модель нового поколения с открытыми весами, лицензией Apache 2.0, нативной мультимодальностью и контекстным окном более миллиона токенов.",
+   "link": "https://habr.com/ru/articles/1115760/?utm_campaign=1115760&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115760/1b9fcb93173e7705d6ff80d25f77871e/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T06:08:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5445e217db14",
+   "title": "Правдоподобно ≠ правильно: как ревьюить код, написанный ИИ",
+   "summary": "Если вы уже генерировали код с помощью ИИ, то, скорее всего, знаете: на первый взгляд такой код выглядит вполне нормально, но нередко оказывается некорректным.",
+   "link": "https://habr.com/ru/companies/korus_consulting/articles/1114688/?utm_campaign=1114688&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/57/77/3f/57773f3bf0d7178a0a638f715c44f8db.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T06:00:36+00:00",
+   "category": "other"
+  },
+  {
+   "id": "684abd8ab546",
+   "title": "Antigravity работает без Google-аккаунта: в документации это есть, в комментариях об этом ни слова",
+   "summary": "Под недавней статьёй про переезд с Claude Code на Antigravity в комментариях раз за разом всплывает одно и то же: нужен VPN, зарубежный регион аккаунта, а Google ещё и откатывает его обратно.",
+   "link": "https://habr.com/ru/articles/1115338/?utm_campaign=1115338&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115338/eef1b87a27be43f51ac65d094557c1f8/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T05:42:30+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f06222acc807",
+   "title": "От эксперимента с Codex к управляемой агентской разработке",
+   "summary": "Я пришёл руководить проектом, который развивается с 2012 года. Документация была разрозненной, разработчики тратили много времени на погружение в систему, а трудозатраты выходили за план.",
+   "link": "https://habr.com/ru/articles/1115746/?utm_campaign=1115746&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115746/ad91141b2028d6352eca5daaa6b0cc8d/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T05:24:34+00:00",
+   "category": "tools"
+  },
   {
    "id": "d9949b3ea5d4",
    "title": "Как я использую нейросети, часть 3: два медиапроекта, учебная платформа, турнир и подкаст",
@@ -4419,94 +4507,6 @@
    "lang": "en",
    "date": "2026-11-30T22:15:02+00:00",
    "category": "models"
-  },
-  {
-   "id": "ad98d0887e32",
-   "title": "China’s new export rules may block US access to robotics hardware",
-   "summary": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end.",
-   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-30T22:07:30+00:00",
-   "category": "other"
-  },
-  {
-   "id": "07d94bdefb43",
-   "title": "Kora v1: как я обучил русскоязычную модель для детекции голосовых дипфейков в условиях плохой связи",
-   "summary": "как устроена архитектура Kora v1 на базе wavlm-base , на каких данных она обучалась, почему валидационная точность достигла 100%, и почему я честно считаю Zero-Shot метрику (75%) более важной, чем идеальный результат на…",
-   "link": "https://habr.com/ru/articles/1114292/?utm_campaign=1114292&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d6/47/6c/d6476c97c54b023e473290f7ee60dbed.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-30T21:32:42+00:00",
-   "category": "models"
-  },
-  {
-   "id": "06afdb9edf1f",
-   "title": "Sandchart: бесплатный open-source аналог TradingView без подписок",
-   "summary": "TradingView с каждым годом урезает бесплатный тариф: два индикатора на графике, три алерта, ограниченный реплей. Платные тарифы стоят от $13 до $240 в месяц.",
-   "link": "https://habr.com/ru/articles/1114288/?utm_campaign=1114288&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c6/e8/61/c6e8610dac6d6b0ba58b33ab1a0b95b3.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T21:24:50+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2ba6e89eb1d1",
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-30T21:17:40+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "b93acc096f25",
-   "title": "Хуангу сегодня придётся объясняться перед Конгрессом США — вот шесть основных вопросов к нему",
-   "summary": "Американские законодатели намерены потребовать от главы Nvidia Дженсена Хуанга (Jensen Huang) объяснений по поводу возможных поставок передовых ИИ-чипов в Китай, его отношений с главой сингапурской компании Megaspeed и…",
-   "link": "https://3dnews.ru/1151993",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151993/675454.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T21:15:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ac951179676e",
-   "title": "Новая статья: Обзор игрового ноутбука Acer Nitro V 17 AI: формат, проверенный временем",
-   "summary": "Из-за засилья 16-дюймовых ноутбуков мы, кажется, стали забывать про модели, оснащенные более крупными матрицами.",
-   "link": "https://3dnews.ru/1151678",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/23/1151678/sm.intro.800.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T21:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "13c9dcf0ce97",
-   "title": "Что ждёт IT в 2027 году",
-   "summary": "Посмотрел пару видео о будущем IT и решил, что ошибаться публично я тоже умею. Собрал десять прогнозов о том, как мы будем делать софт и пользоваться им. Если видите следующий год иначе, пишите в комментариях.",
-   "link": "https://habr.com/ru/articles/1114258/?utm_campaign=1114258&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e5/f8/b2/e5f8b256da4925fe96058d524a387607.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T20:44:49+00:00",
-   "category": "other"
-  },
-  {
-   "id": "abd4926eaff0",
-   "title": "The College Board says SAT test taker data was breached with help from AI",
-   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-30T20:32:52+00:00",
-   "category": "other"
   }
  ]
 }
