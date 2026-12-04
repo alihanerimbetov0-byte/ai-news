@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:31:35.195482+00:00",
+ "updated": "2026-12-04T05:25:32.305968+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "d9949b3ea5d4",
+   "title": "Как я использую нейросети, часть 3: два медиапроекта, учебная платформа, турнир и подкаст",
+   "summary": "Это третья, заключительная часть гайда о том, как я работаю с нейросетями. В первой части речь шла о рабочем месте, агентах, панели проектов и работе с клиентами, во второй разобраны инженерные проекты.",
+   "link": "https://habr.com/ru/companies/aenix/articles/1115730/?utm_campaign=1115730&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d0/84/3c/d0843cf13ee8e86807f2db1e867d18e4.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T02:45:38+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "7c345de72bae",
+   "title": "Настройка GPU-server из графических ускорителей AMD MI50",
+   "summary": "Приветствую читателей, сегодня я познакомлю вас с настройкой GPU-server из графических ускорителей AMD MI50 16gb выпускавшиеся для вычисления криптовалюты, а сейчас в этой области не востребованы.",
+   "link": "https://habr.com/ru/articles/1115728/?utm_campaign=1115728&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115728/e47f329a9d9bdd47d847f57ddca1e07d/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T02:40:57+00:00",
+   "category": "hardware"
+  },
   {
    "id": "8b6fa013cae6",
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -4485,28 +4507,6 @@
    "lang": "en",
    "date": "2026-11-30T20:32:52+00:00",
    "category": "other"
-  },
-  {
-   "id": "b7e956352c49",
-   "title": "Первый ИИ со сквозным шифрованием: модель не раскрывает запросы серверу, но работает в 70 раз медленнее обычных моделей",
-   "summary": "Стартап Belfort Labs представил экспериментальную ИИ-модель Bel-0, которая способна обрабатывать запросы и выдавать ответы, не раскрывая их содержимое серверу.",
-   "link": "https://3dnews.ru/1151988",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151988/54663.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T20:32:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6783b72822a6",
-   "title": "IoU 99,9% и лишние 10 сантиметров: почему ML-метрики врут при обмере коробок по 3D-облакам точек",
-   "summary": "При IoU 99,9% модель сегментации принято считать почти идеальной.",
-   "link": "https://habr.com/ru/articles/1114236/?utm_campaign=1114236&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/01/cb/99/01cb9972866a5d485a0e680820852f78.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-11-30T20:26:45+00:00",
-   "category": "models"
   }
  ]
 }
