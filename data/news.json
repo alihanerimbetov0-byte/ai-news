@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:57:25.645763+00:00",
+ "updated": "2026-12-04T02:31:35.195482+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "MIT Tech Review",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "8b6fa013cae6",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-04T00:35:52+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "65c68bfa98c8",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-04T00:14:12+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "dbb2285f26a4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "summary": "",
+   "link": "https://huggingface.co/blog/qwen4",
+   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-04T00:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a9a9d5e638d8",
+   "title": "Silicon Valley, is this your king?",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C10.708427060106%2C100%2C78.583145879787&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T23:15:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "dd6541651691",
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-03T22:59:14+00:00",
+   "category": "business"
+  },
   {
    "id": "7b3f4e64074c",
    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -4452,61 +4507,6 @@
    "lang": "ru",
    "date": "2026-11-30T20:26:45+00:00",
    "category": "models"
-  },
-  {
-   "id": "26ef05114dc1",
-   "title": "ИИ Claude взломал одну из самых сложных систем шифрования в мире — защиту от квантовых компьютеров",
-   "summary": "Стандарт шифрования ML-KEM был создан для защиты от квантовых компьютеров Anthropic, создатель ИИ Claude, обнаружила способ взлома криптографического алгоритма ML-KEM, предназначенного для защиты данных от атак будущих…",
-   "link": "https://www.ixbt.com/news/2026/11/30/ii-claude-vzlomal-odnu-iz-samyx-sloznyx-sistem-sifrovaniia-v-mire-zashhitu-ot-kvantovyx-kompiuterov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1748495/media-f4a1d1257cbb96f0c23b9ee2236904ddb991b75a908a97ff8606516d811ffdf8.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-11-30T20:25:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1b819ce6dafb",
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "summary": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.",
-   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-30T20:13:36+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "3eadcaf1eff8",
-   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-11-30T20:09:28+00:00",
-   "category": "models"
-  },
-  {
-   "id": "903bb66aa632",
-   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-   "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use.",
-   "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-11-30T20:00:35+00:00",
-   "category": "models"
-  },
-  {
-   "id": "817193565e66",
-   "title": "Google собралась превратить поисковик в ИИ-агента — он будет знать планы пользователей",
-   "summary": "Google намерена превратить свою поисковую систему в персонального ИИ-агента, который будет учитывать интересы, привычки и планы пользователя, а также самостоятельно выполнять поручения.",
-   "link": "https://3dnews.ru/1151987",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151987/Google_Personal_Intelligence_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T19:40:00+00:00",
-   "category": "tools"
   }
  ]
 }
