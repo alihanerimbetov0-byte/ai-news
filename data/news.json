@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:39:46.109523+00:00",
+ "updated": "2026-12-04T09:25:46.442150+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "542c28fb258f",
+   "title": "Луддиты нашей эры",
+   "summary": "Когда-то давным-давно… В далёкой-далёкой галактике… не так) Хочу написать про вайбкодинг. Хочется порассуждать немного, добро это или зло в нашем современном мире. Недавно разговаривал с программистом, он сайты кодит.",
+   "link": "https://habr.com/ru/articles/1115806/?utm_campaign=1115806&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115806/c2d82fa5253e0e1ead1897b711aa6235/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T09:01:49+00:00",
+   "category": "other"
+  },
+  {
+   "id": "117bbddd89ca",
+   "title": "Компании плодят ИИ-агентов. А кто-нибудь проверил, умеют ли они работать?",
+   "summary": "Устроиться в крупную компанию бывает непросто. Несколько собеседований, проверка компетенций, согласование с безопасностью, испытательный срок.",
+   "link": "https://habr.com/ru/articles/1115804/?utm_campaign=1115804&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f7/0c/a0/f70ca0baeb1712a43633bde6713ec559.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T08:59:18+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "29c4c6fa795c",
+   "title": "Создан шрифт, который люди могут читать, а искусственный интеллект — нет",
+   "summary": "В Австралийском мельбурнском технологическом университете (RMIT) создан «устойчивый к машинному чтению» шрифт, который, как утверждают разработчики, недоступен для занимающихся сбором данных алгоритмов искусственного…",
+   "link": "https://3dnews.ru/1152186",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152186/font.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T08:53:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "bf0f0b5a1878",
+   "title": "Сбер запустил первый в мире ИИ-переводчик непрерывной русской жестовой речи",
+   "summary": "Сейчас приложение доступно на Android, версия для iOS ожидается до конца года Сбер представил мобильное приложение « Мира », которое с помощью искусственного интеллекта переводит русский жестовый язык (РЖЯ) в текст и…",
+   "link": "https://www.ixbt.com/news/2026/12/04/sber-zapustil-pervyi-v-mire-ii-perevodcik-nepreryvnoi-russkoi-zestovoi-reci.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750384/ai-image-npkv2gh4xgxdig2t2f8cxpmb.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T08:35:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "2f182662c7ba",
+   "title": "Qwen4 и MiniMax M4: две новые MoE-модели с контекстом на миллион токенов",
+   "summary": "Alibaba выпустила Qwen4-35B-A3B, а MiniMax представила M4 — мультимодальную модель на 2,74 трлн параметров. Обе используют архитектуру Mixture of Experts (MoE) и поддерживают контекстное окно до 1 млн токенов.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1115790/?utm_campaign=1115790&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115790/b414dfcef88b3e25820f03f7c6dd3fc8/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T08:13:20+00:00",
+   "category": "models"
+  },
+  {
+   "id": "cc0bf4278138",
+   "title": "Впервые в истории нейросети научились создавать видео в Dolby Vision. Пионером стала Kling AI",
+   "summary": "У создателей контента теперь больше свободы Компания Kling AI объявила о внедрении технологии Dolby Vision в свой сервис генерации видео с помощью искусственного интеллекта.",
+   "link": "https://www.ixbt.com/news/2026/12/04/vpervye-v-istorii-neiroseti-naucilis-sozdavat-video-v-dolby-vision-pionerom-stala-kling-ai.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750357/media-40b6151b37b6f283a0284ccb1c88314f3722aeaa759c25b2b9cafdd8ef74e256.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T08:10:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "491b47a3608b",
+   "title": "Кто кого в этом танце? Разбираемся, что мешает нейронкам писать человечнее",
+   "summary": "Написанное нейросетью чаще всего ощущается неестественно. Даже если тема хороша и крайне интересна читателю — читатели узнаю́т ИИ-слог, как узнаю́т стиль известных авторов художественной литературы.",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1108900/?utm_campaign=1108900&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/72/f6/68/72f668cacd4a3137ca80f7ee18c5e828.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T08:05:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a3b396f3f3d4",
+   "title": "Одна рукопись — семь загрузок, или как на самом деле пишут дипломы современные студенты",
+   "summary": "Мы делаем систему проверки научных и студенческих работ — «Думейт». Через нее проходит большой поток русскоязычных рукописей, и каждый документ получает долю текста с признаками генеративного ИИ.",
+   "link": "https://habr.com/ru/companies/domate/articles/1115684/?utm_campaign=1115684&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1c/c8/c8/1cc8c8f80f4fec70c8e7a17d3f81cf79.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T08:00:51+00:00",
+   "category": "research"
+  },
+  {
+   "id": "ad14524e6ece",
+   "title": "Yandex Security запустила ИИ‑пентестера для автоматического поиска уязвимостей в IT‑инфраструктуре",
+   "summary": "Yandex Security (входит в Yandex B2B Tech) запустила Yandex AI Pentester — решение для непрерывного тестирования IT‑инфраструктуры на проникновение.",
+   "link": "https://habr.com/ru/articles/1115786/?utm_campaign=1115786&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115786/606d8e45fce96500fd5fb74e268a4479/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T08:00:13+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "f8c8f943fdf0",
+   "title": "Нейроагенты спустя время: как они повлияли на найм, на стили программирования и на наш мозг",
+   "summary": "Являясь активным коммерческим разработчиком уже около 10 лет, я неизбежно наблюдал за тем, как меняются инструменты разработки.",
+   "link": "https://habr.com/ru/companies/megafon/articles/1115586/?utm_campaign=1115586&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3a/86/0a/3a860a14015d875af5f636687a762bd8.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T07:44:05+00:00",
+   "category": "tools"
+  },
   {
    "id": "0e8d2ad04c9f",
    "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
@@ -4396,116 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-01T05:20:48+00:00",
-   "category": "models"
-  },
-  {
-   "id": "62bd79e47d9c",
-   "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам",
-   "summary": "Как сделать так, чтобы ИИ-агент следовал требованиям, не забывал о договорённостях и не терял контекст в процессе разработки?",
-   "link": "https://habr.com/ru/articles/1113968/?utm_campaign=1113968&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/63/cf/d8/63cfd8592484dcbd501fae0314ccf47c.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T05:00:47+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "78bdea2f5692",
-   "title": "Проблема операционной устойчивости. Зачем агентам оркестратор?",
-   "summary": "Традиционное программное обеспечение хорошо и надежно позволяет автоматизировать предсказуемые процессы. Но мир меняется, он становится все более сложным, все менее предсказуемым и хаотичным.",
-   "link": "https://habr.com/ru/companies/haulmont/articles/1113152/?utm_campaign=1113152&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cd/3f/71/cd3f71157a23d12c6bc8118afbed33f8.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T04:39:16+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "03f5e1c77142",
-   "title": "Продвинутый SystemVerilog: строить микроархитектурные блоки и писать тестовое окружение студент должен параллельно",
-   "summary": "На днях увидел интересную структурную ошибку в планировании учебного курса по продвинутому SystemVerilog и микроархитектуре аппаратных блоков.",
-   "link": "https://habr.com/ru/articles/1113484/?utm_campaign=1113484&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/25/df/ec/25dfec48c6b0e7d8ae65c538e321eef7.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T04:25:14+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2fae69c17870",
-   "title": "Как я использую нейросети, часть 1: рабочее место, агенты, панель проектов и операционка в компании",
-   "summary": "Так уж получилось, что частично приходится отвечать за продукт, продажи, маркетинг и всякую операционку, а в свободное время занимаюсь ерундой вроде написания дистрибутивов Kubernetes, веду пару медийных проектов…",
-   "link": "https://habr.com/ru/companies/aenix/articles/1114324/?utm_campaign=1114324&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ae/e1/3c/aee13c79f1b49c43319e7f8604de8a72.gif",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T01:58:51+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "aee7a0c119df",
-   "title": "A mystery cybersecurity paper is sowing panic in the AI world",
-   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-11-30T23:06:28+00:00",
-   "category": "research"
-  },
-  {
-   "id": "0f787e38a9fa",
-   "title": "Как создать ИИ-агента для корпоративного продукта и почему «просто прикрутить LLM» не работает",
-   "summary": "Однажды мы решили, что нашей аналитической платформе нужен полноценный ИИ-агент. Хорошая же идея? Аналитики пишут задачу текстом и получают готовый визуальный сценарий — открывай, проверяй, докрути мелочевку и пользуйся.",
-   "link": "https://habr.com/ru/articles/1114278/?utm_campaign=1114278&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cf/60/11/cf6011e8dd5f3705c098c9ba99f47ea2.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T22:47:28+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7fe4cd45892b",
-   "title": "OpenAI поддержала Anthropic и предложила ограничить сверхумный ИИ — чтобы человечество не потеряло над ними контроль",
-   "summary": "OpenAI предложила установить общие правила разработки сверхинтеллекта (superintelligence), которые ограничат его интеллектуальное превосходство над людьми и обяжут разработчиков подтверждать безопасность перед…",
-   "link": "https://3dnews.ru/1151998",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1151998/7354.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-11-30T22:27:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "4a961d54183a",
-   "title": "[Перевод] Теперь уже об этом можно рассказать",
-   "summary": "Некоторые из основных форм «постквантовой» криптографии, на которые люди переходили в соответствии с рекомендациями таких организаций, как NIST, на самом деле вовсе не являются «постквантовыми».",
-   "link": "https://habr.com/ru/articles/1114308/?utm_campaign=1114308&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1114308/5f694fcc5409f89a6c66966c34bf764b/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-11-30T22:24:37+00:00",
-   "category": "other"
-  },
-  {
-   "id": "5088db579484",
-   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "summary": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing \"the recent substantial increase in games...",
-   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-11-30T22:19:21+00:00",
-   "category": "other"
-  },
-  {
-   "id": "e093bb0035b6",
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "summary": "",
-   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-11-30T22:15:02+00:00",
    "category": "models"
   }
  ]
