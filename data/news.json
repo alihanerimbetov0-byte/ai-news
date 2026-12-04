@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:33:42.781329+00:00",
+ "updated": "2026-12-04T15:22:14.080279+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,12 +39,12 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "5383725d35cf",
+   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+   "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem.",
+   "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T15:18:53+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "2bc8ab7ae92d",
+   "title": "Вредные советы: как создать худший на свете MCP-сервер",
+   "summary": "Недавно ученые открыли, что на свете бывают непослушные разработчики, которые всё делают наоборот. Им дают полезный совет: «Пишите понятные описания тулов» — они берут и пишут два слова.",
+   "link": "https://habr.com/ru/articles/1116046/?utm_campaign=1116046&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/15/34/8a/15348abe01630d8c1018fda9868ae1a6.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-04T15:09:32+00:00",
+   "category": "research"
+  },
+  {
+   "id": "e92c96779b84",
+   "title": "Австралия приостановила согласование дата-центра Anthropic стоимостью A$32 млрд",
+   "summary": "Власти штата Квинсленд отложили решение о строительстве одного из крупнейших вычислительных комплексов страны на 60 рабочих дней.",
+   "link": "https://www.ixbt.com/news/2026/12/04/avstraliia-priostanovila-soglasovanie-data-centra-anthropic-stoimostiu-a32-mlrd.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750521/media-3565fe9fac470c7cb25bf9c1acc6d3879a2314352f13bdda25b5873e27b7fe23.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-04T14:59:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "98bc87f0cb9b",
+   "title": "Мониторинг чистых помещений за 80 минут: от ТЗ до работающего демо",
+   "summary": "Фармацевтическому предприятию нужна система, которая круглосуточно следит за чистыми помещениями: за температурой, влажностью, давлением, скоростью воздуха и частицами в воздухе.",
+   "link": "https://habr.com/ru/articles/1116032/?utm_campaign=1116032&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/a4/d9/3ca4d9fe7af380e195a748c716daec25.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T14:33:15+00:00",
+   "category": "other"
+  },
+  {
+   "id": "cec18a9e17dd",
+   "title": "Китайские ИИ-модели выявили десятки дыр в экспериментальных системах шифрования",
+   "summary": "Китайские модели искусственного интеллекта помогли исследователям обнаружить несколько десятков уязвимостей в технологиях, предназначенных для защиты цифровой информации от угроз, связанных с перспективной компьютерной…",
+   "link": "https://3dnews.ru/1152202",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152202/ai-letters.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-04T14:23:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "befbfae32cbe",
+   "title": "ИИ по слухам взломал шифрование RSA-2048. Приведёт ли это к ИТ-Армагеддону и как подготовиться?",
+   "summary": "В конце ноября независимый исследователь Франц Брукхофф сообщил , что слышал о взломе 2048-битового ключа алгоритма RSA одной из ИИ-лабораторий.",
+   "link": "https://habr.com/ru/companies/ruvds/articles/1115980/?utm_campaign=1115980&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ed/e8/f8/ede8f817b13835eb95cf6727723bfa8b.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T14:00:23+00:00",
+   "category": "research"
+  },
+  {
+   "id": "3acae8b22898",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-04T13:57:34+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "93c574d24a5c",
+   "title": "50 лет мему про качели. Что изменилось с появлением ИИ?",
+   "summary": "Наверное, каждый, кто хоть немного связан с IT, видел знаменитый мем про качели. Заказчик объясняет задачу, аналитик проектирует решение, программист пишет код, а в итоге получается совсем не то, что было нужно.",
+   "link": "https://habr.com/ru/articles/1115734/?utm_campaign=1115734&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8f/2a/22/8f2a224ca6d1a8e0816ae081f7665258.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T13:43:21+00:00",
+   "category": "other"
+  },
+  {
+   "id": "eccfd9399e67",
+   "title": "Итоги года уходящего. Восемьдесят лет научно-исследовательскому реактивному институту",
+   "summary": "В начале декабря 2025 года я задумался, а чем, собственно говоря, я буду заниматься в 2026 году? И поначалу перспективы рисовались не совсем радужными.",
+   "link": "https://habr.com/ru/articles/1115744/?utm_campaign=1115744&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/48/33/ff/4833ffeef903e4d23508accb62b1f3ba.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-04T13:29:52+00:00",
+   "category": "research"
+  },
   {
    "id": "ac0a965feefa",
    "title": "Как я привёл ботов нейросетей на свой сайт",
@@ -4408,105 +4507,6 @@
    "lang": "en",
    "date": "2026-12-01T12:00:00+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "dcb52fa976f8",
-   "title": "Цены на GPU улетели в космос: теперь Nvidia и SpaceX отправят туда суперкомпьютеры на Vera Rubin",
-   "summary": "Nvidia совместно со SpaceX представила комплексную платформу ускоренных вычислений Nvidia Space Computing — она включает инфраструктуру искусственного интеллекта Nvidia Kyber Galaxy, ориентированную на функционирование…",
-   "link": "https://3dnews.ru/1152023",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152023/klyber-galaxy.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-01T11:51:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "17b0270f7c53",
-   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-   "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\".",
-   "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-01T11:48:41+00:00",
-   "category": "other"
-  },
-  {
-   "id": "08a8f0d01df0",
-   "title": "[Перевод] LLM — это компилятор",
-   "summary": "Работая с LLM и кодом, мы сейчас оказываемся на странном перепутье. Модели уже пишут такой код, который ещё недавно мы писали сами.",
-   "link": "https://habr.com/ru/companies/piter/articles/1114554/?utm_campaign=1114554&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/06/2b/af/062baf3490539861434671781b82b18b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T11:44:29+00:00",
-   "category": "models"
-  },
-  {
-   "id": "21cd7db21744",
-   "title": "ИИ пишет код за минуты, а до релиза он едет неделями. Посмотрел в 17 проектах, где образуется пробка",
-   "summary": "В октябре я отправил небольшую правку (пул-реквест, или PR) в открытый проект Dokploy и застрял в очереди на 11 дней.",
-   "link": "https://habr.com/ru/companies/korus_consulting/articles/1113638/?utm_campaign=1113638&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/22/91/97/229197271cdcd4df9dcb63b744bd46c8.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T11:24:37+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d3a413637cdb",
-   "title": "ChatGPT и Claude сожрали все лимиты. Как я решаю эту проблему",
-   "summary": "Если вы пользуетесь платными подписками ChatGPT или Claude, вы наверняка замечали, что лимиты в них кончаются как-то очень неожиданно.",
-   "link": "https://habr.com/ru/companies/x-com/articles/1114532/?utm_campaign=1114532&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ec/e6/ed/ece6ed50055f458efd3932897f26f3cb.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T11:06:08+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8e5b05f5bf79",
-   "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
-   "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
-   "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
-   "image": "https://media.wired.com/photos/6b00c5fa35cb0e2956884521/master/pass/Michelle-Hunter-BR2099-4.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-01T11:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b9da48a799dd",
-   "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-   "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-   "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-   "image": "https://media.wired.com/photos/6b00a81e4b64152328996629/master/pass/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-01T11:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8a5fa6c77f69",
-   "title": "Ночной агент, CJM за полтора часа и конструктор интерфейса из живых компонентов — что придумали на AI-хакатоне Авито",
-   "summary": "Всем привет! Меня зовут Марат Зимнуров, я тимлид в HR-техе Авито . Ещё я преподаю курс по искусственному интеллекту в ИТМО и веду блог и YouTube-канал про AI . В августе в Авито прошёл внутренний AI-хакатон.",
-   "link": "https://habr.com/ru/companies/avito/articles/1109834/?utm_campaign=1109834&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/53/28/8d/53288d8413603c7a0601719592969953.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-01T10:51:46+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0114ed070d84",
-   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-   "summary": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers.",
-   "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_unintended_actions.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-01T10:37:11+00:00",
-   "category": "models"
   }
  ]
 }
