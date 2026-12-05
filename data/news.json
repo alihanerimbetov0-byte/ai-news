@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:00:28.633877+00:00",
+ "updated": "2026-12-05T19:07:00.439164+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "9ac3af71f362",
+   "title": "Снова энтузиасты сделали всё вместо Nvidia. Новый мод повышает производительность DLSS на видеокартах RTX 20/30",
+   "summary": "Вплоть до 20% Энтузиасты продолжают улучшать программные решения AMD и Nvidia благодаря ИИ-инструментам. Теперь вот технология DLSS стала работать существенно быстрее на старых видеокартах RTX.",
+   "link": "https://www.ixbt.com/news/2026/12/05/snova-entuziasty-sdelali-vse-vmesto-nvidia-novyi-mod-povysaet-proizvoditelnost-dlss-na-videokartax-rtx-2030.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750887/media-db3429b5b2b9906790e1462ea4ab73a3b03301481f47b68a35446cbaeed0dec0.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-05T18:55:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "ad0bab3d154f",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-05T18:51:03+00:00",
+   "category": "other"
+  },
+  {
+   "id": "3c02c9ab3b3f",
+   "title": "OpenAI и Anthropic подтвердили: их ИИ нашёл слабые места в шифровании, на котором зиждется интернет",
+   "summary": "OpenAI и Anthropic в новом заявлении подтвердили, что независимо друг от друга обнаружили слабые места в математической основе криптографических алгоритмов, защищающих интернет.",
+   "link": "https://3dnews.ru/1152247",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152247/Untitled-1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-05T18:28:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "2a1706856ebb",
+   "title": "В криптографии, защищающей интернет, нашли уязвимости. OpenAI и Anthropic выступили с совместным заявлением о находках своих передовых моделей",
+   "summary": "OpenAI и Anthropic экстренно переходят на постквантовую криптографию, и другим советуют поступить точно так же Anthropic и OpenAI заявили, что во время тестирования ещё не выпущенных моделей искусственного интеллекта…",
+   "link": "https://www.ixbt.com/news/2026/12/05/my-vas-predupredili-openai-i-anthropic-vystupili-s-sovmestnym-zaiavleniem-peredovye-modeli-nasli-uiazvimosti-v-kriptografii-zashhishhaiushhei-internet.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750878/media-1278fd240fe0fd51a4d4b39c4aaa3aedc2a19856cc38e8bce8e6f5512cafeb06.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-05T18:14:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "461131575aef",
+   "title": "Кроличья нора ИИ: как искусственный интеллект может сделать нас увереннее — и неправыми",
+   "summary": "О том, как искаженные данные, человеческая психология и поведение моделей могут усиливать друг друга - и почему убедительный анализ еще не означает правильного решения.",
+   "link": "https://habr.com/ru/articles/1116378/?utm_campaign=1116378&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6a/dc/86/6adc864bbac097b13268063b87553f54.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T17:42:05+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7af4cf30050e",
+   "title": "Почему ИИ не заработает за тебя на рынке",
+   "summary": "Идея выглядит очевидной: дать ИИ историю цен и попросить найти закономерность. Она приходит в голову всем, у кого есть подписка, и в этом вся проблема. То, что нашли все, уже ничего не стоит.",
+   "link": "https://habr.com/ru/articles/1116362/?utm_campaign=1116362&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2e/64/7d/2e647deb536446724df9b8454a67d3d0.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T17:17:36+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "e55b19e6b7ab",
+   "title": "Почему не «взлетает» предиктивный процессинг?",
+   "summary": "Сейчас очень популярна теория предиктивного процессинга и свободной энергии Фристона.",
+   "link": "https://habr.com/ru/articles/1116364/?utm_campaign=1116364&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116364/a66f53aa941b38f88ecdc669e8b3ecb5/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T17:17:03+00:00",
+   "category": "other"
+  },
   {
    "id": "8925283b2a21",
    "title": "Jensen Huang does not recall",
@@ -503,6 +580,17 @@
    "lang": "ru",
    "date": "2026-12-05T09:05:38+00:00",
    "category": "tools"
+  },
+  {
+   "id": "819f28e69b8a",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-05T09:00:00+00:00",
+   "category": "other"
   },
   {
    "id": "befcceb15fb2",
@@ -4419,94 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-02T04:58:53+00:00",
    "category": "other"
-  },
-  {
-   "id": "48c34f6f8b42",
-   "title": "Почему один фильтр не защитит LLM-бота от prompt injection: шесть уроков с собственного эксперимента",
-   "summary": "Когда речь заходит о защите чат-бота от prompt injection, разговор обычно сводится к вопросу «какой фильтр поставить». Регулярные выражения, классификаторы, LLM-судья - каждый вариант обещает закрыть проблему.",
-   "link": "https://habr.com/ru/articles/1114808/?utm_campaign=1114808&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ca/04/36/ca04369a6e6c469c433af59f51df036d.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T04:20:53+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0b80c640d048",
-   "title": "Kandinsky Image SR 2.0",
-   "summary": "Kandinsky Image SR 2.0— модель повышения разрешения изображений. Она увеличивает ширину и высоту изображения в два или четыре раза.",
-   "link": "https://habr.com/ru/companies/sberbank/articles/1112616/?utm_campaign=1112616&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5e/b5/17/5eb5177445c9256e31c7c0c17d07b53b.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T04:04:31+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a7ba952ed867",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-02T01:05:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "472e764eb88a",
-   "title": "Bringing dots to more people in ChatGPT",
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "d477ee79a8a9",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "summary": "",
-   "link": "https://huggingface.co/blog/voice-code-bench",
-   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "257bab04e1f6",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "link": "https://openai.com/business/customer-stories/godaddy",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f9f78bf75028",
-   "title": "Momentic builds software tests that adapt as products change",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1d4e63292176",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-01T23:45:58+00:00",
-   "category": "hardware"
   }
  ]
 }
