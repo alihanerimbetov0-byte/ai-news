@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:27:30.166342+00:00",
+ "updated": "2026-12-05T09:05:25.713201+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "befcceb15fb2",
+   "title": "Ваш трафик уже записывают. Расшифруют через N лет — если вы не перейдёте на PQC",
+   "summary": "Если коротко: PQC (постквантовое шифрование) уже в половине HTTPS, но силами Cloudflare/Fastly; в декабре 2026-го Anthropic нашла теоретическую слабость в ML-KEM, NSA призвала ускоряться; в РФ - свои ГОСТы, пока не…",
+   "link": "https://habr.com/ru/articles/1116234/?utm_campaign=1116234&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b1/fa/0a/b1fa0ac58ceb39b55b744b518799392b.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T08:49:51+00:00",
+   "category": "other"
+  },
+  {
+   "id": "cab4140fafe4",
+   "title": "Лекция «Истового инженера» о роботах в нефтегазе: как сложная среда определяет устройство техники",
+   "summary": "Эпоха «легкой нефти» закончилась: большинство месторождений уже освоено, а новые часто находятся в труднодоступных местах — в тундре, под водой, во льдах Арктики.",
+   "link": "https://habr.com/ru/companies/yadro/articles/1115940/?utm_campaign=1115940&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1b/78/06/1b78060584ffe5d523adaa551a0dfa36.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T08:14:33+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "a4be26670a7d",
+   "title": "Как мой AI-агент вывалил три шкафа логов и получил локальную память за 38 мс и «интуицию» за 0 токенов",
+   "summary": "Знакомая картина? Вы вторую неделю ведёте живой проект в Google AntiGravity. На часах полночь, в голове ещё свежо воспоминание, что в прошлый вторник вы уже разбирали похожий баг с налогами или хитрый редирект в конфиге.",
+   "link": "https://habr.com/ru/articles/1116180/?utm_campaign=1116180&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ea/6e/3a/ea6e3ae7135cc91c389443d9c9f7df21.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T07:36:30+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "f715d8a006ee",
+   "title": "OpenAI против четырёхмерной сферы: как проверить открытие, которого математики ждали десятилетиями",
+   "summary": "OpenAI выложила шесть математических препринтов с заявленным контрпримером к гладкой четырёхмерной гипотезе Пуанкаре.",
+   "link": "https://habr.com/ru/articles/1116218/?utm_campaign=1116218&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116218/28cfa90988f0a3f85ef76f20410c108f/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-05T07:35:39+00:00",
+   "category": "other"
+  },
   {
    "id": "ae01f616390e",
    "title": "От хиральной молекулы к графовой нейросети: как 396 типов обонятельных рецепторов кодируют запахи и где пределы ИИ",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-01T18:03:00+00:00",
    "category": "other"
-  },
-  {
-   "id": "0648fe109723",
-   "title": "Статистика Instagram* в Claude Code через официальный API",
-   "summary": "Я подключил Claude Code к статистике своего Instagram* через официальный API Meta*. Приложение осталось в режиме разработки, проверку Meta* я не проходил, пароль от аккаунта никому не отдавал.",
-   "link": "https://habr.com/ru/articles/1114722/?utm_campaign=1114722&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e8/4d/14/e84d14739b8f26256fb29c74a7718ac9.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T17:57:51+00:00",
-   "category": "models"
-  },
-  {
-   "id": "34c5bbb61c7d",
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-01T17:45:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e70462a93670",
-   "title": "Математические открытия с помощью ИИ: что произошло в ноябре 2026 года",
-   "summary": "Доказательство гипотезы Римана, девять новых математических работ, шесть препринтов исследовательской системы Google и контрпримеры от школьницы, которые она публикует в X. И это только за ноябрь.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1114714/?utm_campaign=1114714&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1f/7a/bb/1f7abb7ec50d2cee19643264a83b292d.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T17:42:51+00:00",
-   "category": "research"
-  },
-  {
-   "id": "a9c23dd0a010",
-   "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-   "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-   "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-   "image": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-01T17:35:16+00:00",
-   "category": "models"
   }
  ]
 }
