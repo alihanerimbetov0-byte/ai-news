@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:13:19.238076+00:00",
+ "updated": "2026-12-05T05:15:58.259396+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -93,8 +93,8 @@
   },
   {
    "source": "iXBT",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "a59567fd74b7",
+   "title": "Ты мне не ври",
+   "summary": "Цветы и секрет романтики первого свидания Осторожно: после прочтения ваши свидания будут искренними",
+   "link": "https://habr.com/ru/articles/1113800/?utm_campaign=1113800&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f5/12/75/f512755dd8138aacc25e08ab0e57180b.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T05:00:19+00:00",
+   "category": "other"
+  },
   {
    "id": "3ade975bb7f7",
    "title": "Amazon задаёт тренд на отказ от ИИ-солюционизма",
@@ -4496,17 +4507,6 @@
    "lang": "en",
    "date": "2026-12-01T17:01:46+00:00",
    "category": "research"
-  },
-  {
-   "id": "86e5d5ad2a9d",
-   "title": "Nvidia представила Nemotron 4 — открытые LLM для корпоративных агентов и программирования, работающие в 5 раз быстрее",
-   "summary": "Nvidia представила новое семейство открытых ИИ-моделей Nemotron 4 для корпоративных ИИ-агентов, программирования и автоматизации рабочих процессов. Первая модель серии, Nemotron 4 Super, должна выйти в начале 2027 года.",
-   "link": "https://3dnews.ru/1152039",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152039/NVIDIA_Open_Models_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-01T17:01:00+00:00",
-   "category": "models"
   }
  ]
 }
