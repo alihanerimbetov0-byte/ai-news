@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:07:00.439164+00:00",
+ "updated": "2026-12-05T20:59:21.332864+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "7501f8edf1ed",
+   "title": "Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться",
+   "summary": "Можно ли верить нейросети, когда она объясняет, как убрать страницу из поиска? Я проверил 97 моделей на десяти вопросах по справке Яндекса, Google, Метрики и РСЯ, сначала по памяти, потом с поиском в сети.",
+   "link": "https://habr.com/ru/articles/1116410/?utm_campaign=1116410&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e3/83/a0/e383a0ceaffb9dfa4b6830ac73aa6f80.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-05T20:54:29+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1c8f8b8474d6",
+   "title": "Киберпсихология на практике",
+   "summary": "Персональный компьютер – это ЛСД 21 века Тимоти Лири доктор клинической психологии Сингулярность – это точка, где наши привычные модели придётся отбросить. Точка, где правит новая реальность.",
+   "link": "https://habr.com/ru/articles/1116408/?utm_campaign=1116408&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/33/66/95/3366956ef69e59eafe5b7dcd1898d3e5.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T20:54:22+00:00",
+   "category": "models"
+  },
+  {
+   "id": "03ab832ce195",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-05T20:22:40+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ae817665979b",
+   "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+   "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption.",
+   "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-05T20:04:56+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e4b510f53247",
+   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+   "summary": "Freehand gives language models a Bash shell and lets them manage their own memory.",
+   "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-05T20:00:14+00:00",
+   "category": "models"
+  },
+  {
+   "id": "aa094c677227",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-05T19:49:32+00:00",
+   "category": "models"
+  },
   {
    "id": "9ac3af71f362",
    "title": "Снова энтузиасты сделали всё вместо Nvidia. Новый мод повышает производительность DLSS на видеокартах RTX 20/30",
@@ -4441,72 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-02T06:58:00+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "d1a188fb9fc8",
-   "title": "0 вхождений custom-theme в ядре против 9 в плагине: что посчитал греп",
-   "summary": "В прошлой статье я написал, что литерала custom-theme в поставке Claude Code 2.1.332 нет: побайтовый поиск по 402 МБ дал ноль. Счётчик был прав, ошибся вывод.",
-   "link": "https://habr.com/ru/articles/1114794/?utm_campaign=1114794&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/99/40/d1/9940d1be793a9117180a158948ad6b46.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T06:45:34+00:00",
-   "category": "models"
-  },
-  {
-   "id": "adcccfc237a9",
-   "title": "ИИ-агент ослабляет 20% старых тестов: что даёт храповик в дополнение к гейту PDLC",
-   "summary": "В прошлой статье я описал храповик: проверку, которая останавливает сборку, если PR удаляет или меняет утверждение в существующем тесте без строки RATCHET-OK: причина .",
-   "link": "https://habr.com/ru/articles/1114748/?utm_campaign=1114748&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e7/fc/8f/e7fc8f2c6bb8be855ed3b63051fea931.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T06:38:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "2c6f53a57d1a",
-   "title": "Пяти нейросетям в симуляции дали пистолет и поместили перед сложным моральным выбором",
-   "summary": "Исследователи решили проверить пять популярных нейросетей в симуляции (Fable 5.2, Opus 5.5, Astra 6.2, GPT-5.6 и Gemini 4 Neon).",
-   "link": "https://habr.com/ru/articles/1114840/?utm_campaign=1114840&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c6/aa/0c/c6aa0cec6028feae00f99dbdb4221914.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T06:19:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4d0a03c65e88",
-   "title": "Разработка на 1С в эпоху ИИ: итоги 2026 года и прогнозы на 2027",
-   "summary": "Какие задачи уже можно доверить ИИ-агентам, как оценить их влияние на производительность команды и какие профессиональные навыки стоит развивать в 2027 году?",
-   "link": "https://habr.com/ru/companies/infostart/articles/1114834/?utm_campaign=1114834&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b6/78/c1/b678c10d600f4a6566c9f0a91cefbadb.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T06:19:51+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "6c905906ce9f",
-   "title": "white-box или black-box: сколько стоит нагрузочное тестирование в токенах",
-   "summary": "Я дал одному и тому же ИИ-агенту найти проблемы производительности в моём сервисе двумя способами: читая код (white-box) и только через API (black-box). Замерил токены, время и посчитал баги за каждый подход.",
-   "link": "https://habr.com/ru/articles/1114758/?utm_campaign=1114758&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4c/81/d8/4c81d8daac1e2bbb5c68366630f8da53.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T06:00:39+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "9d9b458686fe",
-   "title": "Разработчик представил LED‑значок для борьбы с дипфейками",
-   "summary": "Разработчик Дэвид Крамер представил The Protector — значок со светодиодами для борьбы с дипфейками. Устройство крепится к одежде и раз в секунду высвечивает комбинацию цветов.",
-   "link": "https://habr.com/ru/articles/1114818/?utm_campaign=1114818&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7c/c9/d7/7cc9d77375711b4e6b6e2a64b0728cda.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T04:58:53+00:00",
-   "category": "other"
   }
  ]
 }
