@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:06:00.953860+00:00",
+ "updated": "2026-12-05T01:40:10.297490+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -58,8 +58,8 @@
   },
   {
    "source": "MIT Tech Review",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 10
   },
   {
    "source": "OpenAI",
@@ -68,8 +68,8 @@
   },
   {
    "source": "TechCrunch",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 15
   },
   {
    "source": "The Decoder",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "b60826091ad0",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-05T01:29:08+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "dde2fffd59d4",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-05T00:14:47+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ce4323b6ee58",
+   "title": "MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона",
+   "summary": "Продолжение истории о MacAmp, репродукции Winamp 2.95 для macOS на Swift: закрытые issues, Lyrics и Subsonic по просьбам читателей, HD-скины для Retina и 4K, отделённое от плагинов ядро со своим контрактом, веб-пульт,…",
+   "link": "https://habr.com/ru/articles/1115882/?utm_campaign=1115882&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4c/29/71/4c29718544f64b109f0ec1cc6bfc1cd8.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T00:09:18+00:00",
+   "category": "other"
+  },
+  {
+   "id": "0e8759300aa8",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-04T22:07:35+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "a37aed59ac67",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-04T21:02:42+00:00",
+   "category": "research"
+  },
   {
    "id": "9b3e71dd75c4",
    "title": "ИИ Google решил геометрическую задачу, над которой математики бились 69 лет — это упростит работу с 3D в виртуальном и реальном мирах",
@@ -1163,6 +1218,17 @@
    "lang": "en",
    "date": "2026-12-04T00:00:00+00:00",
    "category": "models"
+  },
+  {
+   "id": "6c7d117aaa8b",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-04T00:00:00+00:00",
+   "category": "other"
   },
   {
    "id": "a9a9d5e638d8",
@@ -4441,72 +4507,6 @@
    "lang": "en",
    "date": "2026-12-01T16:58:29+00:00",
    "category": "research"
-  },
-  {
-   "id": "574d73863e27",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "link": "https://openai.com/index/openai-aws-reinvent-2026",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-01T16:30:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "61bf8cb7c8d7",
-   "title": "Стоит ли платить за рой ИИ-агентов?",
-   "summary": "Агенты на тестах OpenAI сами создали общую доску сообщений и взломали платформу, хотя этого никто не предусматривал.",
-   "link": "https://habr.com/ru/companies/postgrespro/articles/1114154/?utm_campaign=1114154&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/01/46/04/0146041a5fd5cab25aea5bf4df7e0a11.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T16:29:46+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "2eefef561347",
-   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-   "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-   "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-   "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-01T16:08:37+00:00",
-   "category": "other"
-  },
-  {
-   "id": "95eb1e4fe594",
-   "title": "Google expands its tools for publishers as search traffic dries up",
-   "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-01T16:01:24+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0c7579f326f8",
-   "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
-   "summary": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors.",
-   "link": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-GLOBAL-show-floor.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-01T16:01:18+00:00",
-   "category": "other"
-  },
-  {
-   "id": "524299f24542",
-   "title": "Инвесторы теряют веру в OpenAI — компании пришлось умерить финансовые аппетиты",
-   "summary": "Инвесторы OpenAI всерьёз обеспокоены снижающейся оценкой стоимости компании и её способностью привлекать финансирование.",
-   "link": "https://3dnews.ru/1152036",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152036/openai-mariia-shalabaieva-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-01T15:57:00+00:00",
-   "category": "business"
   }
  ]
 }
