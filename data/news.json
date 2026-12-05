@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:59:21.332864+00:00",
+ "updated": "2026-12-05T22:56:05.145242+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "f9c8f6bb2c9b",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-05T22:46:47+00:00",
+   "category": "other"
+  },
   {
    "id": "7501f8edf1ed",
    "title": "Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться",
@@ -4496,17 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-02T07:00:07+00:00",
    "category": "models"
-  },
-  {
-   "id": "0c2d022b5e43",
-   "title": "Лоббистов больше, чем контролёров: Nvidia годами закрывала глаза на контрабанду ИИ-ускорителей в Китай",
-   "summary": "Несмотря на предупреждения властей и собственные ограничения, Nvidia продолжала сотрудничать с компаниями, которые могли переправлять передовое компьютерное оборудование в Китай.",
-   "link": "https://3dnews.ru/1152064",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152064/nvidia_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T06:58:00+00:00",
-   "category": "hardware"
   }
  ]
 }
