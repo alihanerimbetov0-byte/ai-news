@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:06:00.137028+00:00",
+ "updated": "2026-12-05T13:17:43.667329+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,7 +39,7 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "DeepMind",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "d8ac68d8e018",
+   "title": "Ассистент, а не агент: как спроектировать предсказуемую LLM-систему",
+   "summary": "Привет! Меня зовут Владимир Суворов, я Tech Lead Data Science и core-разработчик open-source AutoML-фреймворка OutBoxML.",
+   "link": "https://habr.com/ru/articles/1116310/?utm_campaign=1116310&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e3/1d/18/e31d181e57301ef3b3f03842844eeaa7.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-05T13:15:56+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5df24de283e6",
+   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+   "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips.",
+   "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-05T13:10:04+00:00",
+   "category": "models"
+  },
+  {
+   "id": "80b4320b5122",
+   "title": "[Перевод] Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний",
+   "summary": "ИИ позволяет писать код быстрее, но что толку, если команда уже не успевает его проверять?",
+   "link": "https://habr.com/ru/companies/otus/articles/1115682/?utm_campaign=1115682&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/04/23/1b/04231b3059c3ee2d0b5298dcdd562126.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T13:02:57+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b0d081b87177",
+   "title": "Qwen4 — в кодеры, GigaChat4 — в авторы: как 43 задания распределили 12 GGUF-моделей по ролям в llama-runner",
+   "summary": "В прошлой статье — « Как я подружил llama-server с Claude Code: доработка Go-лаунчера для локальных LLM » — я описывал свой лаунчер llama-runner .",
+   "link": "https://habr.com/ru/articles/1116306/?utm_campaign=1116306&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116306/ac001d6563ec811b43ca32a137d50987/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T13:02:02+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ee1fd140c698",
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-05T13:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d30d01069289",
+   "title": "Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200",
+   "summary": "Пару недель назад я чуть не купил вторую Claude Ultra за $200. Недельный лимит на основной подписке у меня кончался где-то на 4-5 день, и план был простой, докупить вторую и закрыть ей всё.",
+   "link": "https://habr.com/ru/articles/1116290/?utm_campaign=1116290&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8b/ab/b4/8babb469bdfd2e66ba276708c6a16e3d.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-05T12:20:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "91b1461109c6",
+   "title": "Каким я вижу ИИ-ассистента для саморазвития? От анализа проблем к идее (free for use)",
+   "summary": "В этой статье я фантазирую, каким бы я видел идеального ИИ-репетитора, предлагаю для него фундаментальные заповеди, которые следует встроить в системный промпт, и объясняю, почему именно эти правила-заповеди нужны для…",
+   "link": "https://habr.com/ru/articles/1116262/?utm_campaign=1116262&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b7/42/d5/b742d5ad9b1fd5f7184fdc0267a5e592.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-05T11:28:09+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "654b1d006a51",
+   "title": "Облачная модель планирует, локальная Qwen пишет: 91% меньше облачных токенов и лучше проверенный код",
+   "summary": "Я дал двум сессиям OMP один и тот же запрос на разработку приложения. В одной GPT-6 Luna делала всё сама.",
+   "link": "https://habr.com/ru/articles/1116260/?utm_campaign=1116260&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/64/c6/15/64c615c1e3b1901bfe8d5ffa2db8cc2a.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-05T11:23:02+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a409330bcf8f",
+   "title": "AMD готовит ответ на Nvidia DLSS 5? Компания работает над технологией нейронного рендеринга",
+   "summary": "Но пока без подробностей Компания AMD тоже работает над технологией нейронного рендеринга.",
+   "link": "https://www.ixbt.com/news/2026/12/05/amd-gotovit-otvet-na-nvidia-dlss-5-kompaniia-rabotaet-nad-texnologiei-neironnogo-renderinga.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750788/media-49f020374dda2e911f4d5e6ac92272e774c1321e3e5bd86d48f79d52c3bf2216.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-05T11:05:00+00:00",
+   "category": "hardware"
+  },
   {
    "id": "de4f3eeb4572",
    "title": "KYC в Claude: что происходит прямо сейчас",
@@ -4407,105 +4506,6 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-01T21:05:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "143fcb9f1038",
-   "title": "Amazon представила Ergo — «одну из самых мощных в мире» ИИ-моделей с открытыми весами",
-   "summary": "Компания Amazon выпустила модель искусственного интеллекта с открытыми весами, которую она называет одной из самых мощных в мире.",
-   "link": "https://3dnews.ru/1152052",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152052/amazon-2-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-01T20:56:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "91cd3bee1924",
-   "title": "Учёные Google DeepMind предложили готовить защиту от коллективного сверхинтеллекта, который может возникнуть из роя ИИ-агентов",
-   "summary": "Концепция интеллект человеческого уровня может сформироваться не внутри одной универсальной модели, а в сети специализированных систем, способных обмениваться информацией, делегировать задачи и использовать инструменты…",
-   "link": "https://www.ixbt.com/news/2026/12/01/ucenye-google-deepmind-predlozili-gotovit-zashhitu-ot-kollektivnogo-sverxintellekta-kotoryi-mozet-vozniknut-iz-roia-ii-agentov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749101/media-1ec0ee7d5d9b3e10bfc3852aa9186b0a454999f24475909432a9b7a3148e3c7c.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-01T20:56:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1d80555fa1a5",
-   "title": "Apple насчитала 481 секрет, который якобы украла OpenAI — и потребовала расширить судебный иск",
-   "summary": "Apple заявила, что выявила не менее 481 коммерческой тайны, которые, по версии компании, были похищены в результате переманивания её сотрудников в OpenAI.",
-   "link": "https://3dnews.ru/1152051",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1152051/6745.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-01T20:54:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "086ac6cd27a8",
-   "title": "There’s a lot of open-source robotics data all of a sudden",
-   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-   "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-01T20:50:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "af6231b9dbb2",
-   "title": "Как русификатор Google AntiGravity вырос в Toolkit v3.0: контекст за 4 мс, React-safe закладки, Electron и 12 языков",
-   "summary": "Месяц назад я выложил здесь историю о том, как сделал локальный русификатор для Google AntiGravity 2.0 — новой агентной IDE от Google.",
-   "link": "https://habr.com/ru/articles/1114764/?utm_campaign=1114764&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/07/63/54/07635469315cc64e4b83bc1f2a2e3fae.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-01T20:46:49+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "9504de5d2f51",
-   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider.",
-   "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-01T20:45:10+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "f3352da593e7",
-   "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-   "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-   "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-   "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-01T20:42:45+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "06b9327b46ad",
-   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-   "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode.",
-   "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-01T20:36:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "20495446b837",
-   "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
-   "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro.",
-   "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-01T20:34:41+00:00",
    "category": "models"
   }
  ]
