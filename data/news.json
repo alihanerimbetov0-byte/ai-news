@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:00:15.369777+00:00",
+ "updated": "2026-12-06T22:57:55.531723+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "91e7338635d0",
+   "title": "Создаём 3 д‑миниатюрки от картинки до печати",
+   "summary": "Здесь я поделюсь своим опытом как я делал себе миниатюрки к настольной игре Чёрная Книга. Так как моделей оказалось много, а результат мне понравился далеко не сразу — у меня было время чтобы отладить процесс.",
+   "link": "https://habr.com/ru/articles/1116672/?utm_campaign=1116672&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/99/0d/8e/990d8e060cc61f6c2a121d544487157c.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T21:58:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f336363ab7e2",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-06T21:42:49+00:00",
+   "category": "business"
+  },
+  {
+   "id": "79ff9c6fb65e",
+   "title": "Мне грустно об этом говорить, но фронтенд всё",
+   "summary": "Я пришел во фронтенд-разработку 10 лет назад и до сих пор очень люблю эту профессию.",
+   "link": "https://habr.com/ru/articles/1116666/?utm_campaign=1116666&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/03/55/5e/03555e585f3a698693ad26465c059a31.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T21:36:35+00:00",
+   "category": "other"
+  },
+  {
+   "id": "7a1558b4cd7e",
+   "title": "АНБ тайно потребовало от OpenAI, Google и Anthropic замедлить развитие ИИ, способного взламывать шифрование",
+   "summary": "Агентство национальной безопасности США пытается затормозить развитие передовых ИИ-моделей, опасаясь, что их новые возможности позволят обходить криптографическую защиту.",
+   "link": "https://3dnews.ru/1152268",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152268/6745.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-06T21:28:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1280a6591c24",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "summary": "This was probably inevitable.",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-06T21:03:40+00:00",
+   "category": "other"
+  },
   {
    "id": "9abd43c3db47",
    "title": "Эквивалентность Inverse Square Root Unit и производной Pseudo-Huber Loss",
@@ -4452,61 +4507,6 @@
    "lang": "en",
    "date": "2026-12-02T14:00:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "6d91f836f2d4",
-   "title": "GLM-5.4 открыта по API. Модель уже доступна в ИИ-роутере Selectel",
-   "summary": "2 декабря Z.ai открыла свою модель GLM-5.4 по API. Мы уже рассказывали, что модель доступна только подписчикам Coding Plan, а доступ по токенам откроют после проверки безопасности. Это случилось через девять дней.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1115130/?utm_campaign=1115130&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/da/b7/fd/dab7fdd3806be4013ead3e09165335d8.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T13:35:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ab91af36f9bc",
-   "title": "[Перевод] 45 навыков для Claude Code: пишем SQL, анализируем данные и строим графики",
-   "summary": "Попросите универсального ИИ-агента для программирования «проанализировать этот CSV-файл», и, скорее всего, вы получите шаблонный код на pandas, стандартную столбчатую диаграмму и уверенные выводы без предварительной…",
-   "link": "https://habr.com/ru/articles/1113848/?utm_campaign=1113848&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b9/89/81/b989813b5efb49b2d1d767fbb8d15c3f.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T13:16:35+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a05883d786b6",
-   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-02T13:01:50+00:00",
-   "category": "other"
-  },
-  {
-   "id": "e053feff5b20",
-   "title": "Motional goes driverless in Las Vegas",
-   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-02T13:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e16714a28978",
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-02T13:00:00+00:00",
-   "category": "research"
   }
  ]
 }
