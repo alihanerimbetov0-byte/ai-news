@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:13:07.644540+00:00",
+ "updated": "2026-12-06T14:59:16.544054+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "679526988d5b",
+   "title": "Карта топлива за пять дней: как мы выбирали и меняли архитектуру",
+   "summary": "Привет, Хабр! На связи Максим Бронников, бэкенд-разработчик Т-Банка, и Роман Захаров, руководитель Data Science в направлении нефинансового вовлечения.",
+   "link": "https://habr.com/ru/companies/tbank/articles/1114050/?utm_campaign=1114050&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b6/31/1b/b6311b22cc05e0e2a1156f3b80cacd71.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T14:27:36+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bb7cb332e61c",
+   "title": "Less news coverage pushed Claude users to seek more voting guidance",
+   "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election.",
+   "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T14:01:43+00:00",
+   "category": "models"
+  },
   {
    "id": "d0917b91a48d",
    "title": "SkillLayer: о самостоятельности программирующих агентов. Часть 4: Исследование и выводы",
@@ -4484,28 +4506,6 @@
    "source": "Wired",
    "lang": "en",
    "date": "2026-12-02T11:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "dc1ac1416b89",
-   "title": "Xiaomi представила ИИ-модель для обучения роботов: успешность выполнения задач выросла до 82,2%",
-   "summary": "Xiaomi представила модель искусственного интеллекта Xiaomi-Robotics-U1, предназначенную для обучения роботов.",
-   "link": "https://www.ixbt.com/news/2026/12/02/xiaomi-predstavila-ii-model-dlia-obuceniia-robotov-uspesnost-vypolneniia-zadac-vyrosla-do-822.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749394/media-a3698199cb6fdc82a5e996c8ada05a1c52f58619bbf97258225d099104eef5f2.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T10:54:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4eab2079791b",
-   "title": "Две модели OpenAI впервые прошли сложнейший тест на автономные кибератаки — организаторы случайно им помогли",
-   "summary": "Две свежие ИИ-модели OpenAI — GPT-6 Astra и GPT-6.2 Astra — первыми успешно прошли сложнейший на сегодня тест AISI на автономное проведение кибератак — Zero Energy.",
-   "link": "https://3dnews.ru/1152077",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152077/duel.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T10:46:00+00:00",
    "category": "models"
   }
  ]
