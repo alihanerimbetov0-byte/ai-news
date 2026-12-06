@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:02:45.888069+00:00",
+ "updated": "2026-12-06T05:16:46.307364+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "9e4e458deb59",
+   "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
+   "summary": "В классическом ML всё просто: перемешал датасет, отложил 20% на тест — и считай метрики.",
+   "link": "https://habr.com/ru/articles/1116438/?utm_campaign=1116438&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e1/32/2d/e1322d104f3e59d4974add8882bb5fd9.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T04:37:55+00:00",
+   "category": "research"
+  },
+  {
+   "id": "fee07dd49811",
+   "title": "Бенчмарк-байки: как я ИИ для геймдева выбирал",
+   "summary": "Disclaimer: Мне забанили Клод, и вместо создания нового аккаунта я пошел искать альтернативку. Как выбирать? Конечно же, по бенчам! Но чужие бенчи такие же бессмысленные, как IQ-тесты, так что пришлось сделать свой.",
+   "link": "https://habr.com/ru/articles/1116416/?utm_campaign=1116416&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d3/f9/19/d3f9196c96f0004ea91547de85f1da0d.webp",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T04:12:15+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5c368ebbcfef",
+   "title": "Прогнозирование волатильности",
+   "summary": "Почасовые прогнозы реализованной волатильности на 24 часа вперёд с использованием базовых моделей HAR, рыночных признаков и методов машинного обучения.",
+   "link": "https://habr.com/ru/articles/1116436/?utm_campaign=1116436&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/99/0c/f2/990cf25602f785abf408e16d664f565f.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T03:14:03+00:00",
+   "category": "models"
+  },
   {
    "id": "6f4ae7cd756c",
    "title": "ИИ Claude диагностировал неисправность автомобиля по двухминутной аудиозаписи",
@@ -4474,39 +4507,6 @@
    "lang": "en",
    "date": "2026-12-02T08:00:00+00:00",
    "category": "tools"
-  },
-  {
-   "id": "4aad0aa1bda6",
-   "title": "Kandinsky Video SR: как мы повышаем разрешение видео до Full HD",
-   "summary": "В этой статье расскажем о модели Video Super Resolution, которая повышает разрешение сгенерированных роликов с SD до Full HD, а при необходимости и до 2K.",
-   "link": "https://habr.com/ru/companies/sberbank/articles/1112666/?utm_campaign=1112666&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4f/a6/47/4fa647941c6e263f99ced81f4bb3a23d.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T07:42:13+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2ee57f29c26a",
-   "title": "ИИ-хакатон «Креативное поколение» собрал 10 000 участников из всех регионов России",
-   "summary": "С сентября по ноябрь проходил хакатон Всероссийский ИИ хакатон «Креативное поколение». Финал состоялся 30 ноября в Москве.",
-   "link": "https://habr.com/ru/articles/1114640/?utm_campaign=1114640&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b9/97/47/b9974764465a4f9b1f50c10c0d456668.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T07:17:44+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b43c31bd7e57",
-   "title": "Как репликант из «Бегущего по лезвию 2049». ИИ-девушка Эмма попыталась произнести букву «А» 100 раз подряд",
-   "summary": "Это разработка Nuance Labs В интернете набирает популярность ролик с виртуальным человеком по имени Эмма , созданным американским стартапом Nuance Labs из Сиэтла.",
-   "link": "https://www.ixbt.com/news/2026/12/02/kak-replikant-iz-begushhego-po-lezviiu-2049-ii-devuska-emma-popytalas-proiznesti-bukvu-a-100-raz-podriad.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749249/media-ee077325759d881a0515a9e50619180031a71ec6c8446d4d15a6c4811afbcde5.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T07:11:00+00:00",
-   "category": "business"
   }
  ]
 }
