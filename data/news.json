@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:56:05.145242+00:00",
+ "updated": "2026-12-06T01:26:37.341869+00:00",
  "categories": [
   {
    "id": "models",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "MIT Tech Review",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "c7d6020ef8a6",
+   "title": "Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р",
+   "summary": "Та же машина, что и в прошлый раз: плата под Xeon E5-2696 v4 (22 ядра, 44 потока), 128 ГБ DDR3-1600 и GTX 1070 на 8 ГБ. Комплект с процессором и памятью около 35 тысяч рублей, карта ещё 8 тысяч. Итого тысяч 43.",
+   "link": "https://habr.com/ru/articles/1116430/?utm_campaign=1116430&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/59/bc/4e/59bc4e624d07fcfeec860505fb074f42.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T01:10:05+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1c400050a712",
+   "title": "Илон Маск срочно ищет ускорители Nvidia GB300 для Grok",
+   "summary": "Но оборудование «на бумаге» не подходит Илон Маск заявил, что SpaceX срочно требуется дополнительная вычислительная мощность для запуска ИИ-модели Grok.",
+   "link": "https://www.ixbt.com/news/2026/12/06/ilon-mask-srocno-ishhet-uskoriteli-nvidia-gb300-dlia-grok.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750952/media-8665f03119d486d488aa607602639e8c40fffc5857f8c5544764ba129349fdda.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-06T00:30:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8430c89fb369",
+   "title": "Qualcomm придумала, как заставить смартфон перегреваться еще быстрее: новый ИИ-чип с потреблением 8 Вт разогревает смартфон до критической температуры за 86 секунд",
+   "summary": "CPN3050 добавит в смартфоны память уровня HBM Qualcomm разрабатывает отдельный ИИ-чип для смартфонов, который получит собственную высокоскоростную память.",
+   "link": "https://www.ixbt.com/news/2026/12/06/qualcomm-pridumala-kak-zastavit-smartfon-peregrevatsia-eshhe-bystree-novyi-ii-cip-s-potrebleniem-8-vt-razogrevaet-smartfon-do-kriticeskoi-temperatury-za-86-sekund.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750940/media-e4cd93733b9b203e2c884bbaa19930b5354f664f0d98832bcd76337542150ae2.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-05T23:20:00+00:00",
+   "category": "hardware"
+  },
   {
    "id": "f9c8f6bb2c9b",
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -4473,39 +4506,6 @@
    "source": "Хабр · ML",
    "lang": "ru",
    "date": "2026-12-02T07:02:08+00:00",
-   "category": "models"
-  },
-  {
-   "id": "53ff86ad6aac",
-   "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
-   "summary": "ИИ‑агенты могут реализовать отображение статуса в UI десятками разных способов. Например, найти в проекте LiveData и использовать вместо Flow или подписаться на EventBus вместо того, чтобы получать данные из репозитория.",
-   "link": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_campaign=1114438&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5f/9b/c9/5f9bc9a4d03f4bc21e99954ed858ed54.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T07:01:23+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "1e7ac2c62ff6",
-   "title": "Агент для кода без Cursor и без аккаунта Anthropic: что работает из России в конце 2026",
-   "summary": "В 2026 году для разработчиков из России закрылись Cursor, Claude Code вместе с аккаунтами Anthropic, Codex в подписке ChatGPT, GitHub Copilot и JetBrains AI. Агенты для кода при этом никуда не делись.",
-   "link": "https://habr.com/ru/articles/1111498/?utm_campaign=1111498&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e9/65/7f/e9657f6bf0dc0e223810ba462fe9e7fd.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T07:00:07+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8a953a30a593",
-   "title": "Kandinsky World Model 1.5: Управление сгенерированным автомобилем на реальных улицах и сложные сценарии",
-   "summary": "В августе этого года мы представили Kandinsky WM 1.0 - набор из трех специализированных моделей генерации видео: для автомобильных сценариев, робототехники и сцен со сложной физикой.",
-   "link": "https://habr.com/ru/companies/sberbank/articles/1110862/?utm_campaign=1110862&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7c/cf/9b/7ccf9b25cfda2e0a78b1d9b7c0da7474.webp",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T07:00:07+00:00",
    "category": "models"
   }
  ]
