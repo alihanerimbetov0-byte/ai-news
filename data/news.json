@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:03:43.458949+00:00",
+ "updated": "2026-12-06T11:01:56.941555+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "964d496707f6",
+   "title": "Ролевая трансформация IT-команд под влиянием ИИ",
+   "summary": "Привет снова, Хабр! Меня зовут Сергей Гончарук, в команде Yandex Cloud я занимаюсь внедрением on-prem продуктов искусственного интеллекта Yandex.",
+   "link": "https://habr.com/ru/articles/1116500/?utm_campaign=1116500&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6b/34/e3/6b34e3b2524449cdcab479c2114d7f53.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T10:00:18+00:00",
+   "category": "other"
+  },
+  {
+   "id": "3952a7933bda",
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean.",
+   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T09:57:43+00:00",
+   "category": "models"
+  },
+  {
+   "id": "747173fb54fc",
+   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+   "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API.",
+   "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T09:47:05+00:00",
+   "category": "research"
+  },
+  {
+   "id": "6878f0370652",
+   "title": "YouTube полностью отключит выплаты авторам ИИ‑треков и урежет им охваты",
+   "summary": "В YouTube заявили о принятии ряда мер, направленных на защиту музыкантов от влияния искусственного интеллекта. При этом платформа не намерена удалять музыку, созданную с помощью ИИ.",
+   "link": "https://habr.com/ru/articles/1116478/?utm_campaign=1116478&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/aa/e3/68/aae368fa1d9d5a74593eaf79f1b08f03.JPG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T09:17:15+00:00",
+   "category": "other"
+  },
+  {
+   "id": "00ce2157cec5",
+   "title": "Хороший, плохой, злой Терминатор — кто и как заставляет нейросеть выполнять скрытые инструкции",
+   "summary": "В научном и профессиональном сообществе продолжают говорить о нейросетях, которые можно дообучить таким образом, чтобы они меняли свое поведение при упоминании кодового слова в промпте.",
+   "link": "https://habr.com/ru/companies/profi_ru/articles/1116466/?utm_campaign=1116466&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8f/ef/99/8fef999942505676b955add083e1a3f1.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T09:09:07+00:00",
+   "category": "research"
+  },
+  {
+   "id": "14b3dcc6f3c9",
+   "title": "Кто научил нейросеть врать",
+   "summary": "В ноябре Пол Кристиано, один из изобретателей обучения моделей на человеческих оценках, а теперь член совета директоров OpenAI Foundation, на Хинтоновских лекциях сказал , что риск выхода ИИ из-под контроля в ближайшие…",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1116052/?utm_campaign=1116052&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/23/51/54/235154fdf1b42dc18d47d1fcade74902.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T09:06:14+00:00",
+   "category": "models"
+  },
   {
    "id": "9e81d8e93209",
    "title": "YouTube Premium и YouTube Music перестают платить отчисления за полностью созданную ИИ музыку",
@@ -4441,72 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-02T09:25:19+00:00",
    "category": "tools"
-  },
-  {
-   "id": "f2d95e45e5b9",
-   "title": "ИИ научился жульничать, но не у всех это получается одинаково: модели OpenAI и Anthropic оказались честнее конкурентов",
-   "summary": "Новейшие модели искусственного от OpenAI и Anthropic при управлении ИИ-агентами значительно реже пытаются «схитрить» по сравнению с системами других разработчиков.",
-   "link": "https://3dnews.ru/1152072",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152072/ai_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T09:24:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c3a0d95a2fa5",
-   "title": "Как моя игра прошла закрытое тестирование в Google Play: баги, пробелы в онбординге тестировщиков и честная статистика",
-   "summary": "Привет, Хабр! Меня зовут Илья Кербатов, я старший консультант в компании «ДАР» (ГК «КОРУС Консалтинг»). Это вторая часть истории про то, как я перенес свою казуальную match-3 из Яндекс Игр в Google Play.",
-   "link": "https://habr.com/ru/companies/korus_consulting/articles/1114904/?utm_campaign=1114904&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/35/b0/88/35b088d9f4c2f5758ae893dd02429a44.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T09:19:52+00:00",
-   "category": "other"
-  },
-  {
-   "id": "0842581d8b4d",
-   "title": "Какие навыки останутся, когда нейронка заменит всё?",
-   "summary": "Я все чаще задаюсь вопросом: а как вообще всё будет, когда нейронки станут ещё сильнее и мы начнём использовать их везде, где только можно?",
-   "link": "https://habr.com/ru/articles/1114932/?utm_campaign=1114932&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/94/c0/8c/94c08c7eb26c85e7e75018050a1e1f4f.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T09:16:31+00:00",
-   "category": "other"
-  },
-  {
-   "id": "1351028f1a27",
-   "title": "Как мы привлекли LLM‑агентов к разработке платформы BI.ZONE Education",
-   "summary": "Часть кода платформы и контента у нас создают LLM-агенты.",
-   "link": "https://habr.com/ru/companies/bizone/articles/1113992/?utm_campaign=1113992&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/26/1d/b3/261db30a50f33d5bef7d18a2dfd6dd9c.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T09:08:22+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7dc40d5b46fd",
-   "title": "Прожорливые SQL-запросы, Flink с напильником и зоопарк Dockerfile",
-   "summary": "Что делать, когда один SQL-запрос претендует на ресурсы всего кластера, готовое open source решение приходится допиливать самостоятельно, а в наследство от ML-экспериментов достаётся зоопарк Dockerfile?",
-   "link": "https://habr.com/ru/companies/X5Tech/articles/1114038/?utm_campaign=1114038&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b9/6d/06/b96d0699fa020d96d53985cc31b9e0cc.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T09:06:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a7c4a66788cd",
-   "title": "Новости с объяснениями: VK запустила нейропоиск в проектах Mail",
-   "summary": "Решение уже охватило более 3 млн читателей Команда VK внедрила нейропоиск Discovery AI в проекты Mail.",
-   "link": "https://www.ixbt.com/news/2026/12/02/novosti-s-obieiasneniiami-vk-zapustila-neiropoisk-v-proektax-mail.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749320/ai-image-linji5zovqu0g0ix8y3uzqck.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T09:00:00+00:00",
-   "category": "business"
   }
  ]
 }
