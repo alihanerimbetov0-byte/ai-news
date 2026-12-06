@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:59:31.331238+00:00",
+ "updated": "2026-12-06T19:06:22.042869+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "da4df4d70083",
+   "title": "Почему LLM так уверенно врут",
+   "summary": "Недавно я наткнулся на интересный кейс использования LLM в юриспруденции. В 2023 году нью-йоркский адвокат Стивен Шварц попросил ChatGPT помочь с поиском судебных прецедентов по делу против авиакомпании Avianca.",
+   "link": "https://habr.com/ru/articles/1116608/?utm_campaign=1116608&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/00/45/37/0045373647a38995de8decc1bb16e8eb.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T18:49:41+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f3aa965e9b69",
+   "title": "Переехал локально на Qwen 4: что намерил и почему новый Сбер хочется, но нет",
+   "summary": "Дома на Mac M1 Max 64 ГБ кручу локального ассистента для рабочих созвонов. За две недели вышли Qwen4-35B-A3B, GigaChat4-37B-A4B и GigaAM-v4.",
+   "link": "https://habr.com/ru/articles/1116636/?utm_campaign=1116636&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116636/382489f3523cdbbf4bd9601a6e75a68b/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T18:32:11+00:00",
+   "category": "models"
+  },
+  {
+   "id": "079cf332aca6",
+   "title": "Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»",
+   "summary": "В этой статье я расскажу о всего одном слове для промптинга - МЕТА-ИНФОРМАЦИЯ Сам я считаю. что это одно из самых фундаментальных понятий во взаимодействии с LLM. И я постараюсь объяснить в статье, почему я так считаю.",
+   "link": "https://habr.com/ru/articles/1116402/?utm_campaign=1116402&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/21/a9/ba/21a9ba74a9e07bd556f703c87cfd0518.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T18:27:38+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7c43900e98d8",
+   "title": "Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next",
+   "summary": "За последние несколько недель вышло немало open-weight LLM. Но больше всего меня заинтересовали те, которые можно запускать на моём ноутбуке Inkling 2 Mini (20 ноября 2026) и Qwen 4 35B A3B (4 декабря).",
+   "link": "https://habr.com/ru/articles/1116628/?utm_campaign=1116628&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d0/bb/b4/d0bbb40d62496158279bbdc18a086bb3.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T17:36:49+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6fadb8b00331",
+   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+   "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients.",
+   "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/radiology_beats_AI.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T17:34:57+00:00",
+   "category": "other"
+  },
   {
    "id": "1117cea25bde",
    "title": "Kimi K3 vs GLM 5.3 vs Qwen 3.8 Max: заставил их искать ошибки друг друга",
@@ -4452,61 +4507,6 @@
    "lang": "en",
    "date": "2026-12-02T12:41:00+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "0d0bffa2d022",
-   "title": "Как мы превратили помойку идей в управляемый бэклог",
-   "summary": "Всем привет! Меня зовут Екатерина, и я работаю дизайнером в MWS Tables . Одна из моих задач — развитие ИИ-помощника, встроенного в сервис. У нас в команде была проблема сбора и систематизации возникающих идей по дизайну.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1115056/?utm_campaign=1115056&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/85/07/72/850772ef30cd47b12446fc948fe58807.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T12:28:06+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "896da53bd66e",
-   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-   "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features.",
-   "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-02T12:27:57+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "75b36f5df335",
-   "title": "Will Congress hunt Jensen Huang for sport?",
-   "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-02T12:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ff376c3767c1",
-   "title": "Маск собрался ежегодно забрасывать в космос ИИ-чипы на $19 млрд — SpaceX уже готовит инфраструктуру",
-   "summary": "Планы SpaceX по запуску до миллиона спутников, выполняющих функции орбитальных центров обработки данных, начинают приобретать очертания: компания стала формировать цепочки поставок и инфраструктуру, которые потребуются…",
-   "link": "https://3dnews.ru/1152082",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152082/spacex_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T11:24:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "7cd24a66b5f2",
-   "title": "Apple обвинила OpenAI в краже 481 секрета",
-   "summary": "Apple сообщила о минимум 481 коммерческой тайне, которую украла OpenAI в рамках кампании по переманиванию сотрудников, пишет Bloomberg.",
-   "link": "https://habr.com/ru/articles/1115058/?utm_campaign=1115058&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/19/06/66/190666a47c338ac3089e0594302a0e6a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T11:22:53+00:00",
-   "category": "tools"
   }
  ]
 }
