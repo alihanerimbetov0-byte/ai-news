@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:59:16.544054+00:00",
+ "updated": "2026-12-06T16:59:31.331238+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "1117cea25bde",
+   "title": "Kimi K3 vs GLM 5.3 vs Qwen 3.8 Max: заставил их искать ошибки друг друга",
+   "summary": "Если у вас в проекте несколько LLM, возникает соблазн поручить одной модели проверять другую. Я решил проверить эту идею на трех китайских моделях. Из 16 задач Kimi самостоятельно решила 11, GLM — 9, Qwen — 6.",
+   "link": "https://habr.com/ru/articles/1116584/?utm_campaign=1116584&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/08/34/56/08345689f1ccdc191c1750d910f44639.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T16:45:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e6b718ed3859",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-06T16:32:36+00:00",
+   "category": "business"
+  },
+  {
+   "id": "ea54d51a6725",
+   "title": "Разбираем, как видит LLM ответ от MCP",
+   "summary": "Многие достаточно часто используют MCP — Model Context Protocol. Он уже стал де-факто стандартом, через который LLM-приложения цепляются к внешним данным, API и любым функциям.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1116610/?utm_campaign=1116610&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6f/8b/3d/6f8b3da5b6e7447141f59be1252139b8.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T16:24:01+00:00",
+   "category": "models"
+  },
+  {
+   "id": "59c6f2f7c7df",
+   "title": "YouTube is demonetizing AI music",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-06T16:21:15+00:00",
+   "category": "other"
+  },
   {
    "id": "679526988d5b",
    "title": "Карта топлива за пять дней: как мы выбирали и меняли архитектуру",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-02T11:22:53+00:00",
    "category": "tools"
-  },
-  {
-   "id": "962268e6056c",
-   "title": "IT, каким мы его знали, больше не существует",
-   "summary": "hh.индекс по IT в ноябре — 32,6. Это число активных резюме на одну активную вакансию. В январе 2025-го было 10,3 — рост втрое меньше чем за два года. По шкале hh всё, что выше 12, считается «крайне высокой конкуренцией».",
-   "link": "https://habr.com/ru/articles/1115054/?utm_campaign=1115054&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/11/71/7f/11717f412f03ec08c34d2905e24e6ac2.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T11:21:07+00:00",
-   "category": "other"
-  },
-  {
-   "id": "46724ec891a0",
-   "title": "Разбираемся, почему нейросети ссылаются на другую площадку вместо сайта компании и что с этим делать",
-   "summary": "Представим ситуацию: пользователь спрашивает у нейросети, сколько стоит услуга. В ответе — цена и ссылка на публикацию на vc.ru.",
-   "link": "https://habr.com/ru/articles/1115052/?utm_campaign=1115052&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d8/53/65/d853656d9a45a8df1f2a94aa1847ec87.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T11:18:42+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c3d144486920",
-   "title": "Хуанг под присягой согласился, что санкционные ускорители Nvidia как-то попадали в Китай",
-   "summary": "Генеральный директор Nvidia Дженсен Хуанг (Jensen Huang) под присягой признал, что передовые ИИ-ускорители компании попадали в Китай.",
-   "link": "https://3dnews.ru/1152081",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152081/535.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T11:07:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "83fd611255bf",
-   "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-   "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-   "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-   "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-02T11:00:00+00:00",
-   "category": "models"
   }
  ]
 }
