@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:16:46.307364+00:00",
+ "updated": "2026-12-06T07:26:57.889845+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "e2da673925ff",
+   "title": "Искусственный интеллект отнимает рабочие места — и это не преувеличение. Билл Гейтс обратился с предложениями к властям США",
+   "summary": "Многие потеряют рабочие места из-за искусственного интеллекта Билл Гейтс опубликовал открытое письмо Конгрессу США, в котором сделал несколько предложений по искусственному интеллекту для предстоящего 120-го созыва…",
+   "link": "https://www.ixbt.com/news/2026/12/06/iskusstvennyi-intellekt-otnimaet-rabocie-mesta-i-eto-ne-preuvelicenie-bill-geits-obratilsia-s-predlozeniiami-k-vlastiam-ssa.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751051/media-d654ffd73267b1f794e36d7f537a02457663dbd0a04d554501096359704618ac.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-06T07:10:00+00:00",
+   "category": "other"
+  },
   {
    "id": "9e4e458deb59",
    "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
@@ -4494,17 +4505,6 @@
    "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749202/ai-image-s6xn3fnsv2y5clkau9neaehm.png",
    "source": "iXBT",
    "lang": "ru",
-   "date": "2026-12-02T08:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "97eeb16efc6f",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
    "date": "2026-12-02T08:00:00+00:00",
    "category": "tools"
   }
