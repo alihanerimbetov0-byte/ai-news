@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:26:57.889845+00:00",
+ "updated": "2026-12-06T09:03:43.458949+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "9e81d8e93209",
+   "title": "YouTube Premium и YouTube Music перестают платить отчисления за полностью созданную ИИ музыку",
+   "summary": "Компания решила поддержать настоящих музыкантов YouTube Music и YouTube Premium исключают музыку, полностью созданную с помощью ИИ, из системы выплат по подписке.",
+   "link": "https://www.ixbt.com/news/2026/12/06/youtube-premium-i-youtube-music-perestaiut-platit-otcisleniia-za-polnostiu-sozdannuiu-ii-muzyku.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751089/media-90de49b2c8b1d3277afbc5eb3d21d16b10ec4a339c71bc1e6b7facf7c4c697d1.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-06T08:38:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "4bd832a97aa4",
+   "title": "Жители Калифорнии получат право на общение с реальными сотрудниками службы поддержки",
+   "summary": "С 1 января 2027 года жители Калифорнии получат право на общение с реальным человеком — сотрудником службы поддержки.",
+   "link": "https://habr.com/ru/articles/1116470/?utm_campaign=1116470&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/76/fd/91/76fd91036196d3cfcd47b6b2dd405b9c.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T08:37:12+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f5f41a0ae193",
+   "title": "Что такое функция и почему нейросеть всего лишь функция | Лучший курс по глубокому обучению #1",
+   "summary": "Начать, пожалуй, стоит с того, что по первому образованию я вообще-то юрист. Сейчас я учусь в математической магистратуре, но отношения с математикой у меня по-прежнему несколько специфические.",
+   "link": "https://habr.com/ru/articles/1116468/?utm_campaign=1116468&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/67/88/4a/67884a7d7de93a950aa3a69967c0f945.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T08:24:18+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "f134a959c045",
+   "title": "Intel первой научилась выпускать гигантские корпуса для ИИ-чипов — 120 × 120 мм и более 20 кремниевых мостов",
+   "summary": "Intel Foundry начала массовое производство корпусов размером 120 × 120 мм для сборных ИИ-чипов.",
+   "link": "https://3dnews.ru/1152254",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152254/dfwqdqwdqdq.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-06T08:15:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "61b5ff997e67",
+   "title": "Claude помог найти неисправность в автомобиле по двухминутной аудиозаписи",
+   "summary": "В эпоху до появления ИИ, если ваш автомобиль начинал издавать странный звук, у вас, скорее всего, были бы два варианта: отвезти его к механику, чтобы тот выяснил причину, или надеяться, что кто‑то из членов семьи,…",
+   "link": "https://habr.com/ru/articles/1116312/?utm_campaign=1116312&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116312/81ab64c0f7dcd1f4f7528b4d0d7eff40/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T08:12:10+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f5e5514bc9b3",
+   "title": "Как я работаю с нейросетями, часть 4: редактор статей, публикация на семь площадок, гайды по стилю, тесты",
+   "summary": "Это четвёртая часть гайда о том, как я работаю с нейросетями.",
+   "link": "https://habr.com/ru/companies/aenix/articles/1116434/?utm_campaign=1116434&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9a/a9/8e/9aa98e03b71733651d4e0c6497b5bdf3.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-06T08:01:09+00:00",
+   "category": "other"
+  },
+  {
+   "id": "4a900a44e92a",
+   "title": "А сэкономил ли я на нейросетях? Разбор стоимости создания SaaS приложения",
+   "summary": "Просьба уважаемых программистов не пинать ногами сильно, я просто экспериментировал и во всем виновата моя внутренняя жаба)) Весной этого года программист выкатил мне цену 12 000 долларов за SaaS приложение, которое…",
+   "link": "https://habr.com/ru/articles/1116462/?utm_campaign=1116462&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/57/a9/9d/57a99d43097c5bf7b283bc950b0bd33f.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T07:58:04+00:00",
+   "category": "tools"
+  },
   {
    "id": "e2da673925ff",
    "title": "Искусственный интеллект отнимает рабочие места — и это не преувеличение. Билл Гейтс обратился с предложениями к властям США",
@@ -4430,83 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-02T09:00:00+00:00",
    "category": "business"
-  },
-  {
-   "id": "078ec435328c",
-   "title": "Сам решу-у…: Автономный ИИ-исследователь на Lean 4 без GPU",
-   "summary": "Пока ведущие мировые технологические державы и крупнейшие венчурные фонды ускоренно формируют рынок «автономных ИИ-учёных» и систем строгой математической верификации, Россия оказывается перед риском критического…",
-   "link": "https://habr.com/ru/articles/1114744/?utm_campaign=1114744&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/41/79/12/417912a4218426eb3311f07fe1ff64fc.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T08:51:27+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "8eb293c6048f",
-   "title": "Если хочется ну очень маленький смартфон. Новый Meizu получит квадратный 4-дюймовый экран и встроенный ИИ",
-   "summary": "Нестандартный мини-смартфон Meizu AI Square проходит тестирование Компания Meizu подтвердила продолжение разработки компактного смартфона AI Square.",
-   "link": "https://www.ixbt.com/news/2026/12/02/kvadratnyi-4-diuimovyi-ekran-i-vstroennyi-ii-nestandartnyi-mini-smartfon-meizu-ai-square-proxodit-testirovanie.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749307/media-2bed216601d55c9fbb780c2f256bcf1a7159643a91a9c63e4fba6bdf60c6388f.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T08:43:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "da4346e5d6ec",
-   "title": "NVIDIA представила платформу Vera RTX PRO Server на архитектуре MGX",
-   "summary": "NVIDIA анонсировала аппаратную платформу Vera RTX PRO Server на модульной архитектуре MGX для ИИ-агентов, аналитики больших данных, цифровых двойников и корпоративных ИИ-нагрузок.",
-   "link": "https://3dnews.ru/1152063",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152063/sm.verag.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T08:39:05+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "aa0e7e349178",
-   "title": "Сбер выпустил Kandinsky WM 1.5 — нейросеть может дорожный мир для беспилотных автомобилей",
-   "summary": "ИИ генерирует реалистичные дорожные сцены и меняет их в ответ на действия водителя Сбер представил открытую модель мира Kandinsky WM 1.5, предназначенную для генерации реалистичных дорожных сцен.",
-   "link": "https://www.ixbt.com/news/2026/12/02/sber-vypustil-kandinsky-wm-15-neiroset-mozet-doroznyi-mir-dlia-bespilotnyx-avtomobilei.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749304/media-100a9990adff216f75761f4853b86816256935c12f18f922098be6676d8dda44.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T08:34:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c0bf55e6bddb",
-   "title": "Институты для ИИ: почему мало научить каждого агента вести себя правильно",
-   "summary": "Привет, Хабр. С вами снова МТС, и сегодня у нас задачка на подумать. Что будет, если десять одинаковых ИИ-агентов, обученных на одних и тех же данных, независимо пришли к одному выводу?",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1112138/?utm_campaign=1112138&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5e/92/01/5e92019f3d7bf5a137bc818a36cee4c6.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T08:20:49+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "01a7ef14bf10",
-   "title": "Создаём классификатор обращений в Битрикс24",
-   "summary": "Рассказываем, как сделать ещё один сервис для автоматизации процессов и упрощения жизни бизнесу: пристраиваем к сайту (или другому каналу) приложение, которое записывает обращения клиентов, сортирует и отправляет нужным…",
-   "link": "https://habr.com/ru/companies/bitrix/articles/1114434/?utm_campaign=1114434&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d0/de/ab/d0deab0aa6e70fdf9143e3304de71ba4.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T08:00:12+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "def61ff5f816",
-   "title": "ИИ-агент «Действуй!» стал доступен всем пользователям «Алиса AI»",
-   "summary": "В рамках платной опции «Алиса Плюс» Яндекс открыл доступ к ИИ-агенту «Действуй!» для всех пользователей «Алиса AI».",
-   "link": "https://www.ixbt.com/news/2026/12/02/ii-agent-deistvui-stal-dostupen-vsem-polzovateliam-alisa-ai.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749202/ai-image-s6xn3fnsv2y5clkau9neaehm.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T08:00:00+00:00",
-   "category": "tools"
   }
  ]
 }
