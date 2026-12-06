@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:26:37.341869+00:00",
+ "updated": "2026-12-06T03:02:45.888069+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "6f4ae7cd756c",
+   "title": "ИИ Claude диагностировал неисправность автомобиля по двухминутной аудиозаписи",
+   "summary": "Механик подтвердил «диагноз» Владелец автомобиля услышал странный низкий гул во время движения и решил выяснить его причину с помощью искусственного интеллекта.",
+   "link": "https://www.ixbt.com/news/2026/12/06/ii-claude-diagnostiroval-neispravnost-avtomobilia-po-dvuxminutnoi-audiozapisi.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750972/media-1b8c22e872776233ea82c5b4ab1493309b2bb83e3029edd01ef53d134f0af468.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-06T01:53:00+00:00",
+   "category": "models"
+  },
   {
    "id": "c7d6020ef8a6",
    "title": "Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р",
@@ -4496,17 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-02T07:11:00+00:00",
    "category": "business"
-  },
-  {
-   "id": "48327270f348",
-   "title": "T-Decision-1 — открытые decision-модели от 0,8 до 27 млрд параметров",
-   "summary": "Привет, Хабр! На связи Толя Потапов, MLE в Т-Банке. Мы с командой выпускаем T-Decision-1 — пять открытых моделей, которые принимают решения на русском и английском.",
-   "link": "https://habr.com/ru/companies/tbank/articles/1114614/?utm_campaign=1114614&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ea/f5/a0/eaf5a04e96174175bd4283895a092e99.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T07:02:08+00:00",
-   "category": "models"
   }
  ]
 }
