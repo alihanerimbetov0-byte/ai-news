@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:06:22.042869+00:00",
+ "updated": "2026-12-06T21:00:15.369777+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "9abd43c3db47",
+   "title": "Эквивалентность Inverse Square Root Unit и производной Pseudo-Huber Loss",
+   "summary": "В этом посте я хочу доказать, что ISRU ( Carlile et al., 2017 ) эквивалентен производной Pseudo-Huber Loss ( Barron, 2019 ).",
+   "link": "https://habr.com/ru/articles/1116662/?utm_campaign=1116662&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116662/46d5ec93a16f108e2ce182870772afba/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T20:50:31+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ab3860f6a0d5",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-06T20:29:22+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d8ab97d0d48b",
+   "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
+   "summary": "На моём мини-ПК один и тот же запрос с длинным текстом занял 42 секунды у Halogen и 3 минуты 38 секунд у LM Studio.",
+   "link": "https://habr.com/ru/articles/1116646/?utm_campaign=1116646&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/52/0c/17/520c177d46b98c2dad08707545a510ca.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T20:29:21+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5ad9845f2a05",
+   "title": "Apple готовит отдельный App Store для ИИ-агентов — Siri сможет поручать им работу",
+   "summary": "Apple рассматривает возможность создания специального раздела App Store для приложений со встроенными ИИ-агентами.",
+   "link": "https://3dnews.ru/1152267",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152267/sm.apple_store_02.800.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-06T20:24:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "de9e873ad996",
+   "title": "Apple could build an App Store for AI agents",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-06T19:11:59+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "435c917e3848",
+   "title": "Ловушка автопилота для медиков: как алгоритмы в клинике могут незаметно отучить врачей и руководителей думать",
+   "summary": "Когда алгоритмы возьмут на себя рутину, в клинике ускорятся бизнес-процессы, но появится риск потери когнитивной самостоятельности команды.",
+   "link": "https://habr.com/ru/articles/1116640/?utm_campaign=1116640&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116640/cebd5cd18a7d46d7b561cc3c34bee381/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-06T19:08:39+00:00",
+   "category": "research"
+  },
   {
    "id": "da4df4d70083",
    "title": "Почему LLM так уверенно врут",
@@ -4441,72 +4507,6 @@
    "lang": "en",
    "date": "2026-12-02T13:00:00+00:00",
    "category": "research"
-  },
-  {
-   "id": "2b610145c9be",
-   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-   "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments.",
-   "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T12:59:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ae94fbd507b0",
-   "title": "AI Council: доставлять знания ИИ-агенту стало вдвое дешевле, а код не стал хуже",
-   "summary": "В первой статье мы рассказали, как наш продукт AI Council даёт ИИ-агенту память о проекте: решения команды, её правила и историю кода.",
-   "link": "https://habr.com/ru/articles/1115102/?utm_campaign=1115102&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1a/fe/72/1afe72d5364f59b3de510e0385feecf0.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T12:49:15+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "25611e051760",
-   "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-   "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent.",
-   "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T12:43:38+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "c876f261e2a2",
-   "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-   "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat.",
-   "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T12:42:42+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5268114be4bd",
-   "title": "Как мы почти вдвое срезали вычисления ViT и честно проверили, откуда берётся выигрыш",
-   "summary": "Стандартный ViT на 448 px обрабатывает всё фото в полном разрешении, хотя для ответа часто нужен только клюв птицы или двигатель самолёта.",
-   "link": "https://habr.com/ru/articles/1115098/?utm_campaign=1115098&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/af/e7/d9/afe7d9b7377629c772d9384fe4a2dade.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T12:42:15+00:00",
-   "category": "other"
-  },
-  {
-   "id": "fb7fda1213fb",
-   "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-   "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028.",
-   "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/trainium-hero-amazon-news.jpeg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T12:41:00+00:00",
-   "category": "hardware"
   }
  ]
 }
