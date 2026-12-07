@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:38:37.894732+00:00",
+ "updated": "2026-12-07T21:11:14.263146+00:00",
  "categories": [
   {
    "id": "models",
@@ -49,7 +49,7 @@
   {
    "source": "Google AI",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "Hugging Face",
@@ -109,6 +109,39 @@
  ],
  "items": [
   {
+   "id": "273e3812293b",
+   "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+   "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally.",
+   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-07T20:39:38+00:00",
+   "category": "other"
+  },
+  {
+   "id": "1b74bcffcfe7",
+   "title": "Китайский ИИ тоже стал угрожать криптографии — MiniMax ограничила доступ к модели M4",
+   "summary": "Китайская компания MiniMax ограничила доступ к возможностям своей новейшей ИИ-модели M4 в области криптоанализа и отложила публикацию ее весов в открытом доступе.",
+   "link": "https://3dnews.ru/1152311",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152311/MiniMax_M4_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-07T20:37:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9c635c989ec3",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-07T20:00:00+00:00",
+   "category": "other"
+  },
+  {
    "id": "b4ade30aedfc",
    "title": "LLM-лудоманы сгорят, LLM-фобы проиграют. А кто останется?",
    "summary": "В статье разбираю, почему проигрывают и те, кто принципиально не пользуется агентами, и те, кто отдаёт им фичи целиком, не вникая в результат. Рассказываю, как сам решаю, какую часть задачи поручить болванчику.",
@@ -118,6 +151,17 @@
    "lang": "ru",
    "date": "2026-12-07T19:37:46+00:00",
    "category": "models"
+  },
+  {
+   "id": "0aa9a1ed19d5",
+   "title": "ИИ поможет взломать программные ограничения Nvidia — энтузиасты создают альтернативный Windows-драйвер GeForce",
+   "summary": "На GitHub появился проект nvdriver-windows — это адаптация выпущенного недавно Linux-драйвера nvdriver для видеокарт от Nvidia, призванная снять некоторые программные ограничения от производителя.",
+   "link": "https://3dnews.ru/1152305",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152305/driver_nvidias.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-07T19:36:00+00:00",
+   "category": "hardware"
   },
   {
    "id": "b6e5ccdd6482",
@@ -195,6 +239,17 @@
    "lang": "ru",
    "date": "2026-12-07T18:08:00+00:00",
    "category": "hardware"
+  },
+  {
+   "id": "be4a6b22ba43",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-07T18:00:00+00:00",
+   "category": "tools"
   },
   {
    "id": "0ab8ce7682ba",
@@ -4452,61 +4507,6 @@
    "lang": "en",
    "date": "2026-12-03T10:28:30+00:00",
    "category": "policy"
-  },
-  {
-   "id": "81fe9e81612c",
-   "title": "Мой ИИ-агент 5 часов писал калькулятор. История одного бесплатного приложения",
-   "summary": "Пять месяцев я в одиночку делал приложение для Mac, в котором нейросеть работает прямо на компьютере: без интернета, без подписок и без чужих серверов, на которых остаются ваши переписки.",
-   "link": "https://habr.com/ru/articles/1115460/?utm_campaign=1115460&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/07/a2/75/07a27556bd620bdea1195562d22122ad.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T10:26:36+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "9bd2e2e3e4e5",
-   "title": "Apple готовится торговать прямо через ChatGPT и других ИИ-ботов",
-   "summary": "Apple изучает решения, которые позволят потребителям приобретать её продукцию напрямую в интерфейсах чат-ботов с искусственным интеллектом.",
-   "link": "https://3dnews.ru/1152134",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152134/iphone.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T10:23:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "3a06e2b246c9",
-   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-   "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography.",
-   "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T10:02:11+00:00",
-   "category": "models"
-  },
-  {
-   "id": "376037a3eed9",
-   "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-   "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-   "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-   "image": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-03T10:00:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "73ce7306fb48",
-   "title": "Плагин с MCP для доступа ко всем системам компании",
-   "summary": "Восемь входов, восемь страниц согласия и шестнадцать нажатий - так выглядело подключение AI-ассистента к рабочим системам в нашей первой версии, и половина команды сдавалась на третьем входе.",
-   "link": "https://habr.com/ru/articles/1115442/?utm_campaign=1115442&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/70/99/8f/70998f5cf57d12233866db6cb773c6f5.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T09:57:47+00:00",
-   "category": "tools"
   }
  ]
 }
