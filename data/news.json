@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:27:52.154839+00:00",
+ "updated": "2026-12-07T07:51:03.072144+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "18059c48e88b",
+   "title": "Kimi K3.1 Pro без цензуры: самая умная модель с открытыми весами",
+   "summary": "Что изменилось у Kimi K3.1 Pro после удаления отказов из весов. Отрыв в 13 баллов от ближайшей модели с открытыми весами. Как запустить.",
+   "link": "https://habr.com/ru/articles/1116748/?utm_campaign=1116748&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6d/ff/ae/6dffaef4a3ee135290820935fd974b2f.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T07:46:02+00:00",
+   "category": "models"
+  },
+  {
+   "id": "602b995c2999",
+   "title": "Имитация квалиа как механизм естественного отбора",
+   "summary": "Дисклеймер: данный пост, возможно, написан ИИ, либо человеком, либо в соавторстве ИИ и человека, либо с использованием одного другим. Внимание: может содержать следы мыслей других разумов.",
+   "link": "https://habr.com/ru/articles/1116734/?utm_campaign=1116734&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/94/b8/fb/94b8fb6a7c6c862e9ce936f42e0c9bbc.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T07:35:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "cd196f51a11b",
+   "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео",
+   "summary": "19 ноября вышла GTA 6, и я решил наконец стримить по вечерам. Хотелось двух вещей. Первая: чтобы трёхчасовые стримы сами нарезались на шортсы.",
+   "link": "https://habr.com/ru/articles/1116738/?utm_campaign=1116738&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/0c/86/aa/0c86aafbd671b066c119d6ae682e221f.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T07:29:03+00:00",
+   "category": "other"
+  },
+  {
+   "id": "02e82e7f4497",
+   "title": "[Перевод] Как ИИ-агенты копируют уязвимости из существующего кода",
+   "summary": "Вы просите ИИ-агента добавить обработчик нового API-метода. Агент ищет похожий метод в проекте, смотрит, как там проверяют входные данные, и пишет код в том же стиле. Обычно именно этого мы от него и ждём.",
+   "link": "https://habr.com/ru/articles/1116670/?utm_campaign=1116670&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b7/3d/52/b73d52ce9224fb08da7aa2af8d786d00.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T07:27:15+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "3075a1956eaf",
+   "title": "Камера 50 Мп, сенсор 1/2,75 дюйма и запись видео в 4K. Xiaomi рассекретила совершенно новые очки AI Glasses Pro",
+   "summary": "Их выпустят уже 10 декабря Компания Xiaomi раскрыла подробности о новых флагманских умных очках AI Glasses Pro.",
+   "link": "https://www.ixbt.com/news/2026/12/07/kamera-50-mp-sensor-1275-diuima-i-zapis-video-v-4k-xiaomi-rassekretila-soversenno-novye-ocki-ai-glasses-pro.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751407/media-d88dc0f678448601c53ea12ac635763645b728730ba00d5f54dafce84932e3fc.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-07T06:29:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "2c0bb165d483",
+   "title": "Samsung Galaxy S27 сможет создавать короткие видеоролики из фото и видео",
+   "summary": "Samsung готовит новую ИИ-функцию для Galaxy S27 Samsung разрабатывает новую функцию на основе искусственного интеллекта для будущей серии смартфонов Galaxy S27.",
+   "link": "https://www.ixbt.com/news/2026/12/07/samsung-galaxy-s27-smozet-sozdavat-korotkie-videoroliki-iz-foto-i-video.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751373/media-fdc6ce5e837b0e7d342c41c76c82dbe1d4adaeeb2fbd45d2a563b598fe4f0acc.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-07T05:47:00+00:00",
+   "category": "tools"
+  },
   {
    "id": "f0edab00730e",
    "title": "Агент системного аналитика в VS Code: Kilo Code и память проекта без сложной инфраструктуры",
@@ -4440,72 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-02T15:40:45+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "f8ff99005f0d",
-   "title": "M**a начала продавать Muse Charm — ИИ-гаджет с агентом и 5G за $299, который надо подзаряжать каждый день",
-   "summary": "M**a официально выпустила в продажу устройство Muse Charm — компания анонсировала его на мероприятии Connect 2026 как альтернативу для тех, кто не намерен пользоваться умными очками.",
-   "link": "https://3dnews.ru/1152090",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152090/muse_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T15:19:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "1892b127ca8e",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "summary": "",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-02T15:06:47+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7d8b8d299902",
-   "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-   "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon.",
-   "link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T15:01:49+00:00",
-   "category": "models"
-  },
-  {
-   "id": "56c1ab652c76",
-   "title": "«Яндекс Пин» выходит в продажу: когда можно будет купить ИИ-секретаря",
-   "summary": "Компактный гаджет записывает и расшифровывает встречи, сохраняет договорённости, подводит итоги дня и позволяет голосом управлять ИИ-агентом «Действуй!» На конференции YaC 2026 Яндекс объявил дату начала продаж…",
-   "link": "https://www.ixbt.com/news/2026/12/02/iandeks-pin-vyxodit-v-prodazu-kogda-mozno-budet-kupit-ii-sekretaria.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749516/media-b5ff22ebd02d0a538fe5538622df8b60d6daca12a15401a1ab0980f8dc1beddb.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T15:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7a3c69bfe2d6",
-   "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-   "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed.",
-   "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T14:43:22+00:00",
-   "category": "models"
-  },
-  {
-   "id": "073df83ef782",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-02T14:35:00+00:00",
    "category": "tools"
   }
  ]
