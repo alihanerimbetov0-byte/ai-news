@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:15:28.261853+00:00",
+ "updated": "2026-12-07T19:38:37.894732+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,12 +34,12 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "source": "DeepMind",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "b4ade30aedfc",
+   "title": "LLM-лудоманы сгорят, LLM-фобы проиграют. А кто останется?",
+   "summary": "В статье разбираю, почему проигрывают и те, кто принципиально не пользуется агентами, и те, кто отдаёт им фичи целиком, не вникая в результат. Рассказываю, как сам решаю, какую часть задачи поручить болванчику.",
+   "link": "https://habr.com/ru/articles/1117116/?utm_campaign=1117116&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/83/59/5d/83595d76048f6527c03d9f70750fa920.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T19:37:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b6e5ccdd6482",
+   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "summary": "A US drone boat successfully rescued an F-16 fighter jet pilot from the waters near the Strait of Hormuz after the aircraft was mistakenly shot down by another US fighter jet.",
+   "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-07T19:02:43+00:00",
+   "category": "other"
+  },
+  {
+   "id": "e31688b98db9",
+   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+   "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot.",
+   "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_workers-1-scaled.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-07T18:36:06+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ea25a7e4b139",
+   "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+   "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR).",
+   "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+   "image": "https://the-decoder.com/wp-content/uploads/2024/06/cohere_logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-07T18:34:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7c6e87c8ffeb",
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .",
+   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-12-07T18:28:21+00:00",
+   "category": "research"
+  },
+  {
+   "id": "3f1b15fb070a",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-07T18:26:12+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "5b17b994b414",
+   "title": "ИИ-серверы Nvidia тайно везут в Китай через третьи страны — Тайвань и США запустили расследование",
+   "summary": "Власти Тайваня и США совместно расследуют незаконный вывоз высокопроизводительных ИИ-серверов в Китай через третьи страны. Несколько подобных случаев уже стали предметом судебных разбирательств.",
+   "link": "https://3dnews.ru/1152297",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152297/NVIDIA_HGX_B300_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-07T18:19:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "766a47339bd6",
+   "title": "TCL встроила аналог DLSS прямо в игровой монитор — NPU масштабирует изображение в любых играх",
+   "summary": "Бренд Ffalcon (Thunderbird), принадлежащий компании TCL, представил новый игровой монитор 32U8B, оснащённый специализированным нейронным процессором (NPU).",
+   "link": "https://3dnews.ru/1152296",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152296/TCL-FFALCON-32U8B-AI-UPSCALING-MONITOR.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-07T18:08:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "0ab8ce7682ba",
+   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "summary": "For weeks, fans of Paradox Interactive's Crusader Kings 3 have been noticing that something is a little off about the writing in the game's recently released \"Silk and Silver\" DLC .",
+   "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-07T17:52:54+00:00",
+   "category": "models"
+  },
+  {
+   "id": "40d61aefb838",
+   "title": "Почему современные харнессы бесполезны для флагманов",
+   "summary": "Примерно об этом написали статью исследователи Microsoft Research и представили минималистичный харнесс для ИИ-агентов Freehand .",
+   "link": "https://habr.com/ru/companies/bothub/articles/1117084/?utm_campaign=1117084&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1d/ca/5e/1dca5ec67f04ab31daeb973f45ffdbad.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T17:16:16+00:00",
+   "category": "research"
+  },
   {
    "id": "67cd0ac321e1",
    "title": "Nvidia и Cerebras объединились, чтобы ИИ-агенты быстрее выполняли многошаговые задачи",
@@ -4397,116 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-03T09:57:47+00:00",
    "category": "tools"
-  },
-  {
-   "id": "293a7cd1b43d",
-   "title": "GigaChat стал музыкальным гидом: в «Звуке» теперь можно искать песни по воспоминаниям и обсуждать артистов с ИИ",
-   "summary": "ИИ-ассистент уже доступен в мобильном приложении «Звук» для Android и iOS Музыкальный сервис «Звук» представил ИИ-ассистента на базе языковой модели GigaChat.",
-   "link": "https://www.ixbt.com/news/2026/12/03/gigachat-stal-muzykalnym-gidom-v-zvuke-teper-mozno-iskat-pesni-po-vospominaniiam-i-obsuzdat-artistov-s-ii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749887/ai-image-jqyf92jcmoazeahwkijbgiwt.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T09:27:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ba73e0175e12",
-   "title": "5000 интеграционных тестов на скиллах Claude Code: как устроен конвейер и где мы набили шишки",
-   "summary": "Всем привет! Меня зовут Александр, я бэкенд-инженер в команде разработки личного кабинета и программы лояльности в Банки.ру. В начале марта в одном из наших сервисов было два тестовых класса.",
-   "link": "https://habr.com/ru/companies/banki/articles/1114504/?utm_campaign=1114504&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7b/5b/c9/7b5bc92fe7201e6cac9827ef9a8aeb5e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T09:13:06+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d9101c27a750",
-   "title": "Anthropic запустила Claude на Apple Watch, включая бесплатную версию",
-   "summary": "Пользователи могут общаться с ИИ голосом, продолжать предыдущие диалоги и подтверждать действия Компания Anthropic выпустила приложение Claude для умных часов Apple Watch.",
-   "link": "https://www.ixbt.com/news/2026/12/03/anthropic-zapustila-claude-na-apple-watch-vkliucaia-besplatnuiu-versiiu.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749876/media-9860e3cb1acaa27cb745154a84fe36b690cf71943411bc9be640f8586960f403.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T09:10:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c037267a6f79",
-   "title": "«Нет, биткойну не конец в данный момент». Grok и Маск пытаются успокоить рынок на фоне новостей об уязвимости, обнаруженной Claude",
-   "summary": "Один ИИ напугал владельцев биткойна, другой принялся их успокаивать Среди тех, кто сегодня пытается остановить панику на рынке криптовалюты, оказались чат-бот Grok и Илон Маск. Нет, биткойну не конец в данный момент.",
-   "link": "https://www.ixbt.com/news/2026/12/03/net-bitkoinu-ne-konec-v-dannyi-moment-grok-i-mask-pytaiutsia-uspokoit-rynok-na-fone-novostei-ob-uiazvimosti-obnaruzennoi-claude.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749881/media-23537ea63897e6ecfa5ff15b2147aca9bbe5aff0471acbe3db5ce1811d8b39ee.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T09:02:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5d53fea8b98e",
-   "title": "Китайские GPU и их готовность к реальным корпоративным ИИ-проектам",
-   "summary": "Привет, Хабр!",
-   "link": "https://habr.com/ru/companies/rubytech/articles/1115406/?utm_campaign=1115406&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bd/1a/43/bd1a43b6e24e8ce744f77cd0a7cb8c86.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T08:51:25+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "0468a089cfca",
-   "title": "Прогнал Gemini 4 Neon в Claude через CC-Switch: три итерации трансформации Оптимуса Прайма в Blender и реальный счёт",
-   "summary": "Мне было интересно, справится ли Gemini 4 Neon без Antigravity с длинной задачей, где нужно писать код, работать с 3D-геометрией и самостоятельно проверять результат.",
-   "link": "https://habr.com/ru/articles/1115104/?utm_campaign=1115104&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/19/55/44/195544d69ea8a13bcff38cdf049f0e93.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T08:46:41+00:00",
-   "category": "models"
-  },
-  {
-   "id": "32bfca7eb165",
-   "title": "OpenAI открыла доступ к ИИ-агентам Dots всем подписчикам ChatGPT Plus",
-   "summary": "Помощники способны отслеживать цены, искать жильё, контролировать рабочие процессы и готовить сообщения клиентам Компания OpenAI расширила доступность персональных ИИ-агентов Dots на пользователей ChatGPT Plus по всему…",
-   "link": "https://www.ixbt.com/news/2026/12/03/openai-otkryla-dostup-k-ii-agentam-dots-vsem-podpiscikam-chatgpt-plus.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749841/media-5dfb824be4343bf14ac946ac4333c514f1702cfe62186713c0f97b989b1736f0.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T08:35:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e39e84644c49",
-   "title": "Эмбеддинг и реранкер съели видеокарту: как я вернул 5 ГБ видеопамяти в llama.cpp и почти ничего не потерял",
-   "summary": "Коротко. Две локальные модели Qwen3-4B для поиска по памяти ИИ-агентов занимали 13 ГБ видеопамяти при весах по 2,3 ГБ. Квантование Q8 → Q4_K_M дало мало: основную память съедал рабочий буфер под проход в 8192 токена.",
-   "link": "https://habr.com/ru/articles/1115396/?utm_campaign=1115396&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/67/70/47/677047d31787ece15cc49d25b8476581.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T08:34:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c04a42fcd8f7",
-   "title": "Более 2 тыс. голосов и перевод на 70 языков: Google запустила Gemini 4 Live и Gemini 4 Live Translate",
-   "summary": "Gemini 4 Live отвечает голосом за 0,39 секунды Компания Google представила две новые модели искусственного интеллекта для голосового взаимодействия — Gemini 4 Live и Gemini 4 Live Translate.",
-   "link": "https://www.ixbt.com/news/2026/12/03/bolee-2-tys-golosov-i-perevod-na-70-iazykov-google-zapustila-gemini-4-live-i-gemini-4-live-translate.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749835/ai-image-7cqe4xympkrhesq4j3qx4djs.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T08:22:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3788d4e49b31",
-   "title": "Астрономы‑любители и искусственный интеллект обнаружили возможную карликовую планету",
-   "summary": "Астрономы‑любители, использовавшие Claude компании Anthropic, заявили , что обнаружили возможную карликовую планету в общедоступных архивах телескопических снимков.",
-   "link": "https://habr.com/ru/articles/1115234/?utm_campaign=1115234&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115234/a784ad6b8230bf79932736380a689c20/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T08:13:09+00:00",
-   "category": "models"
   }
  ]
 }
