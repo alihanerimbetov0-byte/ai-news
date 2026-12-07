@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:20:21.357827+00:00",
+ "updated": "2026-12-07T13:36:08.656067+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,182 @@
   }
  ],
  "items": [
+  {
+   "id": "61eb7ad79dab",
+   "title": "Помощник, который знает вас, но не отдаёт это знание: строим ИИ-профиль прямо на телефоне",
+   "summary": "Сегодня — о том, где должна храниться память личного ИИ-помощника. В прошлой части я рассказывал, как профиль человека становится «живым»: складывается из обычных разговоров, а не из анкеты.",
+   "link": "https://habr.com/ru/articles/1116986/?utm_campaign=1116986&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116986/690e7d8fbeca960dbadd19dba3dcd257/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T13:17:23+00:00",
+   "category": "other"
+  },
+  {
+   "id": "0db16feed10c",
+   "title": "Мы не строили агента: ИИ-ревью кода 1С как обычная CI-джоба",
+   "summary": "Началось все с одной буквы. В каком-то MR разработчик обратился к общему модулю и написал ОтвественныеЛицаОрганизации, без «т» после «О».",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1115944/?utm_campaign=1115944&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/71/2f/9b/712f9bc760c6df3eaccdc71b3cce552d.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T13:08:30+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "3aebd5e928a0",
+   "title": "Как Dart заменил Python: анализ временных рядов на Flutter без сервера",
+   "summary": "Как считать прогноз временного ряда прямо во Flutter-приложении без Python-бэкенда? Разбираю связку Dart FFI и библиотеки на C, сборку под мобильные платформы и сравнение ARIMA с простыми моделями.",
+   "link": "https://habr.com/ru/articles/1116974/?utm_campaign=1116974&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/fc/f0/58/fcf05885847ae02428ff729689db8858.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T13:01:55+00:00",
+   "category": "models"
+  },
+  {
+   "id": "713b61aeaf80",
+   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-07T13:00:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "5e79f7a28927",
+   "title": "Все ненавидят ИИ",
+   "summary": "Я каждый день пишу код вместе с ИИ-агентом, генерирую тексты, картинки и видео. Даже игру с ним пишу. И при этом могу понять тех, кто ИИ ненавидит. Вокруг то и дело твердят, что ИИ всех достал и его пора «отменить».",
+   "link": "https://habr.com/ru/articles/1116944/?utm_campaign=1116944&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1c/2a/fb/1c2afb77ce0fb0c29a53778b6b8fa442.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T12:31:23+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "8afee12e242e",
+   "title": "ИИ для решения задач бизнеса: что реально умеют системы управления проектами",
+   "summary": "За 2026 год ИИ-ассистенты появились во многих таск-трекерах, CRM и системах управления проектами. Вендоры отвечают на запросы компаний, которые хотят работать быстрее и автоматизировать рутину за счет моделей.",
+   "link": "https://habr.com/ru/companies/shtab/articles/1116940/?utm_campaign=1116940&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cc/c7/7f/ccc77ff83f81b2d082c1311cb4aaa01e.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T12:31:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9e8e2ad1401f",
+   "title": "Как мы подключали Claude Code и Codex к своей платформе и проверяли, нужны ли им скиллы",
+   "summary": "Привет, Хабр! На связи команда Just Run из Just AI. Мы развиваем платформу облачных песочниц, в которых можно запускать код, сервисы и автоматизации отдельно от компьютера разработчика.",
+   "link": "https://habr.com/ru/companies/just_ai/articles/1116896/?utm_campaign=1116896&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9e/fe/c7/9efec70a1a8a40504d3b49d498242798.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T12:30:25+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7afd87365305",
+   "title": "Welcome to the age of AI paranoia",
+   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when…",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-07T12:30:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "163b306f0809",
+   "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+   "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time.",
+   "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-07T12:04:44+00:00",
+   "category": "business"
+  },
+  {
+   "id": "fc495ab3215b",
+   "title": "Мозг вместо геймпада: учёные научили людей играть силой мысли",
+   "summary": "В США учёные провели эксперимент по обучению людей играть в компьютерную игру силой мысли. Важнейшей особенностью эксперимента стала подстройка компьютера под индивидуальные нейронные сети мозга участников.",
+   "link": "https://3dnews.ru/1152280",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152280/brain_00.png",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-07T12:01:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "ff73a4c51a5a",
+   "title": "Глава Microsoft призвал прекратить гонку LLM и наконец начать зарабатывать на ИИ",
+   "summary": "Гендиректор Microsoft Сатья Наделла (Satya Nadella) призвал бизнес вместо создания всё более мощных ИИ-моделей сместить фокус и сосредоточиться на получении из ИИ реальной экономической выгоды.",
+   "link": "https://3dnews.ru/1152279",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152279/rubaitul-azad-HLQDfaJUTVI-unsplash1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-07T12:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "569e63ece384",
+   "title": "Сам себе разработчик: как аналитику собрать полезный инструмент с помощью ИИ",
+   "summary": "Привет! На связи Маша Иванова, старший аналитик в Авито Недвижимости. Расскажу, как я с помощью ИИ собрала инструмент, который пишет ТЗ на продуктовое логирование и сам настраивает алерты.",
+   "link": "https://habr.com/ru/companies/avito/articles/1115956/?utm_campaign=1115956&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d4/34/b5/d434b5818c7ec3a5f486d513c797e023.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T11:56:55+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "d2266c667802",
+   "title": "[Перевод] Gang scheduling и размещение с учётом топологии в Kubernetes: как проверить Kueue и Coscheduling для обучения ИИ",
+   "summary": "Распределённое обучение ИИ плохо уживается с планировщиком Kubernetes. Он размещает поды по одному, а задание обучения требует запускать их все сразу и ставить рядом, иначе GPU простаивают или упираются в медленную сеть.",
+   "link": "https://habr.com/ru/companies/vktech/articles/1116882/?utm_campaign=1116882&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1c/0e/0f/1c0e0ffb9e8343695a911eccf87c655a.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T11:52:24+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "b1b9b276c26f",
+   "title": "В каталоге Snap Store массово публикуют шаблонные ИИ‑приложения",
+   "summary": "За последние несколько дней в Snap Store от компании Canonical наблюдается резкий рост числа загружаемых приложений: с одного аккаунта всего за сутки было опубликовано более 114 новых наименований.",
+   "link": "https://habr.com/ru/articles/1116900/?utm_campaign=1116900&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/46/9a/92/469a925786b33d53c0e27aa3178999ca.JPG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T11:37:07+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "4118d8e52654",
+   "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+   "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027.",
+   "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-07T11:30:28+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "c3e2f9fc7676",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before .",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-12-07T11:21:08+00:00",
+   "category": "research"
+  },
   {
    "id": "462a2d3623b5",
    "title": "Лимиты Claude Code сгорают не на код. 186 прогонов: минус 37% расхода при том же качестве",
@@ -4330,182 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-03T01:48:50+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8530e62e0bf6",
-   "title": "Два KMP-приложения для Android и iOS за два дня с помощью OpenCode, GigaChat 4 и Figma",
-   "summary": "Решил протестировать связку OpenCode с бесплатным в тестовом режиме GigaChat-4-708B-A41t в реальной разработке.",
-   "link": "https://habr.com/ru/articles/1113826/?utm_campaign=1113826&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f1/de/12/f1de12d2924921f4f80c10023f6f3a86.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T01:46:42+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "960e668ee7a3",
-   "title": "Нейрослоп на досуге, или Где всё-таки обитают человекопауки",
-   "summary": "На досуге я иногда общаюсь с ИИ на разные, зачастую совершенно фантастические темы.",
-   "link": "https://habr.com/ru/articles/1115296/?utm_campaign=1115296&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/04/5f/85/045f85cd4f3224a33f9e3db97c349c6a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T01:04:17+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a5fd687388c6",
-   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-   "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-   "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/master/pass/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-03T00:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d103859337e6",
-   "title": "Как я с помощью ИИ добавил в grub4dos 0.46 поддержку разделов NT 3.1 и заодно починил другие баги NTFS",
-   "summary": "В мире ретрокомпьютинга Grub4DOS — главный швейцарский нож для мультизагрузки на старом железе. Но в его драйвере файловых систем годами оставалось одно обидное слепое пятно.",
-   "link": "https://habr.com/ru/articles/1115286/?utm_campaign=1115286&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b1/14/ff/b114ff335909e1f10309a2c133efb5d5.PNG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T23:41:12+00:00",
-   "category": "other"
-  },
-  {
-   "id": "5d59fe2e3648",
-   "title": "Новая статья: ИИтоги ноября 2026 г.: Элис? Да кто такая Элис?!",
-   "summary": "Имя шпионки, которая всего через несколько дней оказалась вроде как и не шпионкой, для мирового рынка ИИ в актуальном его состоянии — более чем говорящее",
-   "link": "https://3dnews.ru/1151994",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/01/1151994/sm.ai-nov-01.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T21:00:01+00:00",
-   "category": "research"
-  },
-  {
-   "id": "b83fa775fd78",
-   "title": "Kioxia рванула на 40 % и обошла Micron — рынок NAND вырос на четверть на спросе со стороны ИИ",
-   "summary": "Совокупная выручка пяти крупнейших производителей флеш-памяти NAND по итогам III квартала 2026 года превысила $86,25 млрд, увеличившись на 25,2 % по сравнению с предыдущим кварталом.",
-   "link": "https://3dnews.ru/1152110",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152110/Kioxia_NAND_Flash_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T20:54:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "757b7357537d",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-02T20:46:53+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "d14cd1248cfc",
-   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon.",
-   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T20:37:49+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a6c9f6cac822",
-   "title": "Tesla и SpaceX представили ИИ-модель Groktimus — она может играть в Diablo IV, но предназначена не для этого",
-   "summary": "Tesla и SpaceX представили Groktimus — новую ИИ-модель, которая способна играть в Diablo IV, наблюдая за экраном и используя мышь и клавиатуру так же, как это делает человек.",
-   "link": "https://3dnews.ru/1152109",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152109/qwdqwdqdqd.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T20:29:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f2921a416040",
-   "title": "The demand for frontier intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-02T20:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "94e1925493f4",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-02T20:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7dd042b502ca",
-   "title": "Google ускорила голосовой Gemini втрое: ИИ научился отвечать вслух за 0,39 секунды",
-   "summary": "Google представила две новые ИИ-модели Gemini 4 Live и Gemini 4 Live Translate для голосового общения и синхронного перевода.",
-   "link": "https://3dnews.ru/1152105",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152105/Gemini_4_Live_Google_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T19:59:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "72689dc73bac",
-   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-   "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate.",
-   "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T19:43:05+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5587135a0d71",
-   "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-   "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-   "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-   "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-02T19:38:13+00:00",
-   "category": "models"
-  },
-  {
-   "id": "bd7f1980ef9b",
-   "title": "Семантическая связь на -24 дБ: JSCC поверх чирп-модуляции (CSS) для КВ и УКВ-эфира",
-   "summary": "Передача смысла (семантики) вместо битовых последовательностей — одно из ключевых направлений развития систем связи шестого поколения (6G).",
-   "link": "https://habr.com/ru/articles/1115256/?utm_campaign=1115256&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/88/7c/e5/887ce516a6191960f5e60a5d4085fb71.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T19:30:37+00:00",
-   "category": "other"
-  },
-  {
-   "id": "4dbdfaaab6ef",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-02T19:29:16+00:00",
    "category": "models"
   }
  ]
