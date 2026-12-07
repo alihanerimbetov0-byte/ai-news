@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:40:26.693008+00:00",
+ "updated": "2026-12-07T11:20:21.357827+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "462a2d3623b5",
+   "title": "Лимиты Claude Code сгорают не на код. 186 прогонов: минус 37% расхода при том же качестве",
+   "summary": "Один и тот же баг. Те же инструкции, та же модель, тот же стартовый код. Первый прогон агента стоил $0,91 и занял две минуты. Второй стоил $2,36 и занял девятнадцать.",
+   "link": "https://habr.com/ru/articles/1116544/?utm_campaign=1116544&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3a/13/52/3a1352f1ca728b89a3d1ed34b9718d40.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T11:01:04+00:00",
+   "category": "models"
+  },
+  {
+   "id": "933890bb9318",
+   "title": "Влияние ИИ на когнитивные способности инженеров",
+   "summary": "IT-специалисты все чаще доверяют искусственному интеллекту написание кода, поиск ошибок, анализ требований и выбор решений.",
+   "link": "https://habr.com/ru/companies/reksoft/articles/1116850/?utm_campaign=1116850&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/76/1b/cf/761bcfd094fd0e6111b4082fc56484e3.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T11:00:04+00:00",
+   "category": "other"
+  },
+  {
+   "id": "6f5ded952cf4",
+   "title": "Глава OpenAI посоветовал попросить ChatGPT найти способ сэкономить деньги на подписки — ИИ порекомендовал Claude",
+   "summary": "Гендиректор OpenAI Сэм Альтман посоветовал пользователям попросить ChatGPT найти способ сэкономить деньги на подписки. Вот только в этом случае что‑то пошло не так — ИИ порекомендовал пользователям перейти на Claude.",
+   "link": "https://habr.com/ru/articles/1116878/?utm_campaign=1116878&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/fe/bd/41/febd411f77e3f33fbdc2febb5a1f258e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T10:53:07+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c7c5b8425dec",
+   "title": "[Перевод] Объяснение WebMCP на примере приложения списка задач",
+   "summary": "Попросите агента ИИ в вашем браузере добавить 3 элемента в список задач и смотрите, что он делает. Он читает страницу, ищет что-то похожее на поле ввода, вводит текст, нажимаем Enter и проверяет, произошло ли что-нибудь.",
+   "link": "https://habr.com/ru/articles/1116864/?utm_campaign=1116864&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d3/23/fc/d323fc57866c21503acfe090dd44ba50.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T10:33:04+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "c7315f7b88e6",
+   "title": "Из чего складывается цифровой стек компании и за что она готова платить",
+   "summary": "Даже в небольшой компании трудно сходу перечислить все сервисы, которыми пользуются сотрудники.",
+   "link": "https://habr.com/ru/companies/infostart/articles/1116842/?utm_campaign=1116842&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e0/e0/c5/e0e0c56559dbecd97805d9f1a7d80258.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T10:26:04+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "57813a31fe9d",
+   "title": "Ваш B2B© AI SaaS никому не нужен. Попробуем это доказать",
+   "summary": "Небольшое предисловие Есть довольно приятный способ заниматься предпринимательством, особенно если вы программист.",
+   "link": "https://habr.com/ru/articles/1116838/?utm_campaign=1116838&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b5/11/ce/b511cea5ed2aadb6a44932f3dffbc907.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T10:11:08+00:00",
+   "category": "other"
+  },
+  {
+   "id": "1ae5b904d551",
+   "title": "Можно ли заработать на новостях с помощью ИИ? Проверили на Мосбирже",
+   "summary": "Анонимный трейдер накануне возвращения Дженсена Хуанга в NVIDIA купил колл-опционы на $3,4 млн, и теперь они стоят $312 млн.",
+   "link": "https://habr.com/ru/companies/finam_broker/articles/1116024/?utm_campaign=1116024&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1b/5c/06/1b5c0634a7b6b7120f571b3f0e1b05cf.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T09:57:09+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d0046c089527",
+   "title": "А на каких задачах теперь будут учиться джуны?",
+   "summary": "Допустим, бизнес перестанет нанимать джунов, потому что с их задачами справляется ИИ.",
+   "link": "https://habr.com/ru/articles/1116820/?utm_campaign=1116820&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1116820/d28064148bede2b89c01a34d24e93cc1/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T09:50:43+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bee20f125e1f",
+   "title": "Российские школы начали тестировать отечественные планшеты Kvadra с ИИ",
+   "summary": "Планшеты объединяют образовательные сервисы, подключаются к интерактивным доскам и помогают автоматизировать проверку ученических работ В российских школах началось тестирование планшетов Kvadra_T на базе отечественной…",
+   "link": "https://www.ixbt.com/news/2026/12/07/rossiiskie-skoly-nacali-testirovat-otecestvennye-plansety-kvadra-s-ii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751513/ai-image-7re0mrg30up9lp4jdmpngnnh.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-07T09:49:00+00:00",
+   "category": "tools"
+  },
   {
    "id": "40049c5edf6c",
    "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
@@ -4407,105 +4506,6 @@
    "source": "TechCrunch",
    "lang": "en",
    "date": "2026-12-02T19:29:16+00:00",
-   "category": "models"
-  },
-  {
-   "id": "291160505e8d",
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "summary": "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade.",
-   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-02T19:21:36+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5e19666236ec",
-   "title": "[Перевод] Диффузионные языковые модели и правда так быстры, как обещают?",
-   "summary": "Разработчики диффузионной языковой модели Mercury 3 обещают ускорение генерации в 4–8 раз по сравнению с конкурентами.",
-   "link": "https://habr.com/ru/companies/otus/articles/1108550/?utm_campaign=1108550&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/96/54/ea/9654ea3a46f3620ab7da9b092e9a2614.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T19:10:16+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1386aadd75d8",
-   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.",
-   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-02T19:01:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "dd7964af798d",
-   "title": "Простая мини-игра в Borderlands 3 помогла учёным выявить бактерии, связанные с болезнями кишечника",
-   "summary": "Международная группа учёных под руководством специалистов канадского Университета Макгилла обнаружила с помощью искусственного интеллекта два вида бактерий, по присутствию которых в организме человека можно распознать…",
-   "link": "https://3dnews.ru/1152102",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152102/borderlands_science.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T18:59:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "933a4d927c75",
-   "title": "Маск может доверить Intel производство ИИ-чипов для Tesla, если его собственная Terafab не справится",
-   "summary": "Intel может стать производителем ИИ-чипов для Tesla, если собственная фабрика Илона Маска (Elon Musk) Terafab не сможет вовремя приступить к выпуску микросхем.",
-   "link": "https://3dnews.ru/1152103",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152103/6473.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T18:47:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "2de84c22b45d",
-   "title": "ИИ-очки смогут обходиться без смартфона: Altair Semiconductor привлекла $100 млн на 5G-модем",
-   "summary": "Модем ALT1550 обеспечит носимым устройствам собственное подключение к облачным ИИ-сервисам и должен выйти в массовое производство в 2027 году Израильская компания Altair Semiconductor привлекла $100 млн в рамках раунда…",
-   "link": "https://www.ixbt.com/news/2026/12/02/ii-ocki-smogut-obxoditsia-bez-smartfona-altair-semiconductor-privlekla-100-mln-na-5g-modem.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749595/media-d33a45e042381a33d40065c1f895360c3b2a59ed6c58308cc0fc0092a5804bfe.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T18:46:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "049e7b01e31d",
-   "title": "Anthropic действительно совершили прорыв в криптографии, но это не взлом RSA",
-   "summary": "Новый алгоритм имеет более выгодную асимптотическую сложность для определённых математических задач, но при реальных параметрах стандартов его вычислительная стоимость пока что колоссальна Anthropic опубликовала четыре…",
-   "link": "https://www.ixbt.com/news/2026/12/02/anthropic-deistvitelno-soversili-proryv-v-kriptografii-no-eto-ne-vzlom-rsa.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749583/media-fd6a0e54b7151c8f8cb0ca43957fd769198020e62fbcb193b3f0327aa6f626cd.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T18:27:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "dbfc07b1f455",
-   "title": "Прокуратура США вызвала Nvidia на допрос из-за контрабанды ИИ-чипов в Китай — но в качестве свидетеля",
-   "summary": "Власти США ужесточили контроль соблюдения ограничений по поставке передовых ИИ-чипов в Китай и сейчас проводят расследование по поводу возможной контрабанды продукции Nvidia в Поднебесную.",
-   "link": "https://3dnews.ru/1152099",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/02/1152099/brecht-corbeel-5nElvwT2LhQ-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-02T18:20:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "070f71517b41",
-   "title": "ИИ Google нашёл препараты, которые помогли уничтожить устойчивые опухолевые клетки. Результат подтвердили в лабораторных экспериментах",
-   "summary": "Модель CellGemma перебрала виртуально более миллиона вариантов и может работать локально на одной видеокарте, без дорогого облачного кластера Google DeepMind представила открытую модель CellGemma, которая предсказывает,…",
-   "link": "https://www.ixbt.com/news/2026/12/02/ii-google-nasel-preparaty-kotorye-pomogli-unictozit-ustoicivye-opuxolevye-kletki-rezultat-podtverdili-v-laboratornyx-eksperimentax.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749569/media-5a9076998789d94202deff249f375b484f371baaaf70699facfaaf153b53f4df.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-02T18:13:00+00:00",
    "category": "models"
   }
  ]
