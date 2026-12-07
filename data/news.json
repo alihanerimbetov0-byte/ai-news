@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:36:08.656067+00:00",
+ "updated": "2026-12-07T15:21:13.231364+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,7 +39,7 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "source": "DeepMind",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "d97074ecdc66",
+   "title": "ИИ-агенты разогнали рынок SSD: Micron наращивает выручку вдвое быстрее Samsung",
+   "summary": "Активное развитие сервисов на базе ИИ-агентов в Северной Америке привело к резкому росту спроса на SSD корпоративного класса.",
+   "link": "https://3dnews.ru/1152289",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152289/ssd_02.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-07T15:18:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "349e0816ad2c",
+   "title": "Вышла Qwen4-35B-A3B. Шустрая модель с миллионным контекстом доступна в Token Factory",
+   "summary": "4 декабря команда Qwen компании Alibaba выложила Qwen4-35B-A3B, первую модель поколения Qwen4 с открытыми весами под лицензией Apache 2.0.",
+   "link": "https://habr.com/ru/companies/selectel/articles/1117034/?utm_campaign=1117034&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/85/d0/43/85d0430209055860abd947edbd039d9f.jpeg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T15:00:22+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5457142399e3",
+   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "summary": "It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off.",
+   "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-07T14:27:44+00:00",
+   "category": "business"
+  },
+  {
+   "id": "0c5568d34cb0",
+   "title": "Бот, который не сочиняет Трудовой кодекс РБ: как мы убрали галлюцинации — и почему он иногда честно отказывается",
+   "summary": "Почти 80 тысяч обращений в профсоюзы за год, свыше 20 тысяч найденных нарушений — и при этом восемь звонков из десяти не про жалобу, а про просьбу объяснить норму.",
+   "link": "https://habr.com/ru/articles/1117010/?utm_campaign=1117010&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117010/e22754fc07e0b3a1ef4ea4bf43998944/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T14:21:48+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f2ab25699fe3",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-07T14:09:15+00:00",
+   "category": "business"
+  },
+  {
+   "id": "ac071da85f06",
+   "title": "Как устроен протокол MCP",
+   "summary": "Года два назад подключить любой внешний инструмент к LLM означало ручную работу: свой формат, свои костыли, свои обёртки.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1117006/?utm_campaign=1117006&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4c/58/2b/4c582bc7ed9de77e3fdf810d19ddc5fb.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T14:07:29+00:00",
+   "category": "models"
+  },
+  {
+   "id": "db6646c43b59",
+   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-07T14:00:00+00:00",
+   "category": "models"
+  },
   {
    "id": "61eb7ad79dab",
    "title": "Помощник, который знает вас, но не отдаёт это знание: строим ИИ-профиль прямо на телефоне",
@@ -4429,83 +4506,6 @@
    "source": "Хабр · ML",
    "lang": "ru",
    "date": "2026-12-03T05:49:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5dd4f92a2b91",
-   "title": "Собрал себе суфлёра для созвонов: русская речь в текст за секунду прямо на ноутбуке",
-   "summary": "Созвон, и тут вопрос: «А эта цифра откуда?» Я судорожно ищу нужную вкладку, а все ждут. Знакомо? Мне надоело, и я собрал себе суфлёра прямо на MacBook.",
-   "link": "https://habr.com/ru/articles/1115314/?utm_campaign=1115314&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e8/e2/7a/e8e27a7fe8020b05576bee37d3672883.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-03T05:06:23+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "89c5d2b005a4",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "summary": "",
-   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-03T05:01:31+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f7ac6411a2e4",
-   "title": "ИИ-вытрезвитель: код, который никто не понимает, системы, которыми никто не владеет",
-   "summary": "Изменилась ли роль инженера ПО в 2026 году концептуально? Агенты пишут код быстрее любого человека, и кажется, что профессия меняется на глазах. Короткий ответ: нет.",
-   "link": "https://habr.com/ru/articles/1115312/?utm_campaign=1115312&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115312/1548f06a5192c376f3c3855134dccd68/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T04:53:34+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "9e4c3e7c6eca",
-   "title": "Инструменты для сушильщика карандашной дощечки 3-го разряда",
-   "summary": "TL;DR: Вторая часть серии заметок о жизни и ИИ: от поддона с карандашными дощечками до оркестратора с агентами — и что на каждой ступеньке делают инструменты. Привет, Хабр!",
-   "link": "https://habr.com/ru/articles/1115310/?utm_campaign=1115310&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/11/f7/56/11f7568f34e052ffb8b982721d360f9d.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T04:29:41+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "a1e4917ae5ab",
-   "title": "Anthropic заблокировал аккаунт? Верни свои деньги за подписку Claude",
-   "summary": "За последние месяцы многие мои знакомые и коллеги по работе обзавелись подпиской Claude, кто за 20, кто за 100 долларов.",
-   "link": "https://habr.com/ru/articles/1115300/?utm_campaign=1115300&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a9/37/03/a93703bf19b047b717d68946bafd0a95.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T02:59:01+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c3f4a4d6dd26",
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-03T02:10:36+00:00",
-   "category": "business"
-  },
-  {
-   "id": "836cbb513607",
-   "title": "Как я работаю с нейросетями, часть 2: дистрибутивы Kubernetes, языки программирования и управление инфораструктурой",
-   "summary": "Это вторая часть гайда о том, как я работаю с нейросетями. В первой части я рассказал о правилах, памяти, панели проектов, связке Claude с Codex и Kimi и о работе с клиентами.",
-   "link": "https://habr.com/ru/companies/aenix/articles/1115298/?utm_campaign=1115298&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b4/3d/ef/b43defe32bd140c8f7ac8ec1ca830755.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T01:48:50+00:00",
    "category": "models"
   }
  ]
