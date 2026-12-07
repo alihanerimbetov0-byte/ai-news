@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:11:14.263146+00:00",
+ "updated": "2026-12-07T23:18:12.747555+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "7bb8730825b8",
+   "title": "Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable",
+   "summary": "Снимаю страницы книги камерой телефона и через несколько секунд слушаю первую страницу на грузинском или армянском, без интернета.",
+   "link": "https://habr.com/ru/articles/1117164/?utm_campaign=1117164&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8e/fb/b0/8efbb09c09e411b37bd097044bf194cb.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T23:13:28+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "c216d4560fbc",
+   "title": "Может ли десяток Клавдиев собрать Game Dev Story обратно",
+   "summary": "Почему именно Game Dev Story?",
+   "link": "https://habr.com/ru/articles/1116166/?utm_campaign=1116166&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/35/0a/2e/350a2e89a73101a76791a40df26c6d87.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T22:50:55+00:00",
+   "category": "other"
+  },
+  {
+   "id": "284986648934",
+   "title": "Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?",
+   "summary": "Digital Replica, цифровая матка и инженерная интроспекция через полтора года плотной работы с LLM Полтора года назад я думал, что просто учусь работать с большими языковыми моделями .",
+   "link": "https://habr.com/ru/articles/1117156/?utm_campaign=1117156&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/aa/61/10/aa6110e0282c1e4b6d62a84f67c9e413.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T22:14:17+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f0dcab9c7be3",
+   "title": "Институт Клэя назвал заявление о доказательстве гипотезы Римана исторически значимым, но не признал задачу решённой",
+   "summary": "Формальная проверка доказательства, созданного при участии Claude, прошла, однако математикам ещё предстоит разобраться в его содержании Институт Клэя назвал исторически значимым заявление математика Левента Альпёге…",
+   "link": "https://www.ixbt.com/news/2026/12/08/institut-kleia-nazval-zaiavlenie-o-dokazatelstve-gipotezy-rimana-istoriceski-znacimym-no-ne-priznal-zadacu-resennoi.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751744/media-ce770d5f1f7db50fa6a5a975cd7817e3227709dae26742d4dd7af93b775286d3.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-07T21:58:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4d1b87209aab",
+   "title": "Chronos-3: Amazon научила ИИ прогнозировать спрос и нагрузку с учётом событий из текстовых сообщений",
+   "summary": "Модель учитывает сведения, даже если эти события ещё не отразились в числовой истории наблюдений.",
+   "link": "https://www.ixbt.com/news/2026/12/08/chronos-3-amazon-naucila-ii-prognozirovat-spros-i-nagruzku-s-ucetom-sobytii-iz-tekstovyx-soobshhenii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751743/media-246ff27f2bf54e5dfe7d2a1a91b741c18ffcbb6431eae5b46b7df5781ccd17c2.gif",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-07T21:50:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3b606aa8a783",
+   "title": "Strata — Qwen4-35B‑A3B на RTX 3070 8 ГБ (102 t/s)",
+   "summary": "Про Страту на Хабре наверняка слышали многие, и многие ее щупали. И про Qwen4 аналогично.",
+   "link": "https://habr.com/ru/articles/1117150/?utm_campaign=1117150&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b0/41/e0/b041e0d46f4750ea82b07ea9b4113a41.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T21:48:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9b4ea3bd6d90",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-07T21:23:35+00:00",
+   "category": "models"
+  },
   {
    "id": "273e3812293b",
    "title": "Sans AI font turns scraped web text into gibberish for AI bots",
@@ -4430,83 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-03T11:18:24+00:00",
    "category": "other"
-  },
-  {
-   "id": "86d61cf1fe2b",
-   "title": "OpenAI в этом году сожжет $45 млрд ради ИИ — на 80 % больше, чем планировалось",
-   "summary": "Расходы OpenAI на развитие искусственного интеллекта растут крайне стремительно. По итогам 2026 года компания может потратить на свою деятельность около $45 млрд — почти вдвое больше, чем рассчитывала ещё в начале года.",
-   "link": "https://3dnews.ru/1152135",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152135/openai.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T11:18:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "8502ef0246f9",
-   "title": "Canva сократила расходы на ИИ для проверки изображений на 85%",
-   "summary": "Австралийская компания Canva, предоставляющая инструменты для дизайна, сократила расходы на использование искусственного интеллекта на 85%.",
-   "link": "https://habr.com/ru/articles/1115478/?utm_campaign=1115478&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/37/2b/5b/372b5bf6d4e39a668a758404a2159915.jfif",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T11:17:24+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "cabad0a4eef3",
-   "title": "Почему API для агента — не то же самое, что API для человека: навигация вместо дерева файлов",
-   "summary": "Я Виктор Косымов, AI-архитектор в AGIMA.",
-   "link": "https://habr.com/ru/companies/agima/articles/1115486/?utm_campaign=1115486&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115486/e26442777b9981f95e18c9a4fb80e519/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T11:05:07+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e77b74b6f74c",
-   "title": "Как не стать «мясным прокси»: шесть метанавыков для работы с ИИ",
-   "summary": "Однажды мне прислали «персональное» письмо. Оно начиналось со слов «Здравствуйте, [Имя]!». Спасибо, конечно, но меня зовут по-другому.",
-   "link": "https://habr.com/ru/companies/cloud_ru/articles/1115154/?utm_campaign=1115154&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/44/2f/7c/442f7c7ba1b830398434d51bdc7d78db.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T11:00:23+00:00",
-   "category": "other"
-  },
-  {
-   "id": "5937af6cc221",
-   "title": "Самолечение CI/CD через nested pipeline: 6 сканеров, AI-триаж и обязательный human-gate",
-   "summary": "Наверное, нет DevOps-инженера, который бы не старался внедрить сканеры уязвимостей прямо в CI/CD.",
-   "link": "https://habr.com/ru/articles/1115400/?utm_campaign=1115400&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115400/1403f77147335304ca267a64b0e62d77/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T10:49:11+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7fd94f59506e",
-   "title": "Robotics & Physical AI: можно ли заработать на роботах?",
-   "summary": "Привет! Меня зовут Саша Журавлев. Я венчурный инвестор и основатель фонда Mento VC.",
-   "link": "https://habr.com/ru/articles/1115472/?utm_campaign=1115472&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a5/5f/58/a55f5889056e006f5ac409d215200c42.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T10:42:17+00:00",
-   "category": "business"
-  },
-  {
-   "id": "73df32e1d004",
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving…",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-03T10:28:30+00:00",
-   "category": "policy"
   }
  ]
 }
