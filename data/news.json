@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:13:30.735229+00:00",
+ "updated": "2026-12-07T05:27:52.154839+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "f0edab00730e",
+   "title": "Агент системного аналитика в VS Code: Kilo Code и память проекта без сложной инфраструктуры",
+   "summary": "Статья показывает, как собрать минимальный рабочий цикл ИИ-агента для системного аналитика: редактор VS Code, расширение Kilo Code, модель по API и два текстовых файла памяти проекта.",
+   "link": "https://habr.com/ru/articles/1116712/?utm_campaign=1116712&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/00/bb/76/00bb76c2ade776d9bfdc816f0f0580a9.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T05:16:22+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c983cba658d2",
+   "title": "Apple Watch с функцией Siri Recap генерируют конспекты разговоров чужих людей",
+   "summary": "Журналист издания 404 Media Джозеф Кокс (Joseph Cox) протестировал функцию Siri Recap в бета‑версии watchOS 27.3.",
+   "link": "https://habr.com/ru/articles/1116710/?utm_campaign=1116710&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e4/1c/53/e41c53406c129ddb082dd6d4e35b4d20.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-07T05:14:45+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "ef9468af7f1d",
+   "title": "Илон Маск объявил о начале эпохи сингулярности: миллиарды роботов и всеобщий доход уже через 5–10 лет",
+   "summary": "Человечество получит беспрецедентный уровень благосостояния и так называемый «всеобщий эпический доход». Илон Маск в подкасте блогера Тима Пула, что человечество уже вступило в эпоху сингулярности ИИ.",
+   "link": "https://www.ixbt.com/news/2026/12/07/ilon-mask-obieiavil-o-nacale-epoxi-singuliarnosti-milliardy-robotov-i-vseobshhii-doxod-uze-cerez-5-10-let.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751347/media-5245e5fab37dd2a451bbb70ee1cb01d214c612513760560aa4de6a4fab28f161.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-07T05:01:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "2a135b1f4afa",
+   "title": "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера",
+   "summary": "Разработчик Александр Горпинич подключил Claude к квадрокоптеру Ryze Tello и поручил LLM найти определённую картину в комнате.",
+   "link": "https://habr.com/ru/articles/1116708/?utm_campaign=1116708&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/67/83/65/6783653ec8669831359022e69e57a9ad.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-07T04:23:33+00:00",
+   "category": "models"
+  },
   {
    "id": "91e7338635d0",
    "title": "Создаём 3 д‑миниатюрки от картинки до печати",
@@ -4463,50 +4507,6 @@
    "lang": "en",
    "date": "2026-12-02T14:35:00+00:00",
    "category": "tools"
-  },
-  {
-   "id": "18d7c136aad5",
-   "title": "Вышла модель для глубоких исследований — DR Tulu 2",
-   "summary": "1 декабря 2026 года исследовательский институт Allen Institute for AI (Ai2) выпустил модель DR Tulu 2 — агента, способного проводить большие исследования.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1114986/?utm_campaign=1114986&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/db/b0/07/dbb00776bcf3f450dc103324bf45bc1a.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-02T14:30:58+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0497202c14d6",
-   "title": "OpenAI just dropped the cost of Dots by $80 a month",
-   "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-02T14:30:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "b5063fb1b0e0",
-   "title": "Zero Trust для машин: как контролировать цифровых сотрудников",
-   "summary": "К корпоративным ресурсам обращаются не только люди. Микросервисы, приложения и ИИ-агенты тоже получают учётные данные и права доступа.",
-   "link": "https://habr.com/ru/companies/clearway/articles/1115146/?utm_campaign=1115146&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b4/97/e6/b497e6b98064fb25db01553f92ae6fba.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-02T14:12:02+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "b8d920698c57",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-   "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-02T14:00:00+00:00",
-   "category": "models"
   }
  ]
 }
