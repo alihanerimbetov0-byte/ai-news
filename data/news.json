@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:21:23.731575+00:00",
+ "updated": "2026-12-08T19:15:22.989929+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,127 @@
   }
  ],
  "items": [
+  {
+   "id": "37e46f30a7a8",
+   "title": "Прокуратура США обвинила скандальную Megaspeed в контрабанде ИИ-серверов Nvidia в Китай",
+   "summary": "Американская прокуратура обвинила китайского предпринимателя Шувэя Шао (Shuwei Shao) в организации незаконных поставок ИИ-серверов с ускорителями Nvidia в Китай.",
+   "link": "https://3dnews.ru/1152358",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152358/NVIDIA_DGX_SuperPOD_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T18:58:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "11ea0f3918f7",
+   "title": "[Перевод] State of AI 2026 от OpenRouter: анализ 3,13 квадриллиона токенов",
+   "summary": "OpenRouter опубликовали годовой отчёт State of AI 2026 , собранный на основе 3,13 квадриллиона токенов и 209,3 млрд запросов с декабря 2025 по ноябрь 2026 года.",
+   "link": "https://habr.com/ru/articles/1117654/?utm_campaign=1117654&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/12/26/ad/1226adc440698ef31a3e6d78122be330.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-08T18:50:29+00:00",
+   "category": "business"
+  },
+  {
+   "id": "c8c764fe443b",
+   "title": "Nothing выпустила ИИ-наушники Ear (note), которые запоминают рабочие встречи и превращают разговоры в задачи",
+   "summary": "Nothing представила беспроводные наушники Ear (note), ориентированные на запись рабочих встреч, расшифровку разговоров и обработку информации с помощью искусственного интеллекта.",
+   "link": "https://3dnews.ru/1152354",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152354/476856.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T18:45:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "6470e15d4f3e",
+   "title": "Google выпустила Nano Banana 3: нейросеть научилась редактировать изображения по слоям",
+   "summary": "Google представила Nano Banana 3 — новую версию ИИ-модели для генерации и редактирования изображений.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1117650/?utm_campaign=1117650&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9b/8c/89/9b8c897e27e0e661ae10d4435b381b32.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T18:28:54+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4904b6c2b0b1",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift…",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-08T18:21:20+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bb345b4a38dd",
+   "title": "Понятие «Технологии искусственного интеллекта» в нормативных актах РФ: дополнение",
+   "summary": "Начало – тут (так изначально не задумывалось, но так получилось).",
+   "link": "https://habr.com/ru/articles/1117646/?utm_campaign=1117646&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117646/6f4dd09e94ad4a0c96fb6e437ef87858/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T18:07:30+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ccbd5e3cd687",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T18:04:02+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "e4c50447247e",
+   "title": "ИИ самый лучший продажник себя",
+   "summary": "Мне так много рассказывали что ChatGPT начинает сама советовать как себя применять для бизнеса и тд. Я столько этих историй слышал. Но сегодня меня вот такое встретило:",
+   "link": "https://habr.com/ru/articles/1117638/?utm_campaign=1117638&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b9/8c/e3/b98ce341d27d87370e0c5d50d0384aba.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T18:00:10+00:00",
+   "category": "other"
+  },
+  {
+   "id": "e76e2cccc9cd",
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently.",
+   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-08T18:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "fe45116b5387",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T18:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "2856f9b624bb",
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "summary": "Anyone looking to buy a new car could pay higher prices because of the global semiconductor shortage driven by AI data centers.",
+   "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-08T17:53:05+00:00",
+   "category": "hardware"
+  },
   {
    "id": "623145ed06b9",
    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -195,6 +316,17 @@
    "lang": "en",
    "date": "2026-12-08T17:00:00+00:00",
    "category": "tools"
+  },
+  {
+   "id": "aba798d2b850",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "summary": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-12-08T17:00:00+00:00",
+   "category": "models"
   },
   {
    "id": "5c90bf363913",
@@ -998,6 +1130,17 @@
    "lang": "ru",
    "date": "2026-12-08T08:00:40+00:00",
    "category": "other"
+  },
+  {
+   "id": "cc87b25e8611",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-08T08:00:00+00:00",
+   "category": "models"
   },
   {
    "id": "3358cd0bd0e0",
@@ -4364,149 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-04T08:53:00+00:00",
    "category": "research"
-  },
-  {
-   "id": "bf0f0b5a1878",
-   "title": "Сбер запустил первый в мире ИИ-переводчик непрерывной русской жестовой речи",
-   "summary": "Сейчас приложение доступно на Android, версия для iOS ожидается до конца года Сбер представил мобильное приложение « Мира », которое с помощью искусственного интеллекта переводит русский жестовый язык (РЖЯ) в текст и…",
-   "link": "https://www.ixbt.com/news/2026/12/04/sber-zapustil-pervyi-v-mire-ii-perevodcik-nepreryvnoi-russkoi-zestovoi-reci.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750384/ai-image-npkv2gh4xgxdig2t2f8cxpmb.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-04T08:35:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "2f182662c7ba",
-   "title": "Qwen4 и MiniMax M4: две новые MoE-модели с контекстом на миллион токенов",
-   "summary": "Alibaba выпустила Qwen4-35B-A3B, а MiniMax представила M4 — мультимодальную модель на 2,74 трлн параметров. Обе используют архитектуру Mixture of Experts (MoE) и поддерживают контекстное окно до 1 млн токенов.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1115790/?utm_campaign=1115790&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115790/b414dfcef88b3e25820f03f7c6dd3fc8/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T08:13:20+00:00",
-   "category": "models"
-  },
-  {
-   "id": "cc0bf4278138",
-   "title": "Впервые в истории нейросети научились создавать видео в Dolby Vision. Пионером стала Kling AI",
-   "summary": "У создателей контента теперь больше свободы Компания Kling AI объявила о внедрении технологии Dolby Vision в свой сервис генерации видео с помощью искусственного интеллекта.",
-   "link": "https://www.ixbt.com/news/2026/12/04/vpervye-v-istorii-neiroseti-naucilis-sozdavat-video-v-dolby-vision-pionerom-stala-kling-ai.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750357/media-40b6151b37b6f283a0284ccb1c88314f3722aeaa759c25b2b9cafdd8ef74e256.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-04T08:10:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "491b47a3608b",
-   "title": "Кто кого в этом танце? Разбираемся, что мешает нейронкам писать человечнее",
-   "summary": "Написанное нейросетью чаще всего ощущается неестественно. Даже если тема хороша и крайне интересна читателю — читатели узнаю́т ИИ-слог, как узнаю́т стиль известных авторов художественной литературы.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1108900/?utm_campaign=1108900&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/72/f6/68/72f668cacd4a3137ca80f7ee18c5e828.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T08:05:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a3b396f3f3d4",
-   "title": "Одна рукопись — семь загрузок, или как на самом деле пишут дипломы современные студенты",
-   "summary": "Мы делаем систему проверки научных и студенческих работ — «Думейт». Через нее проходит большой поток русскоязычных рукописей, и каждый документ получает долю текста с признаками генеративного ИИ.",
-   "link": "https://habr.com/ru/companies/domate/articles/1115684/?utm_campaign=1115684&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1c/c8/c8/1cc8c8f80f4fec70c8e7a17d3f81cf79.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T08:00:51+00:00",
-   "category": "research"
-  },
-  {
-   "id": "ad14524e6ece",
-   "title": "Yandex Security запустила ИИ‑пентестера для автоматического поиска уязвимостей в IT‑инфраструктуре",
-   "summary": "Yandex Security (входит в Yandex B2B Tech) запустила Yandex AI Pentester — решение для непрерывного тестирования IT‑инфраструктуры на проникновение.",
-   "link": "https://habr.com/ru/articles/1115786/?utm_campaign=1115786&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115786/606d8e45fce96500fd5fb74e268a4479/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T08:00:13+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "f8c8f943fdf0",
-   "title": "Нейроагенты спустя время: как они повлияли на найм, на стили программирования и на наш мозг",
-   "summary": "Являясь активным коммерческим разработчиком уже около 10 лет, я неизбежно наблюдал за тем, как меняются инструменты разработки.",
-   "link": "https://habr.com/ru/companies/megafon/articles/1115586/?utm_campaign=1115586&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3a/86/0a/3a860a14015d875af5f636687a762bd8.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T07:44:05+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0e8d2ad04c9f",
-   "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
-   "summary": "Сложные режимы Алисы AI, такие как «Действуй!» и «Эксперт», не сводятся к одному вызову модели. За одним запросом может стоять целое дерево агентов, инструментов и моделей, которые работают в разных сервисах.",
-   "link": "https://habr.com/ru/companies/yandex/articles/1115528/?utm_campaign=1115528&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f7/d1/85/f7d185399e7ed08111d769c6fbabb77c.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T07:03:15+00:00",
-   "category": "models"
-  },
-  {
-   "id": "12ddce7b4743",
-   "title": "Локальная LLM на домашнем железе в конце 2026: считаем память и скорость до покупки видеокарты",
-   "summary": "Перед покупкой видеокарты под локальную модель полезно посчитать три вещи: сколько места займут веса, сколько съест контекст и с какой скоростью модель будет писать. Всё это считается на бумаге за пять минут.",
-   "link": "https://habr.com/ru/articles/1111502/?utm_campaign=1111502&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/44/5a/55/445a55796d8a113e9ffd8f31a517db70.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T07:00:46+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4d8dbd0cd4f9",
-   "title": "Представлены очки Xiaomi нового поколения. В подарок предлагают чемодан или трекер Xiaomi Tag",
-   "summary": "Цена пока не сообщается Компания Xiaomi открыла предварительную регистрацию на новое поколение умных очков с искусственным интеллектом.",
-   "link": "https://www.ixbt.com/news/2026/12/04/predstavleny-ocki-xiaomi-novogo-pokoleniia-v-podarok-predlagaiut-cemodan-ili-treker-xiaomi-tag.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750290/media-a86c43fee73a6b8d455929a32b1ae44072ba9163d79346a37a4adb511679aa84.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-04T06:19:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "e4bf73c0f8ca",
-   "title": "Prusa выпустила MCP для управления 3D‑принтерами с помощью LLM",
-   "summary": "Команда Prusa Research запустила Prusa MCP — сервис для управления 3D‑печатью с помощью ChatGPT, Claude и других нейросетевых чат‑ботов.",
-   "link": "https://habr.com/ru/articles/1115762/?utm_campaign=1115762&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/31/01/b0/3101b071268066c0c47a7c58964e4a80.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T06:13:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "fb9c6dde8071",
-   "title": "Вышла Qwen 4–35B‑A3B: 1 млн. токенов контекста, открытые веса и новая архитектура",
-   "summary": "4 декабря 2026 года команда Qwen представила Qwen4-35B-A3B — первую модель нового поколения с открытыми весами, лицензией Apache 2.0, нативной мультимодальностью и контекстным окном более миллиона токенов.",
-   "link": "https://habr.com/ru/articles/1115760/?utm_campaign=1115760&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115760/1b9fcb93173e7705d6ff80d25f77871e/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T06:08:50+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5445e217db14",
-   "title": "Правдоподобно ≠ правильно: как ревьюить код, написанный ИИ",
-   "summary": "Если вы уже генерировали код с помощью ИИ, то, скорее всего, знаете: на первый взгляд такой код выглядит вполне нормально, но нередко оказывается некорректным.",
-   "link": "https://habr.com/ru/companies/korus_consulting/articles/1114688/?utm_campaign=1114688&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/57/77/3f/57773f3bf0d7178a0a638f715c44f8db.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T06:00:36+00:00",
-   "category": "other"
   }
  ]
 }
