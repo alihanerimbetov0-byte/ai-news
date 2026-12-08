@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:18:32.836173+00:00",
+ "updated": "2026-12-08T07:35:14.518864+00:00",
  "categories": [
   {
    "id": "models",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "MIT Tech Review",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "2d8dadf47373",
+   "title": "Сэм Альтман: человечество находится на пороге технологической сингулярности",
+   "summary": "Человечество приблизилось к порогу технологической сингулярности, заявил гендиректор OpenAI Сэм Альтман (Sam Altman).",
+   "link": "https://3dnews.ru/1152322",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152322/openai.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T07:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "3ab6724a2ac9",
+   "title": "101 задача, 9 моделей, 1 126 ответов — всё открыто: как LLM ошибаются молча",
+   "summary": "Девять модельных линеек, 101 задача, 1 126 ответов — и только машинные проверки при temperature=0, без оценок «нравится / не нравится». Главное открытие оказалось не в рейтинге.",
+   "link": "https://habr.com/ru/articles/1117206/?utm_campaign=1117206&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f3/e3/38/f3e3387238e1bcbd6047147511eb1ce4.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T06:51:29+00:00",
+   "category": "models"
+  },
+  {
+   "id": "754b6103fdd1",
+   "title": "Разработка с ИИ-агентами: за что мы платим после генерации",
+   "summary": "С появлением агентов изменилась стратегия разработки, и жить по-старому уже не получается. Я вижу это и в своих открытых проектах, и в большой разработке, где в процессе участвуют десятки инженеров.",
+   "link": "https://habr.com/ru/articles/1115646/?utm_campaign=1115646&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2f/be/80/2fbe80541941088c63194c4213e2474a.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T06:30:32+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "e760fbeb92ce",
+   "title": "Мы доверили шахматную партию ChatGPT и DeepSeek. Один из них уверенно привёл нас к поражению",
+   "summary": "В обной из недавних командировок мы с коллегами решили выяснить, какая нейросеть лучше играет в шахматы. Дело кстати было в кальянке, внезапно.",
+   "link": "https://habr.com/ru/articles/1117198/?utm_campaign=1117198&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a6/6b/9a/a66b9a195016ba64489850c6a4895e32.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T06:11:29+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ce09b8a24780",
+   "title": "Альпёге заявил о решении abc-гипотезы. Что лежит в 41 файле Lean",
+   "summary": "Левент Альпёге сообщил о результатах по abc, Войте и задаче Сколема, полученных при помощи Claude. В архиве 41 файл Lean, и каждый заканчивается sorry.",
+   "link": "https://habr.com/ru/articles/1117186/?utm_campaign=1117186&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117186/430dd298c0d2a022c3dd9c83adc13ca0/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T05:30:42+00:00",
+   "category": "models"
+  },
   {
    "id": "9ac6ec6c3191",
    "title": "«Мы находимся на пороге сингулярности». Сэм Альтман заявил, что ИИ сможет создать космические лифты и нанороботов",
@@ -139,6 +194,17 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-08T03:17:42+00:00",
+   "category": "other"
+  },
+  {
+   "id": "58b934a41ffd",
+   "title": "Post-quantum SSH on the Hub",
+   "summary": "",
+   "link": "https://huggingface.co/blog/ssh-post-quantum",
+   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-08T00:00:00+00:00",
    "category": "other"
   },
   {
@@ -4441,72 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-03T13:01:15+00:00",
    "category": "other"
-  },
-  {
-   "id": "3ce592b21064",
-   "title": "Delta Lake без привязки к Databricks: Spark, Flink, Trino и delta-rs",
-   "summary": "Привет, Хаброжители! У вас больше миллиона строк данных. Казалось бы, что может пойти не так?",
-   "link": "https://habr.com/ru/companies/piter/articles/1115502/?utm_campaign=1115502&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c9/9a/8a/c99a8a2837dbbbf4e121905f824e8d69.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-03T12:33:33+00:00",
-   "category": "other"
-  },
-  {
-   "id": "0b3b6cd5b942",
-   "title": "StepFun выпустила ИИ-модель Step 5 с 600 млрд параметров и контекстом на миллион токенов",
-   "summary": "Новая флагманская модель заметно прибавила в программировании и агентных задачах, одновременно сократив расход токенов Китайская компания StepFun представила Step 5 — флагманскую модель для программирования, автономных…",
-   "link": "https://www.ixbt.com/news/2026/12/03/stepfun-vypustila-ii-model-step-5-s-600-mlrd-parametrov-i-kontekstom-na-million-tokenov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749965/media-64b5cf8baac1d9d164792bd02503846df0f58fec5bfc131fe94f6b6fc166a67b.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T12:05:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f6e1265adffc",
-   "title": "Дезагрегированный инференс в деле — NVIDIA и Cerebras объединяют GPU и пластинчатые чипы",
-   "summary": "NVIDIA и Cerebras Systems заключили стратегическое соглашение о совместной работе в области инференса ИИ.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1114906/?utm_campaign=1114906&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6d/03/ca/6d03ca3a8327f75a78fee51e1adf74bc.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T12:00:27+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "5d4251acd25e",
-   "title": "Шифрование всё-таки сломали? Власти США и бигтехи призвали срочно менять криптографию после открытий ИИ, о которых пока молчат",
-   "summary": "ИИ, похоже, действительно научился взламывать популярные методы шифрования.",
-   "link": "https://3dnews.ru/1152130",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152130/pqc.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T12:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ec02305e0a9f",
-   "title": "How we measure alignment",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "link": "https://openai.com/index/how-we-measure-alignment",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-03T12:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "3b2ed1e3d46f",
-   "title": "Tencent представила ИИ для создания 3D-моделей с геометрией до 2 млн полигонов и текстурами 8K",
-   "summary": "Hy3D 3.6 генерирует детализированные объекты по изображениям, включая персонажей, одежду и сложные конструкции, и формирует материалы для профессиональной работы с 3D-графикой Tencent выпустила новую версию генеративной…",
-   "link": "https://www.ixbt.com/news/2026/12/03/tencent-predstavila-ii-dlia-sozdaniia-3d-modelei-s-geometriei-do-2-mln-poligonov-i-teksturami-8k.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1749954/media-758dd4bad287fb2f8fd6741133f796a6d63ec054f1740d8401a9fa3110b76b8d.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T11:58:00+00:00",
-   "category": "models"
   }
  ]
 }
