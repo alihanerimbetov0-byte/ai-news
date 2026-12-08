@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:24:19.906762+00:00",
+ "updated": "2026-12-08T11:11:45.632815+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "1c988a233c6d",
+   "title": "Nvidia заподозрила утечку ИИ-чипов в Китай ещё в 2025 году — тогда компания начала блокировать сделки с Supermicro",
+   "summary": "Появились новые подробности о показаниях главного юрисконсульта Nvidia Тима Тетера (Tim Teter) в Капитолии на прошлой неделе.",
+   "link": "https://3dnews.ru/1152335",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152335/brecht-corbeel-5nElvwT2LhQ-unsplash1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T11:06:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d225005933e1",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting…",
+   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T11:00:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "fe5239c44c7c",
+   "title": "Голосовой ассистент в операционной: как мы автоматизировали чек-лист хирургической безопасности",
+   "summary": "Привет, Хабр, я Виктор Парфенов, руководитель группы «Прикладные решения ИИ» направления «Искусственный интеллект» ИТ‑холдинга Т1. Чек‑лист хирургической безопасности — штука парадоксальная.",
+   "link": "https://habr.com/ru/companies/T1Holding/articles/1117026/?utm_campaign=1117026&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6d/02/cb/6d02cb130e8f7f7da8147a5d45b96479.gif",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-08T10:38:30+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "349b2d78d182",
+   "title": "Как я сделал шестиминутный анимационный фильм о своём open source проекте за $10–15",
+   "summary": "Для своего open source проекта Chatballs я решил сделать не обычную запись экрана, а полноценный анимационный фильм с четырьмя авторскими персонажами, сюжетом, диалогами, музыкой и демонстрацией реальных интерфейсов…",
+   "link": "https://habr.com/ru/articles/1117368/?utm_campaign=1117368&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3d/ac/2d/3dac2ddc2a3b01a03caac3d93e18a226.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T10:35:47+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ff13393f81ff",
+   "title": "От чата к агентной разработке: первые шаги с DeepSeek Harness",
+   "summary": "Как-то я вёл внутренний митап об ИИ в разработке. В какой-то момент один из коллег написал в чат: «С чего вообще начать работу с агентами?» Я удивился, ведь он уверенно пишет код и проектирует системы.",
+   "link": "https://habr.com/ru/companies/alfa/articles/1117288/?utm_campaign=1117288&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2d/58/56/2d5856c08353127c0fd536229b945cad.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T10:32:25+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f10b45ff01b9",
+   "title": "Один CTO и триста ИИ-агентов. Победа meat proxy?",
+   "summary": "В последнее время все чаще ощущаю, что обыватели либо излишние паникеры представляют себе образ компании, в которой сидит один CTO, триста ИИ-агентов выполняют работу семисот разработчиков.",
+   "link": "https://habr.com/ru/articles/1117364/?utm_campaign=1117364&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117364/d3e0a6a470c51326db4b06f2326c8e59/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T10:30:24+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "ad68727850ba",
+   "title": "Когда память агента не влезает в окно: RLM в Hermes на практике",
+   "summary": "Под прошлой статьёй про память агента мне задали очень правильный вопрос.",
+   "link": "https://habr.com/ru/articles/1117344/?utm_campaign=1117344&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a4/6e/2a/a46e2afb48c0cd397472d75756ced0b2.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-08T10:06:45+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "d82bbb96e152",
+   "title": "Почему каждый раз мы пишем одно и то же приложение",
+   "summary": "Почему мы все пишем одно и тоже приложение. Как из табуретки рождается раз за разом металлургический завод? Для любого ИИ-агенты, мы пишем: Чат, авторизация, история, агентный цикл, интеграции с LLM.",
+   "link": "https://habr.com/ru/articles/1117158/?utm_campaign=1117158&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5a/25/fe/5a25fe79ef69c24b8049691b16b396d7.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T09:59:39+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f98d8ac97526",
+   "title": "«Орды орков у ворот. Нужно удержать оборону»: SQLite 3.54.1 стала последней, полностью написанной человеком",
+   "summary": "Создатель SQLite Ричард Хипп (D. Richard Hipp, DRH) сообщил , что версия СУБД SQLite 3.54.1 является последним релизом SQLite, созданным человеком от начала и до конца.",
+   "link": "https://habr.com/ru/articles/1117338/?utm_campaign=1117338&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/19/d5/5f/19d55f60599f14cfe7a3e5e1663c9862.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T09:55:46+00:00",
+   "category": "models"
+  },
   {
    "id": "0812a3898a58",
    "title": "Китайские контрабандисты нашли новый путь к ИИ-чипам Nvidia — теперь через Европу",
@@ -4408,105 +4507,6 @@
    "lang": "en",
    "date": "2026-12-03T15:17:42+00:00",
    "category": "tools"
-  },
-  {
-   "id": "79ba6ee54a20",
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid…",
-   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-03T15:16:24+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "3f3b0fb39fe2",
-   "title": "Tesla отказалась от разработки автомобильного чипа AI4.5 из-за безумных цен на память",
-   "summary": "Tesla вынуждена отказаться от разработки чипа ИИ следующего поколения под кодовым названием AI4.5 для автомобильной отрасли.",
-   "link": "https://3dnews.ru/1152148",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152148/tesla-logo-car-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T15:09:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "411b6144846a",
-   "title": "Второй аналитик на проекте: как ИИ перестал быть игрушкой",
-   "summary": "Привет, Хабр! На нашем ИТ-митапе для технического комьюнити руководитель группы аналитиков в ГК «Корус Консалтниг» рассказал, как за два года ИИ прошёл путь от игрушки до полноценного помощника тимлида.",
-   "link": "https://habr.com/ru/companies/infotecs_tech/articles/1115496/?utm_campaign=1115496&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/78/ad/c5/78adc525554f5a0af7845ec7fd53a170.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T15:07:41+00:00",
-   "category": "other"
-  },
-  {
-   "id": "5e6ab1f876d7",
-   "title": "Claude ворвался туда, где правят открытые модели: Anthropic договорилась с Amazon о локальном запуске закрытого ИИ",
-   "summary": "Платформа Amazon Web Services и компания Anthropic объявили, что корпоративные клиенты теперь смогут запускать ИИ-модели Claude в своих собственных центрах обработки данных.",
-   "link": "https://3dnews.ru/1152146",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152146/691.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T15:07:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0b7f5687130a",
-   "title": "«Развитие превыше всего»: Китай отверг призывы Anthropic и OpenAI притормозить разработку передового ИИ",
-   "summary": "Ведущие китайские специалисты уверены, что стране не следует без необходимости замедлять исследования в сфере искусственного интеллекта.",
-   "link": "https://3dnews.ru/1152144",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152144/china-labor-old-picture-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T15:05:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "d56b770f5c7f",
-   "title": "The head of Zocdoc is preparing for a world without websites",
-   "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments.",
-   "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-03T15:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "c31f3ba7b854",
-   "title": "Что должен помнить ИИ-агент: когда хватает истории чатов, а когда нужна внешняя память",
-   "summary": "«Вспомни, как я люблю оформлять документы». «Покажи, где я попросил это изменить». «Открой версию, которую я утвердил». Для меня это три способа сказать «ты же помнишь?». Для агента — три разных задания.",
-   "link": "https://habr.com/ru/articles/1115632/?utm_campaign=1115632&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/df/92/54/df92548998e6b09f6eaea807c1297b3f.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-03T14:42:46+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "cd518954016d",
-   "title": "Germany's BSI joins US agencies in pushing post-quantum encryption and approves hybrid TLS 1.3 key exchanges",
-   "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also urging a swift transition to quantum-safe…",
-   "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Kryptographie-NSA-BSI-Anthropic.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T14:21:39+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "8bcbe9da3fcb",
-   "title": "Паниковать рано, но готовиться пора: Великобритания установила срок перехода на постквантовое шифрование",
-   "summary": "Пока власти США и крупнейшие технологические компании призывают как можно быстрее перевести интернет на постквантовое шифрование после тревожных открытий в области ИИ, Великобритания считает, что время на подготовку к…",
-   "link": "https://3dnews.ru/1152142",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152142/pqc.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T14:21:00+00:00",
-   "category": "other"
   }
  ]
 }
