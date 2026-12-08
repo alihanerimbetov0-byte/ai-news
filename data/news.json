@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:03:19.684676+00:00",
+ "updated": "2026-12-08T23:12:52.269200+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "Ars Technica",
@@ -108,6 +108,94 @@
   }
  ],
  "items": [
+  {
+   "id": "20245a4e49f5",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T23:06:51+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "7cbd2a27b999",
+   "title": "Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном",
+   "summary": "Microsoft создала семейство ИИ-моделей, которые могут управлять Android-устройством от лица пользователя. Эти модели получили название Sico-GUI и доступны в четырёх вариантах: 0,8 / 2 / 4 / 9 млрд параметров.",
+   "link": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3e/03/d7/3e03d71cade32a7eca9d6c24687c9921.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T22:38:01+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d9303628cab3",
+   "title": "Всемирная история умного дома. Банк тут ни при чём",
+   "summary": "Тысячи лет семейная жизнь двигала технический прогресс от первобытной пещеры до дома с искусственным интеллектом. Семь сцен, семь эпох, семь технических достижений и одна проблема, которую никак не удаётся решить.",
+   "link": "https://habr.com/ru/articles/1117686/?utm_campaign=1117686&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b5/4a/14/b54a14b062cf2e1a66e8568957eb3c53.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T21:57:43+00:00",
+   "category": "other"
+  },
+  {
+   "id": "e94cbfe69674",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-08T21:31:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6651d57d5bc6",
+   "title": "Google научила ИИ редактировать картинки почти как Photoshop — представлена Nano Banana 3",
+   "summary": "Компания Google представила Nano Banana 3 — свою новую и самую точную ИИ-модель для генерации и редактирования изображений.",
+   "link": "https://3dnews.ru/1152366",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152366/nano-banana_blog-header-no-bran.width-1600.format-webp.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T21:13:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4847887451b9",
+   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+   "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research.",
+   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-08T21:03:07+00:00",
+   "category": "models"
+  },
+  {
+   "id": "48883786a3d0",
+   "title": "Новая статья: Обзор ноутбука ASUS Zenbook 14 (UX3480AA) с Copilot+ PC: автономность – это я",
+   "summary": "Сколько времени автономной работы вам нужно от ноутбука? Восьми часов хватит? А, вы трудоголик? Ну тогда 14 часов должно хватить. А, вы собираетесь лететь из Сингапура в Нью-Йорк?",
+   "link": "https://3dnews.ru/1152236",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152236/sm.00_asZB14UX_logo.800.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T21:00:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "af51677e1dae",
+   "title": "Новая статья: Диффузионный ИИ продолжает и выигрывает (кое-где)",
+   "summary": "Авторегрессионные модели чудо как хороши практически для любых задач — за исключением разве что тех, при решении которых всё-таки разумнее опираться на диффузию",
+   "link": "https://3dnews.ru/1151949",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151949/sm.diff-01.800.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T21:00:00+00:00",
+   "category": "models"
+  },
   {
    "id": "2135fd367292",
    "title": "Промпты с точки зрения математики",
@@ -395,6 +483,17 @@
    "category": "tools"
   },
   {
+   "id": "32a73805d662",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-08T18:00:00+00:00",
+   "category": "other"
+  },
+  {
    "id": "2856f9b624bb",
    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
    "summary": "Anyone looking to buy a new car could pay higher prices because of the global semiconductor shortage driven by AI data centers.",
@@ -404,6 +503,17 @@
    "lang": "en",
    "date": "2026-12-08T17:53:05+00:00",
    "category": "hardware"
+  },
+  {
+   "id": "cc95971cfd3e",
+   "title": "ИИ разгадал задачу тысячелетия, но люди не могут прочитать ее решение. Как нейросеть покоряет математику",
+   "summary": "Не поверите, но еще пару лет назад нейросети с трудом решали школьные олимпиады по математике.",
+   "link": "https://habr.com/ru/companies/speshu_ai/articles/1117620/?utm_campaign=1117620&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/26/b5/4b/26b54b05345a3a45e54a10d804798cbe.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T17:22:21+00:00",
+   "category": "other"
   },
   {
    "id": "623145ed06b9",
@@ -4397,116 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-04T12:48:37+00:00",
    "category": "other"
-  },
-  {
-   "id": "a63095da013e",
-   "title": "DoorDash сообщила об утечке данных в результате кибератаки с применением ИИ",
-   "summary": "Компания DoorDash уведомила пользователей об утечке данных: злоумышленники использовали автоматизированные инструменты на базе искусственного интеллекта, чтобы проникнуть в системы компании и похитить информацию.",
-   "link": "https://habr.com/ru/articles/1115950/?utm_campaign=1115950&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1d/67/f7/1d67f71490f578b7580fe59f9f876b6a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T12:47:17+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "74f757c1989b",
-   "title": "Совет брать Python для вайбкодинга устарел к концу 2026 года",
-   "summary": "Совет собирать проекты с нейросетями на Python устарел к концу 2026 года.",
-   "link": "https://habr.com/ru/articles/1115970/?utm_campaign=1115970&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4f/01/56/4f0156038add32510b69936d4236eaed.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T12:29:24+00:00",
-   "category": "other"
-  },
-  {
-   "id": "462b3005ba8c",
-   "title": "Итоги рекордного сезона Сбера «Код будущего». Какой будет разработка завтра?",
-   "summary": "ИИ пишет код — этим уже никого не удивишь. В сезоне «Код будущего» мы выясняли, что будет дальше, по мнению хабравчан. Сбер, Хабр и авторы площадки коллективно открыли дверь в будущее разработки.",
-   "link": "https://habr.com/ru/specials/1115918/?utm_campaign=1115918&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/be/df/24/bedf24b0bbf651e6c548dbc2f4e17a85.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T12:23:04+00:00",
-   "category": "other"
-  },
-  {
-   "id": "22ab48edd2e4",
-   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-   "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning.",
-   "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/chrome_browser.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-04T12:21:26+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d344f882119e",
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea.",
-   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-04T12:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "052156367f17",
-   "title": "[Перевод] Недоверенный код с настоящими ключами: как OpenShell изолирует ИИ-агентов в Kubernetes",
-   "summary": "ИИ-агенты запускают командные оболочки, устанавливают пакеты, читают файлы и открывают сетевые соединения, часто по тексту, который минутой раньше получили из интернета.",
-   "link": "https://habr.com/ru/companies/vktech/articles/1115874/?utm_campaign=1115874&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/0d/62/8d/0d628dd3a1026b25b4804fd831590291.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T11:59:09+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "72706adf2733",
-   "title": "Стартапы приходят ко мне умирать (и это лучшее, что с ними случается)",
-   "summary": "TL;DR Я делаю рабочие веб‑приложения для чужих идей за 10–20 минут (раньше это занимало неделю).",
-   "link": "https://habr.com/ru/articles/1115930/?utm_campaign=1115930&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6b/01/0a/6b010a07e778d568455b5ae1c9845377.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T11:58:13+00:00",
-   "category": "business"
-  },
-  {
-   "id": "6ee7d2185778",
-   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-   "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images.",
-   "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/instagram_ai_images.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-04T11:38:39+00:00",
-   "category": "other"
-  },
-  {
-   "id": "fd6785a99350",
-   "title": "Что сейчас происходит в сфере регулирования ИИ в России",
-   "summary": "Привет, Хабр! Я Кирилл Дьяков, руководитель центра правового сопровождения и корпоративного права MWS AI и автор канала Diakoff in Law Life.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1115894/?utm_campaign=1115894&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cf/b0/a5/cfb0a588081f7b0be6dcac4fb7424db6.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T11:32:45+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "673f56c2e6a3",
-   "title": "Разработчика неофициального порта GTA VI для ПК арестовали за трату токенов в Claude",
-   "summary": "Разработчика неофициального порта Grand Theft Auto VI для ПК под названием Leonida Legacy арестовали за использование уязвимости в системе искусственного интеллекта Claude, которая позволяла обойти ограничения на…",
-   "link": "https://habr.com/ru/articles/1115910/?utm_campaign=1115910&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/eb/1d/5c/eb1d5c4ae833d8aee83e4b8480b79738.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T11:31:35+00:00",
-   "category": "models"
   }
  ]
 }
