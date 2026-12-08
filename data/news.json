@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:12:12.093441+00:00",
+ "updated": "2026-12-08T05:18:32.836173+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "9ac6ec6c3191",
+   "title": "«Мы находимся на пороге сингулярности». Сэм Альтман заявил, что ИИ сможет создать космические лифты и нанороботов",
+   "summary": "Глава OpenAI признал, что предсказать развитие технологий даже на три года вперед становится все сложнее, и призвал ограничить возможности саморазвития искусственного интеллекта.",
+   "link": "https://www.ixbt.com/news/2026/12/08/my-naxodimsia-na-poroge-singuliarnosti-sem-altman-zaiavil-cto-ii-smozet-sozdat-kosmiceskie-lifty-i-nanorobotov.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751800/media-e9f028880eba6c66bb02b222943b753b89368fe5b04db94825256f40d7596943.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-08T04:44:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a9a7588b5e36",
+   "title": "Разработчик обучил нейросеть узнавать шахматистов по времени хода",
+   "summary": "Разработчик Vercel Эндрю Хили (Andrew Healey) в качестве эксперимента обучил нейросеть распознавать шахматистов по показаниям таймера ходов. В результате модель узнавала игроков только в 34,1% случаев.",
+   "link": "https://habr.com/ru/articles/1117176/?utm_campaign=1117176&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1d/84/40/1d8440de2eb57ee968bbe4c2a8b56ddc.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T03:33:32+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a2b5728e6955",
+   "title": "Про соотношение цены ПО/железа",
+   "summary": "Я помню, как в какой-то старой ещё наверное советской книжке про историю вычислительной техники вычитал интересную статистику: с течением времени, начиная с появления первых компьютеров, стоимость железа неуклонно…",
+   "link": "https://habr.com/ru/articles/1117174/?utm_campaign=1117174&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117174/b6bd1610299dd1f7c5af3f27963df7b2/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T03:17:42+00:00",
+   "category": "other"
+  },
   {
    "id": "b9c85b8a1882",
    "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -4473,39 +4506,6 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-03T11:58:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5b73b0b8bbdd",
-   "title": "Родители подали в суд на Google из-за Gemini в школе: школьники с чат-ботом хуже сдают экзамены",
-   "summary": "В США родители подали в суд на Google за то, что Gemini появился в школьных аккаунтах детей без их согласия. История важная и для родителей, и для тех, кто делает ИИ-продукты для учёбы.",
-   "link": "https://habr.com/ru/companies/syntx_ai/articles/1115408/?utm_campaign=1115408&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/20/ca/5e/20ca5e38e5d0b4aa64411abcbfabad32.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-03T11:49:12+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6f31824b21a4",
-   "title": "Perplexity обнаружила пытавшегося украсть токены автономного ИИ‑хакера",
-   "summary": "В Perplexity рассказали , что в конце октября — начале ноября злоумышленник задействовал автономного агента на базе большой языковой модели для атаки на инфраструктуру компании, чтобы получить учётные данные для доступа…",
-   "link": "https://habr.com/ru/articles/1115504/?utm_campaign=1115504&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8c/4f/94/8c4f942acdc6dcc2ab4caf1f8c1e65c2.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T11:37:26+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3607c5f6d9a1",
-   "title": "Модель запустили, а что дальше? Выбираем между Bare Metal, виртуализацией и Kubernetes",
-   "summary": "Запустить большую языковую модель на сервере с GPU можно за один день.",
-   "link": "https://habr.com/ru/companies/orion_soft/articles/1115500/?utm_campaign=1115500&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d4/fc/a3/d4fca3a181d54aed163699e0cb2c4072.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T11:21:23+00:00",
    "category": "models"
   }
  ]
