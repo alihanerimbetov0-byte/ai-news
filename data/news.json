@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:19:36.847101+00:00",
+ "updated": "2026-12-08T17:21:23.731575+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,22 +34,22 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "DeepMind",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 6
+   "count": 8
   },
   {
    "source": "Hugging Face",
@@ -108,6 +108,226 @@
   }
  ],
  "items": [
+  {
+   "id": "623145ed06b9",
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "summary": "Google's summer AI drought is well and truly over. After releasing a spate of text and audio models , the company is now returning to images following its early 2026 Nano Banana 2 release.",
+   "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-08T17:14:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "45a9775c9fd2",
+   "title": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100",
+   "summary": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100 Обычный чекпоинт Qwen/Qwen3.8-27B в BF16 занимает 51 ГБ в видеопамяти и физически не помещается ни на RTX 4090 (24…",
+   "link": "https://habr.com/ru/articles/1117610/?utm_campaign=1117610&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/27/30/1b/27301b71f9f3e3ed37756d395a0f572d.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-08T17:02:47+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ff8d7327501c",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T17:00:38+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "2bf5ef28f4dd",
+   "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T17:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6ba31eae9ec8",
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app.",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-08T17:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6beea8712156",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-08T17:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2539737451c2",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-08T17:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "157a272d44b6",
+   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+   "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+   "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+   "image": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-08T17:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "5c90bf363913",
+   "title": "Alibaba представила ИИ-видеогенератор HappyWan — он создаёт ролики длиной до 45 секунд",
+   "summary": "Alibaba представила первую, по её заявлению, модель искусственного интеллекта, способную генерировать видео длиной до 45 секунд — это на 50 % больше, чем у предыдущей версии. Источник изображения: alibabagroup.com",
+   "link": "https://3dnews.ru/1152349",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152349/alibaba.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T16:54:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "378913b4a47b",
+   "title": "Microsoft призвала запретить ИИ, угрожающий защите интернета, — и взять передовые модели под государственный контроль",
+   "summary": "Microsoft призвала правительства взять под контроль разработку передовых моделей ИИ, в том числе ввести запрет на внедрение технологий, способных взламывать шифрование.",
+   "link": "https://3dnews.ru/1152348",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152348/microsoft-3dnews.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-08T16:53:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4a5a2b1e18a3",
+   "title": "Харнесс одибиливает LLM",
+   "summary": "Сегодня утром пришла рассылка на почту от HF, я, обычно, ознакамливаюсь с содержимым, если на первых трех местах есть что-то по моим интересам. И что же я увидел сегодня? Узнать",
+   "link": "https://habr.com/ru/articles/1117600/?utm_campaign=1117600&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117600/0513624aee26f2a6147f8e6ff96c75f2/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T16:42:08+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1f964cd63f1d",
+   "title": "Детектор турецкого придрался к нашему словарю: какой крымскотатарский «правильный»",
+   "summary": "В четвёртой статье я написал, что мне неважно, кто написал текст, человек или машина, лишь бы это был чистый, правильный крымскотатарский язык. Под той статьей один читатель зацепился именно за это слово.",
+   "link": "https://habr.com/ru/articles/1117594/?utm_campaign=1117594&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ca/70/8f/ca708f4a1be3602d7dd904d2e5f558d0.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T16:40:50+00:00",
+   "category": "other"
+  },
+  {
+   "id": "213deb32cd8e",
+   "title": "[Перевод] Как спроектировать кластер для LLM с триллионами параметров на 100 000 одновременных потоков",
+   "summary": "Я перевел статью Фарида Хана о том, как из памяти на один запрос получается расчет на 21 стойку.",
+   "link": "https://habr.com/ru/companies/cloud_ru/articles/1117354/?utm_campaign=1117354&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d6/1d/9c/d61d9c011127f6172c400beca628a693.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-08T16:30:03+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3ada4fa2cce0",
+   "title": "Корпоративный бот на графах знаний помнил всё. Мои проекты в него не влезали",
+   "summary": "Сначала был корпоративный OmnesBot: Python, OneKE, граф знаний KAG на OpenSPG, роли и ветки. Он помнил всё про работу и ничего про мои проекты.",
+   "link": "https://habr.com/ru/articles/1117586/?utm_campaign=1117586&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/74/6b/29/746b29c1090e90a4b5f146c334bafd25.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T16:26:06+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d2609df0e005",
+   "title": "Что останется от гитары, если убрать вокал? Сравниваем три минусовки",
+   "summary": "Мы свели гитару и голос из двух отдельных записей, а потом разделили один и тот же микс на Android, на устройстве Apple и в облаке. Какая из трёх минусовок лучше сохранила гитару?",
+   "link": "https://habr.com/ru/articles/1117524/?utm_campaign=1117524&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/68/86/df/6886df621463c3cef2a68200f52e5920.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-08T16:07:29+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "e4b89381288c",
+   "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T16:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "330596fd3a77",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T16:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "168f06d52528",
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock.",
+   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-08T16:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "dd2c7da6bb0e",
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T15:47:40+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "0b5b3ee92d12",
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T15:41:08+00:00",
+   "category": "business"
+  },
   {
    "id": "670242b0199a",
    "title": "ИИ-агент и Vaultwarden: почему я отказался от bw serve и как отучил MCP-сервер Bitwarden зависать",
@@ -173,6 +393,17 @@
    "lang": "ru",
    "date": "2026-12-08T14:27:23+00:00",
    "category": "models"
+  },
+  {
+   "id": "00e8920eed20",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "summary": "",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "source": "DeepMind",
+   "lang": "en",
+   "date": "2026-12-08T14:20:38+00:00",
+   "category": "policy"
   },
   {
    "id": "151d14f01a49",
@@ -4276,237 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-04T06:00:36+00:00",
    "category": "other"
-  },
-  {
-   "id": "684abd8ab546",
-   "title": "Antigravity работает без Google-аккаунта: в документации это есть, в комментариях об этом ни слова",
-   "summary": "Под недавней статьёй про переезд с Claude Code на Antigravity в комментариях раз за разом всплывает одно и то же: нужен VPN, зарубежный регион аккаунта, а Google ещё и откатывает его обратно.",
-   "link": "https://habr.com/ru/articles/1115338/?utm_campaign=1115338&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115338/eef1b87a27be43f51ac65d094557c1f8/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T05:42:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f06222acc807",
-   "title": "От эксперимента с Codex к управляемой агентской разработке",
-   "summary": "Я пришёл руководить проектом, который развивается с 2012 года. Документация была разрозненной, разработчики тратили много времени на погружение в систему, а трудозатраты выходили за план.",
-   "link": "https://habr.com/ru/articles/1115746/?utm_campaign=1115746&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115746/ad91141b2028d6352eca5daaa6b0cc8d/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T05:24:34+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "d9949b3ea5d4",
-   "title": "Как я использую нейросети, часть 3: два медиапроекта, учебная платформа, турнир и подкаст",
-   "summary": "Это третья, заключительная часть гайда о том, как я работаю с нейросетями. В первой части речь шла о рабочем месте, агентах, панели проектов и работе с клиентами, во второй разобраны инженерные проекты.",
-   "link": "https://habr.com/ru/companies/aenix/articles/1115730/?utm_campaign=1115730&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d0/84/3c/d0843cf13ee8e86807f2db1e867d18e4.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T02:45:38+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7c345de72bae",
-   "title": "Настройка GPU-server из графических ускорителей AMD MI50",
-   "summary": "Приветствую читателей, сегодня я познакомлю вас с настройкой GPU-server из графических ускорителей AMD MI50 16gb выпускавшиеся для вычисления криптовалюты, а сейчас в этой области не востребованы.",
-   "link": "https://habr.com/ru/articles/1115728/?utm_campaign=1115728&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115728/e47f329a9d9bdd47d847f57ddca1e07d/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T02:40:57+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "8b6fa013cae6",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-04T00:35:52+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "65c68bfa98c8",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-04T00:14:12+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "dbb2285f26a4",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "summary": "",
-   "link": "https://huggingface.co/blog/qwen4",
-   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-04T00:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6c7d117aaa8b",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-04T00:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a9a9d5e638d8",
-   "title": "Silicon Valley, is this your king?",
-   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C10.708427060106%2C100%2C78.583145879787&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-03T23:15:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "dd6541651691",
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-03T22:59:14+00:00",
-   "category": "business"
-  },
-  {
-   "id": "7b3f4e64074c",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-03T22:22:38+00:00",
-   "category": "business"
-  },
-  {
-   "id": "49a5d19d0478",
-   "title": "Google сделала редактор для вайб-геймдева — Pillowfort позволяет собирать 2D- и 3D-игры по текстовым описаниям или эскизам",
-   "summary": "Компания Google представила Pillowfort — экспериментальную онлайн-платформу от Google Labs, созданную для совместной работы разработчиков и искусственного интеллекта над видеоиграми.",
-   "link": "https://3dnews.ru/1152174",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152174/fwfqwedqwdqwd.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T22:14:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d574763301c7",
-   "title": "Jensen Huang’s Story Keeps Changing",
-   "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-   "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-   "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-03T22:13:08+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ee362564c42a",
-   "title": "Приватность покинула чат: новые ИИ-помощники в Apple Watch незаметно записывают разговоры окружающих",
-   "summary": "Изучение грядущих ИИ-функций Siri Recap и Live Rewind для Apple Watch вызвало у журналистов и первых тестировщиков серьёзные вопросы в части конфиденциальности.",
-   "link": "https://3dnews.ru/1152171",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152171/apple_watch.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T22:01:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "fd57f5328964",
-   "title": "Ни строчки кода без правила, или Как держать ИИ‑агентов в рамках спецификации",
-   "summary": "Вайб-кодинг быстрый, но подходит главным образом для разовых задач , не требующих долгосрочной поддержки и понимания технической реализации. Традиционный подход часто сфокусирован на коде и технологии.",
-   "link": "https://habr.com/ru/articles/1115708/?utm_campaign=1115708&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ac/fa/db/acfadb7ae7d4fdaed27cce43f8569994.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T21:38:35+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "179f3baca034",
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "summary": "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform.",
-   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-03T21:38:30+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "576cbe2da952",
-   "title": "Как я за неделю (с перерывами) с помощью DeepSeek написал нативный ZIP‑архиватор для смартфонов и КПК на чистом 1С8x",
-   "summary": "После того как я собрал плагин оператора Выполнить и универсальную библиотеку побайтовой работы с двоичными данными от 1С 8.0.5 (благодаря которой код заводится вплоть до 1С 8.5 последней версии ), стало понятно, что на…",
-   "link": "https://habr.com/ru/articles/1115702/?utm_campaign=1115702&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/58/b9/2e/58b92eb93fa93b059d0e7e5f747e4503.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T21:16:53+00:00",
-   "category": "models"
-  },
-  {
-   "id": "452c04ba7fbd",
-   "title": "BiVox: локальный Wispr Flow на Rust и Сбер GigaAM‑v4 для Ubuntu на Wayland",
-   "summary": "Привет, Хабр! Моя основная рабочая система уже давно — Ubuntu с GNOME и Wayland.",
-   "link": "https://habr.com/ru/articles/1115706/?utm_campaign=1115706&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115706/aefbc4e3515d8ac8a2ba51bc58a4f9c2/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T21:08:22+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a61bccb75ba2",
-   "title": "Новая статья: Обзор MSI Prestige 13 AI+ A3M: как ноутбуки легче килограмма перестали быть немощными",
-   "summary": "Не просто так легкие и компактные лэптопы называли в свое время нетбуками. По сути, эти мобильные компьютеры годились только для неспешного веб-серфинга.",
-   "link": "https://3dnews.ru/1151893",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/27/1151893/sm.intro.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T21:00:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "c17c744b8004",
-   "title": "Запустил Claude Code, GigaCode и ещё кучу ИИ‑агентов 1337 раз. Почти через раз мои пароли улетали в облако без спроса",
-   "summary": "Я проверил, что ИИ-ассистенты в харнессах отправляют в облако, когда я работаю с ними на своём кремниевом друге. Как часто происходят утечки чувствительной информации и почему это должно волновать?",
-   "link": "https://habr.com/ru/articles/1115700/?utm_campaign=1115700&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/df/66/f2/df66f2efa2126e647bf8d38b05708809.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T20:57:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a48834fbe0ff",
-   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-   "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments.",
-   "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T20:52:29+00:00",
-   "category": "policy"
   }
  ]
 }
