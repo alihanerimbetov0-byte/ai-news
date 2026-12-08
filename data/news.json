@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:32:08.188981+00:00",
+ "updated": "2026-12-08T15:19:36.847101+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "Ars Technica",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -108,6 +108,149 @@
   }
  ],
  "items": [
+  {
+   "id": "670242b0199a",
+   "title": "ИИ-агент и Vaultwarden: почему я отказался от bw serve и как отучил MCP-сервер Bitwarden зависать",
+   "summary": "Моему агенту понадобились пароли.",
+   "link": "https://habr.com/ru/articles/1117554/?utm_campaign=1117554&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117554/f45cdb29d06fcc248ba50b094a41613f/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T15:05:19+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "a98ea66af447",
+   "title": "Свой флоу для Claude Code: спека, TDD, ревью с проверкой находок. И почему он дороже, чем хотелось",
+   "summary": "Привет, Хабр. Я пишу бэкенд на .NET, а в свободное время с семьёй делаю игры по славянской мифологии — например, Home Haunt , AR-хоррор по «Вию» для iPhone. Ещё иногда маленькие приложения под iOS и Android.",
+   "link": "https://habr.com/ru/articles/1117546/?utm_campaign=1117546&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/fe/11/57/fe11575a545cf867b42d1923c143e9a0.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T15:01:25+00:00",
+   "category": "models"
+  },
+  {
+   "id": "735d35294e09",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T15:01:22+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d5108ff72872",
+   "title": "109 тэйков про AI и мир, который уже начал переваривать сам себя",
+   "summary": "Мы автоматизируем работу, а потом обнаруживаем, что вместе с ней переделываются профессии, компании и правила игры.",
+   "link": "https://habr.com/ru/articles/1117548/?utm_campaign=1117548&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/38/f6/94/38f694fb5fd84535162bcd4619879da9.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T14:49:28+00:00",
+   "category": "other"
+  },
+  {
+   "id": "dfa45a3b7cc5",
+   "title": "Kyutai представила модель на 31 млн параметров уровня 618-миллионной",
+   "summary": "Чтобы просчитать партию на несколько ходов вперед, гроссмейстеру не нужно разглядывать текстуру деревянных фигур — ему достаточно знать координаты на доске.",
+   "link": "https://habr.com/ru/companies/selectel/articles/1117516/?utm_campaign=1117516&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8d/dc/23/8ddc23fce45ba9fe39b980588e612265.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T14:30:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ddf4c02e8a67",
+   "title": "AIJ Deep Dive: от корпоративного ИИ до моделей, способных понимать физический мир",
+   "summary": "Привет, я Данила, backend‑разработчик: занимаюсь микросервисами и регулярно использую ИИ‑инструменты в работе.",
+   "link": "https://habr.com/ru/specials/1117434/?utm_campaign=1117434&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a1/c1/df/a1c1df606c9280441067fb7ee87c8486.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T14:27:23+00:00",
+   "category": "models"
+  },
+  {
+   "id": "151d14f01a49",
+   "title": "Пароли, passkeys, дипфейки и ИИ-агенты: глобальное состояние аутентификации в 2026 году",
+   "summary": "Казалось бы, кто, если не специалисты по информационной безопасности, должен лучше всех понимать риски использования паролей и ненадёжных способов аутентификации?",
+   "link": "https://habr.com/ru/articles/1116532/?utm_campaign=1116532&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/84/b1/80/84b180a92c0a3a15a3620553948aad4e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T14:17:15+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "c3d0d583d283",
+   "title": "[Перевод] Самодостаточные репозитории проектов",
+   "summary": "Недавно я увлёкся идеей самодостаточных репозиториев проектов — таких, в которых содержится (почти) всё необходимое для сборки проекта и выполнения тестов в расчёте на их последующую воспроизводимость.",
+   "link": "https://habr.com/ru/companies/piter/articles/1117520/?utm_campaign=1117520&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117520/0f10ce35cb912332c1d394c5909de70c/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T14:13:41+00:00",
+   "category": "other"
+  },
+  {
+   "id": "220241770e32",
+   "title": "Unity Spark. Обзор новой платформы для создания игр",
+   "summary": "Мне удалось попробовать новый инструмент Unity под названием Spark, который сейчас находится в стадии закрытого бета-тестирования.",
+   "link": "https://habr.com/ru/articles/1117518/?utm_campaign=1117518&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cf/de/a4/cfdea41c4bc94936dde0c710cfe4ec6c.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T14:03:28+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "52d79291a510",
+   "title": "96 ГБ памяти и процессор на 5,1 ГГц: Khadas выпустил мини-ПК Mind Pro за 3 999 $",
+   "summary": "Khadas открыла предзаказы на старшую версию мини-ПК Mind Pro с 96 ГБ оперативной памяти.",
+   "link": "https://habr.com/ru/companies/selectel/articles/1117384/?utm_campaign=1117384&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/04/d7/7c/04d77c8e2f594a2f7f4116ca945f10e0.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T14:00:13+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "40fed6cb80fa",
+   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party…",
+   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T14:00:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "6d056ffac1a4",
+   "title": "[Перевод] Вацлав Смил: Инновации с ложкой дёгтя",
+   "summary": "Профессор Вацлав Смил предостерегает от гипербол, преувеличений, которыми сопровождаются новые технологии, попавшие в заголовки СМИ.",
+   "link": "https://habr.com/ru/articles/1113548/?utm_campaign=1113548&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/81/38/15/813815059925eefea9d2ebda5fe5c3c1.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-08T13:53:25+00:00",
+   "category": "other"
+  },
+  {
+   "id": "1d57f0c6bde2",
+   "title": "The Verge’s 2026 in review",
+   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
+   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-08T13:35:49+00:00",
+   "category": "other"
+  },
   {
    "id": "353d791e9ecc",
    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
@@ -4364,149 +4507,6 @@
    "lang": "en",
    "date": "2026-12-03T20:52:29+00:00",
    "category": "policy"
-  },
-  {
-   "id": "ab5b16fc0761",
-   "title": "M**a снова захотела создать смартфон и смарт-часы — но вместо приложений там будет ИИ-агент Muse",
-   "summary": "Выход ИИ-агента Muse кардинально изменил планы M**a Platforms. Теперь она допускает разработку устройства, напоминающего смартфон, и намерена вернуться к работе над ранее отложенными аппаратными проектами.",
-   "link": "https://3dnews.ru/1152168",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152168/33.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T20:51:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "868471174bd5",
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-03T20:22:46+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "46f46d04cc2b",
-   "title": "Intel выпустила 260-ваттную видеокарту Arc Pro B65 Super с 32 ГБ памяти",
-   "summary": "Производительность в задачах ИИ-инференса может достигать 91% от уровня более мощной Arc Pro B70 Intel представила новую видеокарту Arc Pro B65 Super, рассчитанную на профессиональное применение в составе рабочих…",
-   "link": "https://www.ixbt.com/news/2026/12/03/intel-vypustila-260-vattnuiu-videokartu-arc-pro-b65-super-s-32-gb-pamiati.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750104/media-bd6b12c65ef190ff6714bdeb3812a2d8bb04abeab3c43152f1c77ddffe9415a2.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-03T20:16:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "7f7949af0e25",
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-03T19:59:55+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "51ae43d17319",
-   "title": "DeepSeek готова закрывать доступ к самым мощным ИИ-моделям — безопасность важнее открытости",
-   "summary": "Китайская компания DeepSeek в четверг обнародовала условия, при которых она может ограничить публичный доступ к своим наиболее передовым моделям искусственного интеллекта.",
-   "link": "https://3dnews.ru/1152164",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152164/deepseek_title.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T19:59:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9ce68cbfa1e4",
-   "title": "Слухи: разработчик неофициального порта GTA VI для ПК попал под арест, потому что задолжал Anthropic более полумиллиона долларов",
-   "summary": "Разработчик неофициального порта нашумевшего криминального боевика GTA VI на ПК, по слухам, привлёк внимание полиции, но не из-за нарушения авторских прав Take-Two Interactive (владелец Rockstar Games).",
-   "link": "https://3dnews.ru/1152167",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152167/00.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T19:54:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "82e96dbef620",
-   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-   "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests.",
-   "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_lightcone.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T19:53:21+00:00",
-   "category": "models"
-  },
-  {
-   "id": "03329e0b5db7",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-03T19:52:11+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "f51f57256fa4",
-   "title": "[Перевод] Как ускорить префилл LLM в llama.cpp почти вдвое без замены оборудования",
-   "summary": "Медленная обработка промптов может быть связана с настройкой микробатча в llama.cpp . Увеличение ubatch-size с 512 до 2048–4096 токенов позволило ускорить префилл 11 MoE‑моделей в среднем на 97%.",
-   "link": "https://habr.com/ru/companies/otus/articles/1108090/?utm_campaign=1108090&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/48/6a/12/486a12f994c30c2984467b538923edca.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-03T19:36:57+00:00",
-   "category": "models"
-  },
-  {
-   "id": "61b863bf6c5a",
-   "title": "Claude пишет уже 80 % кода для самой Anthropic — и вот почему это пугает создателей нейросети",
-   "summary": "К концу 2025 года на долю разработанной Anthropic языковой модели Claude приходилось уже около 80 % программного кода внутри самой компании.",
-   "link": "https://3dnews.ru/1152162",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152162/sm.claude_title.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T19:36:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "70786184b0c0",
-   "title": "Мировой рынок смартфонов рухнет ниже миллиарда впервые за 14 лет — продажи ПК тоже обвалятся",
-   "summary": "Бум искусственного интеллекта обернулся проблемами для производителей смартфонов и компьютеров. Из-за нехватки памяти сокращается выпуск доступных устройств, а покупателям приходится переплачивать за новые модели.",
-   "link": "https://3dnews.ru/1152161",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/03/1152161/sm.cmf_phone_2_pro.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-03T19:31:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6d9a506381aa",
-   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-   "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query.",
-   "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T19:21:05+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a3d51dbbe6f9",
-   "title": "Вот так Anthropic определяет ваш российский IP",
-   "summary": "Windows 10/11, VPN и Claude Code => 100% бан по IP. Если на одном компьютере одновременно уcтановлен VPN и Claude Code, то Anthropic сможет раскрыть ваш локальный провайдерский IP.",
-   "link": "https://habr.com/ru/articles/1113230/?utm_campaign=1113230&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/98/eb/19/98eb197dfa1f9fd00c325465302239cd.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T19:08:39+00:00",
-   "category": "models"
   }
  ]
 }
