@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:18:12.747555+00:00",
+ "updated": "2026-12-08T01:30:16.931112+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "MIT Tech Review",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "b9c85b8a1882",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-07T23:21:34+00:00",
+   "category": "tools"
+  },
   {
    "id": "7bb8730825b8",
    "title": "Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable",
@@ -4496,17 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-03T11:21:23+00:00",
    "category": "models"
-  },
-  {
-   "id": "ef95263169d8",
-   "title": "Аналитика с нуля: 10 бесплатных курсов, демо и занятий, чтобы выбрать роль",
-   "summary": "Пять названий — аналитик данных, системный аналитик, бизнес-аналитик, дата-инженер, ИИ-специалист — и пять разных работ. На курсах у всех одно и то же обещание: работа с данными и востребованность.",
-   "link": "https://habr.com/ru/companies/netologyru/articles/1115010/?utm_campaign=1115010&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/fd/46/b5/fd46b57122e816ccde6c8ac59503b967.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-03T11:18:24+00:00",
-   "category": "other"
   }
  ]
 }
