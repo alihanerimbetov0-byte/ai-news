@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:12:52.269200+00:00",
+ "updated": "2026-12-09T01:33:48.004648+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "53d3f7280cde",
+   "title": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
+   "summary": "Учиться на пилота я начал на Cessna 140. Это двухместный самолётик с хвостовым колесом и мотором в 85 лошадиных сил: четыре цилиндра, карбюратор, никакой электроники. Кода ошибки у него не спросишь, приходится слушать.",
+   "link": "https://habr.com/ru/articles/1117710/?utm_campaign=1117710&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c1/e5/74/c1e57483b36055d355989fa89f354a81.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T00:32:23+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "8f283be08d28",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-08T23:54:44+00:00",
+   "category": "other"
+  },
   {
    "id": "20245a4e49f5",
    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
@@ -4484,28 +4506,6 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-04T13:01:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "dfd920e06629",
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-04T13:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "5a7cb173f0d7",
-   "title": "Markdown Pro: «Obsidian» для разработчиков прямо в IDE",
-   "summary": "Две недели назад мы выпустили Markdown Pro — визуальный редактор Markdown для OpenIDE Pro . За это время получили неожиданно много тёплых отзывов и живой фидбек от тех, кто сразу решил попробовать.",
-   "link": "https://habr.com/ru/companies/haulmont/articles/1115986/?utm_campaign=1115986&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/90/b0/68/90b0681066a9a5aa6f16ea6f6276023d.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T12:48:37+00:00",
    "category": "other"
   }
  ]
