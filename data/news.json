@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:43:31.027530+00:00",
+ "updated": "2026-12-09T19:18:53.265311+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "MIT Tech Review",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "44aa1b86df35",
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort.",
+   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cia_ai_secrets.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-09T19:14:55+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "4fd2cc89ad01",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "summary": "",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-09T19:14:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4f63dedfd7db",
+   "title": "Google подсчитала, сколько квантовых компьютеров потребуется для взлома биткоина — крипторынок успокоился и пошёл вверх",
+   "summary": "Криптовалютный рынок пошёл вверх после публикации исследования Google Quantum AI, посвящённого потенциальной угрозе квантовых компьютеров для биткоина (BTC).",
+   "link": "https://3dnews.ru/1152415",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152415/74554.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T19:03:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "a7c673d07ad7",
+   "title": "ИИ повысил точность диагностики редких заболеваний у врачей на 21,4 процентного пункта",
+   "summary": "Модель RaDaR с 32 млрд параметров обучили на 49 170 клинических случаях и проверили в рандомизированном испытании с участием врачей из 28 больниц В рандомизированном испытании врачи, использовавшие языковую модель…",
+   "link": "https://www.ixbt.com/news/2026/12/09/ii-povysil-tocnost-diagnostiki-redkix-zabolevanii-u-vracei-na-214-procentnogo-punkta.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752551/media-ce6c6cc9e5c6a0466d9736cb87bf600513db7152e0ec124b862a0829a9a895a7.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-09T19:03:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2a06e2adc732",
+   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics.",
+   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-09T18:51:07+00:00",
+   "category": "models"
+  },
+  {
+   "id": "198597d00d90",
+   "title": "ИИ-бум разгоняет рынок оборудования для выпуска чипов — SEMI повысила прогноз более чем на 20 %",
+   "summary": "Мировые продажи оборудования для производства полупроводников могут достичь рекордных $279 млрд в 2028 году.",
+   "link": "https://3dnews.ru/1152414",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152414/ASML_01.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T18:49:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "f7dad23ebb3d",
+   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi.",
+   "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-09T18:20:18+00:00",
+   "category": "business"
+  },
+  {
+   "id": "a370e01f287b",
+   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+   "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own.",
+   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-09T17:59:47+00:00",
+   "category": "models"
+  },
+  {
+   "id": "78515a54a9d5",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T17:50:19+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "6567bd8cced0",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T17:47:47+00:00",
+   "category": "models"
+  },
   {
    "id": "3db4b79d8fba",
    "title": "The transition to post-quantum cryptography is urgent but confusing",
@@ -4396,116 +4506,6 @@
    "source": "The Verge",
    "lang": "en",
    "date": "2026-12-05T19:49:32+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9ac3af71f362",
-   "title": "Снова энтузиасты сделали всё вместо Nvidia. Новый мод повышает производительность DLSS на видеокартах RTX 20/30",
-   "summary": "Вплоть до 20% Энтузиасты продолжают улучшать программные решения AMD и Nvidia благодаря ИИ-инструментам. Теперь вот технология DLSS стала работать существенно быстрее на старых видеокартах RTX.",
-   "link": "https://www.ixbt.com/news/2026/12/05/snova-entuziasty-sdelali-vse-vmesto-nvidia-novyi-mod-povysaet-proizvoditelnost-dlss-na-videokartax-rtx-2030.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750887/media-db3429b5b2b9906790e1462ea4ab73a3b03301481f47b68a35446cbaeed0dec0.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-05T18:55:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ad0bab3d154f",
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-05T18:51:03+00:00",
-   "category": "other"
-  },
-  {
-   "id": "3c02c9ab3b3f",
-   "title": "OpenAI и Anthropic подтвердили: их ИИ нашёл слабые места в шифровании, на котором зиждется интернет",
-   "summary": "OpenAI и Anthropic в новом заявлении подтвердили, что независимо друг от друга обнаружили слабые места в математической основе криптографических алгоритмов, защищающих интернет.",
-   "link": "https://3dnews.ru/1152247",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152247/Untitled-1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-05T18:28:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "2a1706856ebb",
-   "title": "В криптографии, защищающей интернет, нашли уязвимости. OpenAI и Anthropic выступили с совместным заявлением о находках своих передовых моделей",
-   "summary": "OpenAI и Anthropic экстренно переходят на постквантовую криптографию, и другим советуют поступить точно так же Anthropic и OpenAI заявили, что во время тестирования ещё не выпущенных моделей искусственного интеллекта…",
-   "link": "https://www.ixbt.com/news/2026/12/05/my-vas-predupredili-openai-i-anthropic-vystupili-s-sovmestnym-zaiavleniem-peredovye-modeli-nasli-uiazvimosti-v-kriptografii-zashhishhaiushhei-internet.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750878/media-1278fd240fe0fd51a4d4b39c4aaa3aedc2a19856cc38e8bce8e6f5512cafeb06.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-05T18:14:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "461131575aef",
-   "title": "Кроличья нора ИИ: как искусственный интеллект может сделать нас увереннее — и неправыми",
-   "summary": "О том, как искаженные данные, человеческая психология и поведение моделей могут усиливать друг друга - и почему убедительный анализ еще не означает правильного решения.",
-   "link": "https://habr.com/ru/articles/1116378/?utm_campaign=1116378&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6a/dc/86/6adc864bbac097b13268063b87553f54.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T17:42:05+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7af4cf30050e",
-   "title": "Почему ИИ не заработает за тебя на рынке",
-   "summary": "Идея выглядит очевидной: дать ИИ историю цен и попросить найти закономерность. Она приходит в голову всем, у кого есть подписка, и в этом вся проблема. То, что нашли все, уже ничего не стоит.",
-   "link": "https://habr.com/ru/articles/1116362/?utm_campaign=1116362&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2e/64/7d/2e647deb536446724df9b8454a67d3d0.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T17:17:36+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "e55b19e6b7ab",
-   "title": "Почему не «взлетает» предиктивный процессинг?",
-   "summary": "Сейчас очень популярна теория предиктивного процессинга и свободной энергии Фристона.",
-   "link": "https://habr.com/ru/articles/1116364/?utm_campaign=1116364&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1116364/a66f53aa941b38f88ecdc669e8b3ecb5/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T17:17:03+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8925283b2a21",
-   "title": "Jensen Huang does not recall",
-   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-05T16:45:11+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "f328ce1d1f75",
-   "title": "Google может готовит еще три новые модели Gemini 4",
-   "summary": "В тестовом файле на GitHub обнаружили упоминания трёх потенциальных моделей Google Gemini 4: Gluon, Cobalt и Krypton. Судя по классификации в коде, Gluon относится к семейству Flash-Lite, а Cobalt и Krypton — к Pro.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1116350/?utm_campaign=1116350&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/65/e5/a0/65e5a03ae72e3bf9b6f03e3dbe64324e.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T16:33:51+00:00",
-   "category": "models"
-  },
-  {
-   "id": "145723ac7cad",
-   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-   "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
-   "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T16:07:52+00:00",
    "category": "models"
   }
  ]
