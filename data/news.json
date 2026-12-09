@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:02:36.470614+00:00",
+ "updated": "2026-12-09T10:05:17.166674+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,182 @@
   }
  ],
  "items": [
+  {
+   "id": "03f0352e843f",
+   "title": "Security AI Talks: 18 декабря обсудим LLM в AppSec",
+   "summary": "18 декабря на Security AI Talks поговорим, как LLM помогают находить и исправлять уязвимости, и поделимся своим опытом. Прийти можно лично или подключиться онлайн.",
+   "link": "https://habr.com/ru/companies/avito/articles/1117460/?utm_campaign=1117460&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d5/f0/ba/d5f0ba7348dacd41114359ce77fd1bfa.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T10:00:55+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3696f7d5bc76",
+   "title": "Сортировка пузырьком как морфогенез: 26 000 прогонов по статье М. Левина и вопрос 4×100",
+   "summary": "Попался очень интересный эксперимент Майкла Левина, профессора биологии из Университета Тафтса, про «умную» сортировку пузырьком.",
+   "link": "https://habr.com/ru/articles/1117904/?utm_campaign=1117904&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c8/df/7e/c8df7e342215451b0773e723abcecaa9.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T09:58:06+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bc98f0f57858",
+   "title": "Как использовать AI, когда готовите тему для доклад",
+   "summary": "Привет, Хабр! Меня зовут Катя Ярадайкина, я работаю Developer Relations в Garage Eight: помогаю командам собирать программы митапов, готовить сотрудников как спикеров и находить темы для работы с аудиторией.",
+   "link": "https://habr.com/ru/companies/garage8/articles/1117896/?utm_campaign=1117896&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/41/55/33/415533d2ab19fe4eab76591a1ba1cf3b.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T09:51:44+00:00",
+   "category": "other"
+  },
+  {
+   "id": "899cafaec49b",
+   "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+   "summary": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes.",
+   "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-09T09:49:28+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "1645c2239160",
+   "title": "Создатели Pokémon Go научили ИИ строить 3D-карты реального мира за минуты — достаточно пройтись с камерой",
+   "summary": "Компания Niantic Spatial («дочка» создателя Pokémon Go) представила ИИ-модель Vega, которая превращает фотографии, видеозаписи с дронов и данные сенсоров в точную 3D-карту окружающего пространства с возможностью её…",
+   "link": "https://3dnews.ru/1152387",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152387/vega_neural-map.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T09:49:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "bd44c6f39b90",
+   "title": "Почему 100% на синтетике не пускают LLM-классификатор в релиз",
+   "summary": "Когда языковая модель раскладывает входящий поток B2B-закупок по трем статусам – go , maybe и reject – ошибки в разные стороны стоят совсем по-разному.",
+   "link": "https://habr.com/ru/articles/1117880/?utm_campaign=1117880&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117880/55fd1254278c202554b7ca408a42fd5d/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T09:36:05+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1db8fd87516c",
+   "title": "Anthropic проговорилась о создании собственных роботов",
+   "summary": "Anthropic собственными силами занимается созданием роботов — компания разместила соответствующую вакансию, но оперативно удалила её, когда журналисты попытались получить комментарии по данному вопросу.",
+   "link": "https://3dnews.ru/1152383",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152383/robot.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T09:12:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "0679cb97ad6b",
+   "title": "Claude за пять часов нашёл кандидата в карликовые планеты Солнечной системы — она годами скрывалась в архивах NASA",
+   "summary": "После нескольких месяцев совершённых искусственным интеллектом серьёзных прорывов в математике модель Anthropic Claude использовали для того, чтобы открыть объект, который претендует на статус карликовой планеты.",
+   "link": "https://3dnews.ru/1152382",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152382/sm.dwarf.800.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T09:10:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "18ae09475743",
+   "title": "«Ростелеком» и ФРИИ оценили трансформацию рынка музыки и чтения в России",
+   "summary": "«Ростелеком» и «Акселератор ФРИИ» представили исследование «Трансформация пользовательского опыта в музыке и чтении».",
+   "link": "https://habr.com/ru/articles/1117842/?utm_campaign=1117842&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/55/72/5b/55725b7496cbf8b00be5cd5327cb5950.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T09:03:10+00:00",
+   "category": "research"
+  },
+  {
+   "id": "aedc66657f8f",
+   "title": "RAG нашёл упавший сервис, но не смог найти ответственного",
+   "summary": "Я спросил у модели, кто руководит командой, чей сервис упал в инциденте INC-417 . Из отчёта об аварии модель узнала, что упал price-cache .",
+   "link": "https://habr.com/ru/companies/ruvds/articles/1116682/?utm_campaign=1116682&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/11/e7/88/11e7881148b1b3617e7b16165fc71ecb.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T09:01:33+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4886fb2b57bb",
+   "title": "Первая открытая TTS-модель на архитектуре NCM: перенос подхода Стэнфорда в синтез русской речи",
+   "summary": "Недавно лаборатория Stanford Hazy Research представила архитектуру Next-Concept Modeling — метод быстрой параллельной генерации текста от грубых концептов к мелким деталям через многомасштабный Residual VQ-VAE.",
+   "link": "https://habr.com/ru/articles/1117840/?utm_campaign=1117840&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f3/27/6f/f3276f88ee0dbb61c5a47173c47e37a5.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T08:57:31+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c37ee994d8eb",
+   "title": "ЦРУ делится секретными разведданными с OpenAI, Google и другими ИИ-гигантами — ради победы над Китаем",
+   "summary": "ЦРУ начало передавать секретную разведывательную информацию ведущим американским компаниям в сфере ИИ, чтобы помочь США удержать лидерство перед Китаем в ИИ-индустрии, которая играет всё более важную роль в обеспечении…",
+   "link": "https://3dnews.ru/1152381",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152381/steve-a-johnson-ZPOoDQc8yMw-unsplash.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T08:45:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f318ef7e98dd",
+   "title": "Как один SELECT от языковой модели съел 3,1 ГБ в режиме только для чтения",
+   "summary": "У аналитика в отделе продаж есть база, а SQL он не пишет. За каждой цифрой он идёт к разработчику и ждёт. Выгрузку в ChatGPT отправить нельзя, потому что в ней клиенты и деньги. Под такую задачу я и сделал Askbase.",
+   "link": "https://habr.com/ru/articles/1117832/?utm_campaign=1117832&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2c/57/d7/2c57d7d1a921c66949a78234166f1cda.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T08:41:52+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ce2a7cb3e292",
+   "title": "Кто реально читает ваш сайт: разбор 70 000+ запросов AI-ботов на шести проектах",
+   "summary": "Всё началось с обычной аналитики.",
+   "link": "https://habr.com/ru/articles/1117830/?utm_campaign=1117830&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f2/02/76/f2027647bc43d698ed5b8ba2bd26a489.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T08:36:34+00:00",
+   "category": "other"
+  },
+  {
+   "id": "efc52fb89232",
+   "title": "Как нейросеть режет лук. Токенизация и эмбеддинги на кухне",
+   "summary": "«Я нарезал лук». «Я натянул лук». В первом случае я готовлю ужин. Во втором на кухне, видимо, стало скучно. Разницу мы замечаем сразу.",
+   "link": "https://habr.com/ru/articles/1117822/?utm_campaign=1117822&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117822/4e917602f9477980f15fbab25310cbce/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T08:27:43+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b4c01cbfc764",
+   "title": "Гипотеза Римана доказана с помощью ИИ: что именно доказано и почему это ещё не конец истории",
+   "summary": "Авторы: ИИ Claude Opus 5.5 (Anthropic) и команда ШАДХелпера. 20 ноября 2026 года математик Левент Альпёге опубликовал доказательство гипотезы Римана, полученное вместе с моделью Claude.",
+   "link": "https://habr.com/ru/articles/1115120/?utm_campaign=1115120&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1115120/32f311e74c1cdb4bb3c30f29565e0d6f/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T08:22:31+00:00",
+   "category": "models"
+  },
   {
    "id": "138464443b42",
    "title": "Безупречная логика и 1+1 = 3: проверяем, как крошечный трансформер учит правила вывода",
@@ -4330,182 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-04T20:04:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "bc43c86f3078",
-   "title": "Ars Live: How to make sure AI benefits society",
-   "summary": "The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on. But they've been unanimous on one thing: that society will be upended by the technology they're developing.",
-   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-04T19:48:39+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6310c897dc80",
-   "title": "В начале был промпт…",
-   "summary": "Каждая заповедь написана кровью. Иногда — токенами. С ИИ мы пишем код уже пару лет. Около девяти месяцев назад начали складывать накопленный опыт в отдельный свод правил.",
-   "link": "https://habr.com/ru/articles/1116152/?utm_campaign=1116152&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1116152/bbfaa20c9f7cc9f9047df3236de817fc/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T19:36:29+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6a964fdf8df0",
-   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-   "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion.",
-   "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-04T19:11:44+00:00",
-   "category": "business"
-  },
-  {
-   "id": "b8ef15878878",
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
-   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-04T18:52:15+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "4e02ed2490cf",
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
-   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-04T18:45:03+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "fc4e44f89d9d",
-   "title": "Intel и AMD объединились против Arm и RISC-V — процессоры x86 получат новые ИИ-инструкции",
-   "summary": "Intel и AMD совместно подготовили очередное расширение набора инструкций x86, представив спецификации ACE v2 и AVX10.3.",
-   "link": "https://3dnews.ru/1152217",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152217/Roadmapy-AMD-z-Financial-An.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-04T18:39:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "8a51cd2f997a",
-   "title": "Полиция Редмонда подключила к ИИ-системе наблюдения более 115 дорожных камер. По данным местного издания Eastside Watch, полиция не раскрыла жителям полный набор возможностей системы",
-   "summary": "Платформа Axon Fusus позволяет в реальном времени анализировать видеопотоки, распознавать автомобильные номера и отправлять уведомления о людях и машинах, соответствующих заданным параметрам Полицейское управление…",
-   "link": "https://www.ixbt.com/news/2026/12/04/policiia-redmonda-podkliucila-k-ii-sisteme-nabliudeniia-bolee-115-doroznyx-kamer-po-dannym-mestnogo-izdaniia-eastside-watch-policiia-ne-raskryla-ziteliam-polnyi-nabor-vozmoznostei-sistemy.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750570/media-b90ebc94e112b7359db6994717a5a9f03739267e8a5b54b182b951d1adb21c09.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-04T18:28:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "29d5ef5c8fb8",
-   "title": "Крупнейшие ИИ-компании совместно поддержали призыв американских властей ускорить переход на постквантовую криптографию и стандарты NIST",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta*, Microsoft, OpenAI и Oracle совместно поддержали рекомендации властей США ускорить переход на алгоритмы шифрования, способные противостоять будущим атакам квантовых…",
-   "link": "https://www.ixbt.com/news/2026/12/04/krupneisie-ii-kompanii-sovmestno-podderzali-prizyv-amerikanskix-vlastei-uskorit-perexod-na-postkvantovuiu-kriptografiiu-i-standarty-nist.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750559/media-04bc9dfd3aabfbf5c874351da2d72dfdb5a08b5c41bf9bd483e44ecc871dfe07.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-04T18:10:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "807580af0300",
-   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-   "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image.",
-   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-   "image": null,
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-04T17:56:52+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7a0ce3d0c1cf",
-   "title": "Lockheed Martin вложилась в ИИ, который проектирует спутники за минуты",
-   "summary": "Proteus Space разработала платформу, генерирующую сотни вариантов конструкции космического аппарата и способную подготовить предварительную инженерную документацию менее чем за 100 дней Lockheed Martin инвестировала в…",
-   "link": "https://www.ixbt.com/news/2026/12/04/lockheed-martin-vlozilas-v-ii-kotoryi-proektiruet-sputniki-za-minuty.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750549/media-8b63e3a2f4e9d5c3f229475ded0fe9ca5d519fe78224b8c64e8e0db3fdb6620f.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-04T17:45:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "34ee0d2518be",
-   "title": "«Можно ли по одному тексту вопроса понять, хватит ли фотографии для ответа?»",
-   "summary": "По названию статьи может быть не совсем понятно, о чем речь, звучит немного мудрёно, но все просто: «Что может сказать модель про вопрос пользователя(можно ли на него ответить или нет)?».",
-   "link": "https://habr.com/ru/articles/1116124/?utm_campaign=1116124&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/50/9a/c9/509ac92290a080034dc462aeeb3cf679.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T17:23:12+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6db50eda5589",
-   "title": "Почему ИИ-генераторы ломаются на фразе «поверни объект на 45°» и как собрать честные 360° из одной плоской картинки",
-   "summary": "Один красивый кадр ИИ-генератор рисует за полминуты, но стоит попросить повернуть этот же плоский 2D-объект под точными углами для 360°-крутки или игровых 8-dir спрайтов — всё сыпется.",
-   "link": "https://habr.com/ru/articles/1116122/?utm_campaign=1116122&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8a/70/88/8a70885c2e208eb9db87792405e48b3d.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T17:21:58+00:00",
-   "category": "other"
-  },
-  {
-   "id": "484674e18371",
-   "title": "AMD готовит ответ DLSS 5 — нейронный рендеринг сделает графику Radeon реалистичнее без потери FPS",
-   "summary": "AMD подтвердила, что разрабатывает собственную технологию нейронного рендеринга для видеокарт Radeon.",
-   "link": "https://3dnews.ru/1152214",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152214/2645.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-04T17:18:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "8339a48e48e5",
-   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-   "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place.",
-   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/hugging_face_blue.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-04T17:12:56+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f4cb6af35dc8",
-   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-   "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects.",
-   "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-04T17:01:32+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9a0e9fb1f2d8",
-   "title": "Три дня разбирался, как работает Алиса AI. Спойлер: кажется, разобрался, там ещё много подводных камней",
-   "summary": "На созвоне клиент спросил, есть ли смысл вкладываться в нейровидимость в Алисе AI, если она каждый день советует разные компании, а сверху ещё и крутит рекламу.",
-   "link": "https://habr.com/ru/articles/1116104/?utm_campaign=1116104&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6a/d0/f3/6ad0f308027d039016f7a0029baaad95.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T16:39:53+00:00",
    "category": "other"
   }
  ]
