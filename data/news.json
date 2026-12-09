@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:30:45.904332+00:00",
+ "updated": "2026-12-09T05:49:31.543409+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "61ab9f9f6d75",
+   "title": "[Перевод] 500к контекста на видеокарте с 16 ГБ: локальный агент от JetBrains",
+   "summary": "Недавно Thinking Machines выпустили новую модель Inkling-2-Mini . Это Mixture-of-Experts на 26,4 млрд параметров, из которых на токен активируется 3,4 млрд.",
+   "link": "https://habr.com/ru/articles/1117628/?utm_campaign=1117628&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/db/fa/4c/dbfa4c9b0a885018a01a71b5562aa707.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T05:46:43+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1bd2b68103b2",
+   "title": "Теоретические основы вайб-кодинга. Быстро, дешево, хорошо",
+   "summary": "Большие языковые модели с нами уже больше четырёх лет. Агенты (в юзабельном состоянии) — меньше двух лет.",
+   "link": "https://habr.com/ru/articles/1116592/?utm_campaign=1116592&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6d/c9/03/6dc903bd950776d17f0064d07c7d61ff.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T04:37:11+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4cc3a778c10d",
+   "title": "Google прокачала Nano Banana: теперь изображения можно редактировать как в Photoshop",
+   "summary": "Теперь ИИ может разделять изображения на слои, перемещать объекты с восстановлением фона, менять текст и цвета, а также экспортировать результаты в SVG Компания Google представила Nano Banana 3 — новую версию ИИ-модели…",
+   "link": "https://www.ixbt.com/news/2026/12/09/google-prokacala-nano-banana-teper-izobrazeniia-mozno-redaktirovat-kak-v-photoshop.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752186/media-ef52af3649400cdfe17bbdcd227f0e1c5e42e807e8ee03d64dffcdb1957ed25c.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-09T03:54:00+00:00",
+   "category": "models"
+  },
   {
    "id": "53d3f7280cde",
    "title": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
@@ -4474,39 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-04T13:11:21+00:00",
    "category": "research"
-  },
-  {
-   "id": "fd38f9fbe012",
-   "title": "От пожирания спагетти до угрозы криптографии. Куда пришёл ИИ и что нас ждёт",
-   "summary": "От пожирания спагетти до угрозы криптографии. Куда пришёл ИИ и что нас ждёт Помните те первые нейро видео, где Уилл Смит пытался есть спагетти?",
-   "link": "https://habr.com/ru/articles/1116004/?utm_campaign=1116004&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b2/fd/0d/b2fd0d06d5b290b9555f735db9fa8d25.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T13:05:54+00:00",
-   "category": "other"
-  },
-  {
-   "id": "db2cfb0b1c19",
-   "title": "Можно ли отправить переписки в LLM? Что проверяют юристы и ИБ",
-   "summary": "Привет! Я Никита Коротков, руководитель департамента права и информационной безопасности AGIMA . Давайте представим ситуацию — сотрудник просит языковую модель подготовить ответ, например, клиенту.",
-   "link": "https://habr.com/ru/companies/agima/articles/1115906/?utm_campaign=1115906&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f4/74/7b/f4747b7a1bc8a6c4df786d253bf363eb.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T13:01:07+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1d02486d7ba1",
-   "title": "Anthropic создаст в Индии лабораторию прикладного ИИ, которая будет заниматься разработкой решений для государственных услуг",
-   "summary": "Небольшая команда местных инженеров будет разрабатывать решения совместно с индийскими ведомствами Anthropic объявила о создании в Индии лаборатории прикладного искусственного интеллекта.",
-   "link": "https://www.ixbt.com/news/2026/12/04/anthropic-sozdast-v-indii-laboratoriiu-prikladnogo-ii-kotoraia-budet-zanimatsia-razrabotkoi-resenii-dlia-gosudarstvennyx-uslug.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750503/media-03938391a2f876f11d01bb55dbc4b51235a772cbc47816ef231457fb3a13083c.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-04T13:01:00+00:00",
-   "category": "other"
   }
  ]
 }
