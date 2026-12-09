@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:53:09.197663+00:00",
+ "updated": "2026-12-09T17:43:31.027530+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,13 +43,13 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "Hugging Face",
@@ -108,6 +108,182 @@
   }
  ],
  "items": [
+  {
+   "id": "3db4b79d8fba",
+   "title": "The transition to post-quantum cryptography is urgent but confusing",
+   "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-09T17:34:17+00:00",
+   "category": "other"
+  },
+  {
+   "id": "cd634c416f63",
+   "title": "ИИ оставил обычных пользователей без SSD: поставки накопителей в розницу рухнули на 19 % за год",
+   "summary": "Согласно последнему исследованию рынка твердотельных накопителей, проведённому аналитической компанией TrendForce, в 2025 году на мировом розничном рынке SSD для потребительского сегмента наблюдались снижение объемов…",
+   "link": "https://3dnews.ru/1152412",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152412/kingston-ssd-2.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T17:20:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "9cf05ec99a93",
+   "title": "[СКРЫТО] в документах съедает рабочее время: как безопасно использовать ИИ для работы с документами",
+   "summary": "Разработчики давно научились выжимать максимум из нейросетей, они пишут с ними код, ищут ошибки, создают артефакты.",
+   "link": "https://habr.com/ru/companies/izimask/articles/1118104/?utm_campaign=1118104&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/70/64/57/7064577631a13488dc41939011907439.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T17:19:36+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ca3ca27196e4",
+   "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+   "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers,…",
+   "link": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-09T17:17:03+00:00",
+   "category": "models"
+  },
+  {
+   "id": "be07e8209573",
+   "title": "Как я решаю проблему багов ИИ",
+   "summary": "В Beat Flow по инвайтам записалось 400 человек, а до софтланча — один день.",
+   "link": "https://habr.com/ru/articles/1118106/?utm_campaign=1118106&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/90/4e/03/904e0343b69fa728d137eabcbf179db5.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T17:14:54+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ea9365aaf40a",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "summary": "",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-09T17:04:49+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "09528753775d",
+   "title": "«Буду рад обсудить» в каждом третьем письме: как мы вычищали нейрослоп из сопроводительных и что пошло не так",
+   "summary": "Мы делаем JobPath, и одна из вещей, которые он умеет, это писать сопроводительное письмо под конкретную вакансию.",
+   "link": "https://habr.com/ru/articles/1117844/?utm_campaign=1117844&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a8/f3/da/a8f3da12ba09b3a77ad212078c73ad82.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T17:00:18+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ad7824c4b950",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T17:00:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "3c6f4e392762",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-09T17:00:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "40c7cdd49668",
+   "title": "Google добавила в офисные приложения мини-агентов — они создаются простыми словами и выполняют рутинную работу",
+   "summary": "В октябре компания Google Cloud анонсировала «агента Gemini» — универсального помощника для корпоративных задач.",
+   "link": "https://3dnews.ru/1152409",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152409/google-intro-gemini-techspot.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T17:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "99ae7987bb71",
+   "title": "HappyWan от Alibaba — видеомодель с клипами до 45 секунд",
+   "summary": "В ленте куча ИИ-видео про отношения, драмы с котами и мини-сериалы, а вы до сих пор не знаете, как собрать такой ролик?",
+   "link": "https://habr.com/ru/companies/selectel/articles/1118032/?utm_campaign=1118032&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/21/5e/c5/215ec52d13a5cc1617096a9dd20edc05.jpeg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T16:30:16+00:00",
+   "category": "other"
+  },
+  {
+   "id": "8422e0c93fad",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the…",
+   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T16:30:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d37dca4c75ab",
+   "title": "Как правильно делегировать задачи ИИ‑агентам. Мои три правила",
+   "summary": "Перед новой функцией я могу час просидеть над кодом/изучая чужие решения, не попросив агента изменить ни строчки. Я открываю похожие реализации, читаю документации, смотрю, как ту же задачу решили другие.",
+   "link": "https://habr.com/ru/articles/1118088/?utm_campaign=1118088&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/57/58/3b/57583ba225274f8e32475872f1fcbc1a.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T16:24:29+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "bf6137f7b53a",
+   "title": "Ryntar — Elasticsearch-совместимый поисковый сервер на Rust в 2,75 раза быстрее",
+   "summary": "Всё началось с простого эксперимента.",
+   "link": "https://habr.com/ru/articles/1118080/?utm_campaign=1118080&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f1/41/90/f1419061599dbe57be53e669f0966b07.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T16:07:47+00:00",
+   "category": "other"
+  },
+  {
+   "id": "09eb5057e096",
+   "title": "Вышла Nano Banana 3. Что известно про новый редактор изображений",
+   "summary": "Вы наверняка слышали про Nano Banana 2, нейросеть от Google, которая отлично справлялась с генерацией картинок. Раз она работает, тогда зачем менять (кроме качества)?",
+   "link": "https://habr.com/ru/companies/selectel/articles/1118024/?utm_campaign=1118024&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c9/d5/62/c9d5629580c442d590a23e0c680d1461.jpeg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T16:04:21+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "cb517d005a38",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-09T16:00:00+00:00",
+   "category": "research"
+  },
   {
    "id": "dce2acad49b2",
    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
@@ -4331,182 +4507,6 @@
    "lang": "en",
    "date": "2026-12-05T16:07:52+00:00",
    "category": "models"
-  },
-  {
-   "id": "2254199653b6",
-   "title": "ИИ OpenAI случайно решил задачу из информатики, над которой учёные бились десятилетиями, и сам того не заметил",
-   "summary": "ИИ-модель OpenAI решала задачу об умножении матриц и попутно, сама того не заметив, получила ключ к решению другой задачи, над которой специалисты по теории вычислений бились десятилетиями.",
-   "link": "https://3dnews.ru/1152246",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152246/openai.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-05T15:41:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a7d20a214cef",
-   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand.",
-   "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T15:36:48+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "1f4ee02a8b2d",
-   "title": "Вырастить, а не дообучить: как мы нарастили песенную модель YuE2 с 3,6 до 4,6 млрд параметров на трёх RTX 3090",
-   "summary": "YuE2-3B от команды m-a-p — открытая модель «текст в песню»: на входе строка стиля и текст с разметкой частей, на выходе песня целиком, с вокалом и аккомпанементом, до восьми минут.",
-   "link": "https://habr.com/ru/articles/1116336/?utm_campaign=1116336&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/28/b4/90/28b490b517e0c25d6076636100f6624b.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-05T15:30:31+00:00",
-   "category": "models"
-  },
-  {
-   "id": "84099a80f39a",
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron.",
-   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-05T15:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "fe034fde3110",
-   "title": "ЦРУ, ФБР и даже Минсельхоз — в США подозревают, что за серией взломов стоят китайские хакеры с ИИ",
-   "summary": "За недавними взломами компьютерных систем, которыми пользуются ЦРУ, ФБР и Министерство сельского хозяйства США, вероятно, стоят связанные с Китаем хакеры.",
-   "link": "https://3dnews.ru/1152243",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152243/kevin-horvat-Pyjp2zmxuLk-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-05T14:10:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "dc6fc45dbf91",
-   "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-   "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices.",
-   "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/youtube_logo_slide.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T14:01:59+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "f076dd4bf40e",
-   "title": "Как Тейлор взломал маркетинг с помощью AI",
-   "summary": "Тейлор выпустил Laravel на Rust , и все вокруг встали на уши. Кто-то хейтил, кто-то восхищался, кто-то уже начал подумывать о переписывании своего PHP-проекта на Rust, а кто-то, возможно, даже начал переписывать.",
-   "link": "https://habr.com/ru/articles/1116326/?utm_campaign=1116326&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b1/cb/22/b1cb22a69d51299c74f787e5ca37460c.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T14:01:21+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2098748967d9",
-   "title": "Купить или написать самим: как ИИ поменял наш список подписок в GPTunneL",
-   "summary": "Мы отменили подписки на Zoom, Altcraft и ещё несколько сервисов. В сумме платили за них около 250 тысяч рублей в месяц.",
-   "link": "https://habr.com/ru/companies/gptunnel/articles/1116316/?utm_campaign=1116316&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/76/57/d6/7657d67907550e7cd669caa211af3ae6.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T13:50:55+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b16d7c2880ac",
-   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-   "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve.",
-   "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T13:32:45+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d8ac68d8e018",
-   "title": "Ассистент, а не агент: как спроектировать предсказуемую LLM-систему",
-   "summary": "Привет! Меня зовут Владимир Суворов, я Tech Lead Data Science и core-разработчик open-source AutoML-фреймворка OutBoxML.",
-   "link": "https://habr.com/ru/articles/1116310/?utm_campaign=1116310&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e3/1d/18/e31d181e57301ef3b3f03842844eeaa7.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-05T13:15:56+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5df24de283e6",
-   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-   "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips.",
-   "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T13:10:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "80b4320b5122",
-   "title": "[Перевод] Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний",
-   "summary": "ИИ позволяет писать код быстрее, но что толку, если команда уже не успевает его проверять?",
-   "link": "https://habr.com/ru/companies/otus/articles/1115682/?utm_campaign=1115682&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/04/23/1b/04231b3059c3ee2d0b5298dcdd562126.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T13:02:57+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b0d081b87177",
-   "title": "Qwen4 — в кодеры, GigaChat4 — в авторы: как 43 задания распределили 12 GGUF-моделей по ролям в llama-runner",
-   "summary": "В прошлой статье — « Как я подружил llama-server с Claude Code: доработка Go-лаунчера для локальных LLM » — я описывал свой лаунчер llama-runner .",
-   "link": "https://habr.com/ru/articles/1116306/?utm_campaign=1116306&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1116306/ac001d6563ec811b43ca32a137d50987/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T13:02:02+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ee1fd140c698",
-   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-   "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-05T13:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d30d01069289",
-   "title": "Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200",
-   "summary": "Пару недель назад я чуть не купил вторую Claude Ultra за $200. Недельный лимит на основной подписке у меня кончался где-то на 4-5 день, и план был простой, докупить вторую и закрыть ей всё.",
-   "link": "https://habr.com/ru/articles/1116290/?utm_campaign=1116290&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8b/ab/b4/8babb469bdfd2e66ba276708c6a16e3d.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-05T12:20:53+00:00",
-   "category": "models"
-  },
-  {
-   "id": "91b1461109c6",
-   "title": "Каким я вижу ИИ-ассистента для саморазвития? От анализа проблем к идее (free for use)",
-   "summary": "В этой статье я фантазирую, каким бы я видел идеального ИИ-репетитора, предлагаю для него фундаментальные заповеди, которые следует встроить в системный промпт, и объясняю, почему именно эти правила-заповеди нужны для…",
-   "link": "https://habr.com/ru/articles/1116262/?utm_campaign=1116262&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b7/42/d5/b742d5ad9b1fd5f7184fdc0267a5e592.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T11:28:09+00:00",
-   "category": "tools"
   }
  ]
 }
