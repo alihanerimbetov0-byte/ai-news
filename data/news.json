@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:19:40.305928+00:00",
+ "updated": "2026-12-09T23:20:25.102707+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,13 +43,13 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "source": "Hugging Face",
@@ -109,10 +109,109 @@
  ],
  "items": [
   {
+   "id": "1f21968723fc",
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-09T22:45:59+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "2799c0aac51e",
+   "title": "Эксперимент с 400 учёными показал: ИИ увеличил число начатых исследований, но не публикаций",
+   "summary": "Через полгода после предоставления доступа к Claude Code участники начали на 14% больше эмпирических проектов, однако не стали чаще отправлять статьи в журналы или размещать их в открытом доступе Anthropic опубликовала…",
+   "link": "https://www.ixbt.com/news/2026/12/10/eksperiment-s-400-ucenymi-pokazal-ii-uvelicil-cislo-nacatyx-issledovanii-no-ne-publikacii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752599/media-99619328632159368d7b61c56e371a26822a8f8f0b9c9d1dd7ab0dd1677bc49d.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-09T22:32:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ede7fc8631d5",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-09T22:30:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a0d5e8bba767",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T22:26:39+00:00",
+   "category": "business"
+  },
+  {
+   "id": "0a521836f987",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T22:19:32+00:00",
+   "category": "business"
+  },
+  {
+   "id": "151246065bbc",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T21:48:56+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "172beb73d9ed",
+   "title": "Лимиты Antigravity тают, а модель тупеет на глазах",
+   "summary": "В начале декабря подписка Antigravity начала таять за пару вечеров, а Gemini 4 Neon стал отвечать заглушками и сыпать ошибками 503.",
+   "link": "https://habr.com/ru/articles/1118164/?utm_campaign=1118164&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/31/3c/f7/313cf73fc74f1a8db6898cece7a33900.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T21:39:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5f9b4604326c",
+   "title": "Рекомендации, как работать с ИИ агентом",
+   "summary": "Сначала мы просто используем llm как чат-ассистента, полностью контролируя входящую информацию и выполняя действия вручную. Но в какой то момент работать мясным прокси надоедает и все приходят к агентским приложениям.",
+   "link": "https://habr.com/ru/articles/1118160/?utm_campaign=1118160&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1118160/10377f5c1a8862d8d89f98119e7d5a59/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T21:31:56+00:00",
+   "category": "models"
+  },
+  {
    "id": "317c41325a6a",
    "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T21:17:22+00:00",
+   "category": "business"
+  },
+  {
+   "id": "950960376221",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
    "source": "TechCrunch",
    "lang": "en",
@@ -206,6 +305,17 @@
    "lang": "ru",
    "date": "2026-12-09T20:04:00+00:00",
    "category": "tools"
+  },
+  {
+   "id": "360c343e771c",
+   "title": "AMD перетряхнула руководство ради следующего этапа роста — у компании новый президент",
+   "summary": "AMD объявила о масштабной реорганизации высшего руководства, призванной помочь справиться с растущим спросом на вычислительные мощности и ускорить развитие бизнеса в сфере искусственного интеллекта.",
+   "link": "https://3dnews.ru/1152421",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152421/epyc_9006_01.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T19:54:00+00:00",
+   "category": "hardware"
   },
   {
    "id": "f83fe81d2e40",
@@ -4396,116 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-06T09:17:15+00:00",
-   "category": "other"
-  },
-  {
-   "id": "00ce2157cec5",
-   "title": "Хороший, плохой, злой Терминатор — кто и как заставляет нейросеть выполнять скрытые инструкции",
-   "summary": "В научном и профессиональном сообществе продолжают говорить о нейросетях, которые можно дообучить таким образом, чтобы они меняли свое поведение при упоминании кодового слова в промпте.",
-   "link": "https://habr.com/ru/companies/profi_ru/articles/1116466/?utm_campaign=1116466&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8f/ef/99/8fef999942505676b955add083e1a3f1.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-06T09:09:07+00:00",
-   "category": "research"
-  },
-  {
-   "id": "14b3dcc6f3c9",
-   "title": "Кто научил нейросеть врать",
-   "summary": "В ноябре Пол Кристиано, один из изобретателей обучения моделей на человеческих оценках, а теперь член совета директоров OpenAI Foundation, на Хинтоновских лекциях сказал , что риск выхода ИИ из-под контроля в ближайшие…",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1116052/?utm_campaign=1116052&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/23/51/54/235154fdf1b42dc18d47d1fcade74902.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-06T09:06:14+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9e81d8e93209",
-   "title": "YouTube Premium и YouTube Music перестают платить отчисления за полностью созданную ИИ музыку",
-   "summary": "Компания решила поддержать настоящих музыкантов YouTube Music и YouTube Premium исключают музыку, полностью созданную с помощью ИИ, из системы выплат по подписке.",
-   "link": "https://www.ixbt.com/news/2026/12/06/youtube-premium-i-youtube-music-perestaiut-platit-otcisleniia-za-polnostiu-sozdannuiu-ii-muzyku.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751089/media-90de49b2c8b1d3277afbc5eb3d21d16b10ec4a339c71bc1e6b7facf7c4c697d1.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-06T08:38:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "4bd832a97aa4",
-   "title": "Жители Калифорнии получат право на общение с реальными сотрудниками службы поддержки",
-   "summary": "С 1 января 2027 года жители Калифорнии получат право на общение с реальным человеком — сотрудником службы поддержки.",
-   "link": "https://habr.com/ru/articles/1116470/?utm_campaign=1116470&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/76/fd/91/76fd91036196d3cfcd47b6b2dd405b9c.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-06T08:37:12+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f5f41a0ae193",
-   "title": "Что такое функция и почему нейросеть всего лишь функция | Лучший курс по глубокому обучению #1",
-   "summary": "Начать, пожалуй, стоит с того, что по первому образованию я вообще-то юрист. Сейчас я учусь в математической магистратуре, но отношения с математикой у меня по-прежнему несколько специфические.",
-   "link": "https://habr.com/ru/articles/1116468/?utm_campaign=1116468&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/67/88/4a/67884a7d7de93a950aa3a69967c0f945.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-06T08:24:18+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "f134a959c045",
-   "title": "Intel первой научилась выпускать гигантские корпуса для ИИ-чипов — 120 × 120 мм и более 20 кремниевых мостов",
-   "summary": "Intel Foundry начала массовое производство корпусов размером 120 × 120 мм для сборных ИИ-чипов.",
-   "link": "https://3dnews.ru/1152254",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152254/dfwqdqwdqdq.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-06T08:15:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "61b5ff997e67",
-   "title": "Claude помог найти неисправность в автомобиле по двухминутной аудиозаписи",
-   "summary": "В эпоху до появления ИИ, если ваш автомобиль начинал издавать странный звук, у вас, скорее всего, были бы два варианта: отвезти его к механику, чтобы тот выяснил причину, или надеяться, что кто‑то из членов семьи,…",
-   "link": "https://habr.com/ru/articles/1116312/?utm_campaign=1116312&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1116312/81ab64c0f7dcd1f4f7528b4d0d7eff40/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-06T08:12:10+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f5e5514bc9b3",
-   "title": "Как я работаю с нейросетями, часть 4: редактор статей, публикация на семь площадок, гайды по стилю, тесты",
-   "summary": "Это четвёртая часть гайда о том, как я работаю с нейросетями.",
-   "link": "https://habr.com/ru/companies/aenix/articles/1116434/?utm_campaign=1116434&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9a/a9/8e/9aa98e03b71733651d4e0c6497b5bdf3.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-06T08:01:09+00:00",
-   "category": "other"
-  },
-  {
-   "id": "4a900a44e92a",
-   "title": "А сэкономил ли я на нейросетях? Разбор стоимости создания SaaS приложения",
-   "summary": "Просьба уважаемых программистов не пинать ногами сильно, я просто экспериментировал и во всем виновата моя внутренняя жаба)) Весной этого года программист выкатил мне цену 12 000 долларов за SaaS приложение, которое…",
-   "link": "https://habr.com/ru/articles/1116462/?utm_campaign=1116462&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/57/a9/9d/57a99d43097c5bf7b283bc950b0bd33f.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-06T07:58:04+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e2da673925ff",
-   "title": "Искусственный интеллект отнимает рабочие места — и это не преувеличение. Билл Гейтс обратился с предложениями к властям США",
-   "summary": "Многие потеряют рабочие места из-за искусственного интеллекта Билл Гейтс опубликовал открытое письмо Конгрессу США, в котором сделал несколько предложений по искусственному интеллекту для предстоящего 120-го созыва…",
-   "link": "https://www.ixbt.com/news/2026/12/06/iskusstvennyi-intellekt-otnimaet-rabocie-mesta-i-eto-ne-preuvelicenie-bill-geits-obratilsia-s-predlozeniiami-k-vlastiam-ssa.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751051/media-d654ffd73267b1f794e36d7f537a02457663dbd0a04d554501096359704618ac.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-06T07:10:00+00:00",
    "category": "other"
   }
  ]
