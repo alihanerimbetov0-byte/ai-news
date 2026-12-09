@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:55:03.467639+00:00",
+ "updated": "2026-12-09T15:53:09.197663+00:00",
  "categories": [
   {
    "id": "models",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "source": "MIT Tech Review",
@@ -108,6 +108,127 @@
   }
  ],
  "items": [
+  {
+   "id": "dce2acad49b2",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T15:25:26+00:00",
+   "category": "business"
+  },
+  {
+   "id": "b098f669c844",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following…",
+   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-12-09T14:54:05+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9e080bd09fa2",
+   "title": "Натренированный играть как обычный человек ИИ уничтожил команду «элитных» ботов в Counter-Strike 2 за 17 секунд",
+   "summary": "Американская исследовательская ИИ-лаборатория Frisson Labs натренировала свою нейросетевую модель Syte-80M, чтобы играть в условно-бесплатный соревновательный шутер Counter-Strike 2 от Valve как обычный человек.",
+   "link": "https://3dnews.ru/1152403",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152403/00.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T14:47:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c4f1d5c6462a",
+   "title": "Запись вебинара «Новая инженерия разработки: ИИ-агенты, quality gates и безопасный код»",
+   "summary": "ИИ-агенты постепенно становятся полноценными участниками процесса разработки: получают доступ к внутренним инструментам, используют накопленную экспертизу команд и самостоятельно выполняют задачи.",
+   "link": "https://habr.com/ru/companies/pvs-studio/articles/1118038/?utm_campaign=1118038&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ea/47/66/ea476691adc90492e95c6386215fda42.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T14:40:45+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "7b08c9048b10",
+   "title": "MyLLM 1.0: все ваши подписки на нейросети в одном шлюзе для всей команды (Open Source)",
+   "summary": "Claude, Grok, Codex и Kimi на одном сервере: расход по каждому и заполнение окон подписок. Я добрался до версии 1.0.0.",
+   "link": "https://habr.com/ru/articles/1118036/?utm_campaign=1118036&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/bc/7b/aa/bc7baad7e674f7df99074543d178263f.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T14:34:37+00:00",
+   "category": "models"
+  },
+  {
+   "id": "05cea0677172",
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will…",
+   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-09T14:30:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b3f11b2dc030",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T14:30:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "967ee173229c",
+   "title": "Fraud prevention as a catalyst for growth",
+   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently.",
+   "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-12-09T14:22:13+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "57e6bd463dea",
+   "title": "Хакерам теперь нужно всего три часа на подготовку к атаке вместо месяцев — ФБР винит искусственный интеллект",
+   "summary": "Подразделение ФБР по кибербезопасности заявило, что искусственный интеллект значительно ускоряет процесс проведения кибератак.",
+   "link": "https://3dnews.ru/1152401",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152401/541.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T14:13:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ed4a3d693565",
+   "title": "Microsoft говорит, что ИИ-агенты болтают на своем языке. Я посадил двух торговаться и подслушал",
+   "summary": "Президент Microsoft Брэд Смит заявил, что ИИ-агенты начали общаться на языке, которого люди не понимают.",
+   "link": "https://habr.com/ru/articles/1118026/?utm_campaign=1118026&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1118026/b43607cea5b5c2abf1a120a78e761eed/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T14:02:40+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "7f03a6474c58",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T14:00:00+00:00",
+   "category": "other"
+  },
   {
    "id": "bb8cc448befa",
    "title": "AI‑дайджест #7: новые модели, доказательство гипотезы Римана и агенты с правом на сделку",
@@ -877,6 +998,17 @@
    "lang": "ru",
    "date": "2026-12-09T00:32:23+00:00",
    "category": "hardware"
+  },
+  {
+   "id": "26005cd2c688",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "summary": "",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-09T00:00:00+00:00",
+   "category": "tools"
   },
   {
    "id": "8f283be08d28",
@@ -4375,138 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-05T11:28:09+00:00",
    "category": "tools"
-  },
-  {
-   "id": "654b1d006a51",
-   "title": "Облачная модель планирует, локальная Qwen пишет: 91% меньше облачных токенов и лучше проверенный код",
-   "summary": "Я дал двум сессиям OMP один и тот же запрос на разработку приложения. В одной GPT-6 Luna делала всё сама.",
-   "link": "https://habr.com/ru/articles/1116260/?utm_campaign=1116260&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/64/c6/15/64c615c1e3b1901bfe8d5ffa2db8cc2a.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-05T11:23:02+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a409330bcf8f",
-   "title": "AMD готовит ответ на Nvidia DLSS 5? Компания работает над технологией нейронного рендеринга",
-   "summary": "Но пока без подробностей Компания AMD тоже работает над технологией нейронного рендеринга.",
-   "link": "https://www.ixbt.com/news/2026/12/05/amd-gotovit-otvet-na-nvidia-dlss-5-kompaniia-rabotaet-nad-texnologiei-neironnogo-renderinga.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750788/media-49f020374dda2e911f4d5e6ac92272e774c1321e3e5bd86d48f79d52c3bf2216.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-05T11:05:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "de4f3eeb4572",
-   "title": "KYC в Claude: что происходит прямо сейчас",
-   "summary": "С ноября пользователи Claude из России массово сталкиваются с проверкой личности: паспорт, селфи, а дальше кому как повезёт.",
-   "link": "https://habr.com/ru/articles/1116256/?utm_campaign=1116256&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c6/3c/0a/c63c0a783df4cc180e22c4f83b3369da.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T11:03:15+00:00",
-   "category": "models"
-  },
-  {
-   "id": "962e99984f3d",
-   "title": "FCC и Nvidia помогают SpaceX запустить орбитальные дата-центры",
-   "summary": "25 ноября FCC одобрила запуск компанией SpaceX 1 000 000 орбитальных дата-центров. Значит ли это, что эра космических ЦОДов наступила?",
-   "link": "https://habr.com/ru/companies/ruvds/articles/1116010/?utm_campaign=1116010&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/be/2b/e1/be2be1e763e11bd0ec8682b3875bd1d6.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T11:00:46+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "3bfc3002e161",
-   "title": "Делаем ассеты в стиле Старкрафта в Nano Banana 2 Lite",
-   "summary": "Вдохновившись опытом OpenStarCraft — версии легендарной РТСки, сделанной с помощью Claude 5 — сегодня попробуем нарисовать юнитов и здания по мотивам знакомой до боли игры.",
-   "link": "https://habr.com/ru/companies/studyai/articles/1115626/?utm_campaign=1115626&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/14/27/68/14276835c2041c063742b69521d82ebc.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T11:00:45+00:00",
-   "category": "models"
-  },
-  {
-   "id": "cf81104c0514",
-   "title": "Китайские хакеры могут похитить новейшие ИИ-модели Anthropic и OpenAI, уверены эксперты",
-   "summary": "Защиты Anthropic и OpenAI может оказаться недостаточно, чтобы помешать хакерам, действующим в интересах Китая или другой страны с сильной киберразведкой, похитить веса их передовых ИИ-моделей.",
-   "link": "https://3dnews.ru/1152234",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152234/chirayu-trivedi-M1yPeeHZ08w1-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-05T10:59:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9fe5811a2d30",
-   "title": "Ни мощного CPU, ни мощного iGPU, но 96 ГБ ОЗУ и цена 4000 долларов. Таким получился новый мини-ПК Khadas Mind Pro",
-   "summary": "Цена из-за объёма памяти У компании Intel пока нет аналога процессорам AMD Ryzen AI Max, но производителям ПК это не мешает создавать продукты, которые позиционируются примерно так же.",
-   "link": "https://www.ixbt.com/news/2026/12/05/ni-moshhnogo-cpu-ni-moshhnogo-igpu-no-96-gb-ozu-i-cena-4000-dollarov-takim-polucilsia-novyi-mini-pk-khadas-mind-pro.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750785/media-d955b364cef1c3825d7d768b593c6b5c1a4ae05771c67dc900266eaf51a647aa.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-05T10:56:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "7e185c587472",
-   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-   "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question.",
-   "link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T10:50:03+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "3aed1989b83f",
-   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-   "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help.",
-   "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T10:29:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c0edfe318bf7",
-   "title": "Знаменитый закон Мёрфи применительно к ИИ",
-   "summary": "Историческую фразу инженер Эдвард Мёрфи сказал во время испытаний на авиабазе Эдвардс о своём ассистенте, неправильно подключившем датчики: «If there's any way to do it wrong, he will» (« Если есть хоть какой-то способ…",
-   "link": "https://habr.com/ru/articles/1116248/?utm_campaign=1116248&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ea/ac/d0/eaacd0ccf7abb706924e4709f57e5cf2.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T10:20:27+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "ac7704512335",
-   "title": "Положил ключ AWS в /.env: его украли и полезли к нейросетям",
-   "summary": "30 ноября я положил в /.env пустого сайта ключ AWS и никому о сайте не сказал. Через 31 час ключ забрал сканер, ещё через 72 минуты им начали пользоваться, а за три дня к AWS с ним обратились 54 раза из шести стран.",
-   "link": "https://habr.com/ru/articles/1116250/?utm_campaign=1116250&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/04/ed/93/04ed9316fb0a4cdae5e5ffddf7b596b4.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T10:18:51+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c03a5e00a5bd",
-   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-   "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors.",
-   "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T10:12:38+00:00",
-   "category": "policy"
   }
  ]
 }
