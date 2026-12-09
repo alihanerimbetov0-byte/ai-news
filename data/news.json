@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:18:53.265311+00:00",
+ "updated": "2026-12-09T21:19:40.305928+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -109,6 +109,127 @@
  ],
  "items": [
   {
+   "id": "317c41325a6a",
+   "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T21:17:22+00:00",
+   "category": "business"
+  },
+  {
+   "id": "e5726087fcaa",
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "summary": "This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-09T21:15:28+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "55242a21b473",
+   "title": "Суперцикл памяти дал трещину — аналитики заговорили о скором развороте рынка",
+   "summary": "Питаемый ИИ «суперцикл» на рынке памяти, который, как ожидалось, продлится до следующего десятилетия, начинает расшатываться.",
+   "link": "https://3dnews.ru/1152428",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152428/698.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T21:08:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "c29e0437a52c",
+   "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
+   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+   "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "image": "https://media.wired.com/photos/6b18168cfb467321a63eb98b/master/pass/120826-OpenAI%20Water%20Usage.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-09T21:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "c8daf44ca4b7",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T20:53:13+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "9a1b9f9a63eb",
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent.",
+   "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-09T20:27:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "477b10674d9e",
+   "title": "qwen4-35b-a3b — пример работы в длинном контексте",
+   "summary": "Alibaba сделала что то необычное. Простейший тест квантованного qwen4-35b-a3b:udQ4kxl на длинных контекстах удивляет.",
+   "link": "https://habr.com/ru/articles/1118148/?utm_campaign=1118148&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1118148/858ec1efdb89c478872393f0cd39a92a/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T20:15:08+00:00",
+   "category": "models"
+  },
+  {
+   "id": "35de322c1006",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T20:04:30+00:00",
+   "category": "research"
+  },
+  {
+   "id": "b7751598d9c1",
+   "title": "OpenAI научит ИИ искать дыры в прошивках маршрутизаторов и другой электроники — даже без доступа к исходному коду",
+   "summary": "OpenAI готовит сервис бинарного сканирования, предназначенный для поиска уязвимостей в прошивках электронных устройств.",
+   "link": "https://3dnews.ru/1152425",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152425/6475.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T20:04:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "f83fe81d2e40",
+   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+   "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+   "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+   "image": "https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-09T19:45:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "1f89f26c707e",
+   "title": "Для медицинского ИИ создали «чёрный ящик», который фиксирует каждое решение алгоритма",
+   "summary": "Протокол MedLog проверили в четырёх медицинских организациях трёх стран и обнаружили ошибки алгоритмов, которые проявлялись только при работе с реальными пациентами Открытый протокол MedLog записывает, как медицинские…",
+   "link": "https://www.ixbt.com/news/2026/12/09/dlia-medicinskogo-ii-sozdali-cernyi-iashhik-kotoryi-fiksiruet-kazdoe-resenie-algoritma.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752560/media-d7582463fced69aef689dc77a6dcf552d3849ee1007f16f8c0e900467fc56191.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-09T19:27:00+00:00",
+   "category": "research"
+  },
+  {
    "id": "44aa1b86df35",
    "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
    "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort.",
@@ -153,6 +274,17 @@
    "category": "models"
   },
   {
+   "id": "827b8056b75b",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "summary": "Anthropic is also releasing a curated page of public artifacts.",
+   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-09T19:00:00+00:00",
+   "category": "models"
+  },
+  {
    "id": "2a06e2adc732",
    "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
    "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics.",
@@ -184,6 +316,17 @@
    "lang": "en",
    "date": "2026-12-09T18:20:18+00:00",
    "category": "business"
+  },
+  {
+   "id": "550e879ddd76",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-09T18:00:00+00:00",
+   "category": "other"
   },
   {
    "id": "a370e01f287b",
@@ -932,6 +1075,17 @@
    "lang": "ru",
    "date": "2026-12-09T09:01:33+00:00",
    "category": "models"
+  },
+  {
+   "id": "e76431827bf2",
+   "title": "How much water and electricity does AI use?",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-09T09:00:00+00:00",
+   "category": "research"
   },
   {
    "id": "4886fb2b57bb",
@@ -4353,160 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-06T07:10:00+00:00",
    "category": "other"
-  },
-  {
-   "id": "9e4e458deb59",
-   "title": "Как мы встроили глобальный солвер приливов в PyTorch и поймали нейросеть на географическом читерстве",
-   "summary": "В классическом ML всё просто: перемешал датасет, отложил 20% на тест — и считай метрики.",
-   "link": "https://habr.com/ru/articles/1116438/?utm_campaign=1116438&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e1/32/2d/e1322d104f3e59d4974add8882bb5fd9.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-06T04:37:55+00:00",
-   "category": "research"
-  },
-  {
-   "id": "fee07dd49811",
-   "title": "Бенчмарк-байки: как я ИИ для геймдева выбирал",
-   "summary": "Disclaimer: Мне забанили Клод, и вместо создания нового аккаунта я пошел искать альтернативку. Как выбирать? Конечно же, по бенчам! Но чужие бенчи такие же бессмысленные, как IQ-тесты, так что пришлось сделать свой.",
-   "link": "https://habr.com/ru/articles/1116416/?utm_campaign=1116416&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d3/f9/19/d3f9196c96f0004ea91547de85f1da0d.webp",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-06T04:12:15+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5c368ebbcfef",
-   "title": "Прогнозирование волатильности",
-   "summary": "Почасовые прогнозы реализованной волатильности на 24 часа вперёд с использованием базовых моделей HAR, рыночных признаков и методов машинного обучения.",
-   "link": "https://habr.com/ru/articles/1116436/?utm_campaign=1116436&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/99/0c/f2/990cf25602f785abf408e16d664f565f.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-06T03:14:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6f4ae7cd756c",
-   "title": "ИИ Claude диагностировал неисправность автомобиля по двухминутной аудиозаписи",
-   "summary": "Механик подтвердил «диагноз» Владелец автомобиля услышал странный низкий гул во время движения и решил выяснить его причину с помощью искусственного интеллекта.",
-   "link": "https://www.ixbt.com/news/2026/12/06/ii-claude-diagnostiroval-neispravnost-avtomobilia-po-dvuxminutnoi-audiozapisi.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750972/media-1b8c22e872776233ea82c5b4ab1493309b2bb83e3029edd01ef53d134f0af468.webp",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-06T01:53:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c7d6020ef8a6",
-   "title": "Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р",
-   "summary": "Та же машина, что и в прошлый раз: плата под Xeon E5-2696 v4 (22 ядра, 44 потока), 128 ГБ DDR3-1600 и GTX 1070 на 8 ГБ. Комплект с процессором и памятью около 35 тысяч рублей, карта ещё 8 тысяч. Итого тысяч 43.",
-   "link": "https://habr.com/ru/articles/1116430/?utm_campaign=1116430&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/59/bc/4e/59bc4e624d07fcfeec860505fb074f42.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-06T01:10:05+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1c400050a712",
-   "title": "Илон Маск срочно ищет ускорители Nvidia GB300 для Grok",
-   "summary": "Но оборудование «на бумаге» не подходит Илон Маск заявил, что SpaceX срочно требуется дополнительная вычислительная мощность для запуска ИИ-модели Grok.",
-   "link": "https://www.ixbt.com/news/2026/12/06/ilon-mask-srocno-ishhet-uskoriteli-nvidia-gb300-dlia-grok.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750952/media-8665f03119d486d488aa607602639e8c40fffc5857f8c5544764ba129349fdda.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-06T00:30:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8430c89fb369",
-   "title": "Qualcomm придумала, как заставить смартфон перегреваться еще быстрее: новый ИИ-чип с потреблением 8 Вт разогревает смартфон до критической температуры за 86 секунд",
-   "summary": "CPN3050 добавит в смартфоны память уровня HBM Qualcomm разрабатывает отдельный ИИ-чип для смартфонов, который получит собственную высокоскоростную память.",
-   "link": "https://www.ixbt.com/news/2026/12/06/qualcomm-pridumala-kak-zastavit-smartfon-peregrevatsia-eshhe-bystree-novyi-ii-cip-s-potrebleniem-8-vt-razogrevaet-smartfon-do-kriticeskoi-temperatury-za-86-sekund.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1750940/media-e4cd93733b9b203e2c884bbaa19930b5354f664f0d98832bcd76337542150ae2.webp",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-05T23:20:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "f9c8f6bb2c9b",
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-05T22:46:47+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7501f8edf1ed",
-   "title": "Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться",
-   "summary": "Можно ли верить нейросети, когда она объясняет, как убрать страницу из поиска? Я проверил 97 моделей на десяти вопросах по справке Яндекса, Google, Метрики и РСЯ, сначала по памяти, потом с поиском в сети.",
-   "link": "https://habr.com/ru/articles/1116410/?utm_campaign=1116410&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e3/83/a0/e383a0ceaffb9dfa4b6830ac73aa6f80.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-05T20:54:29+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1c8f8b8474d6",
-   "title": "Киберпсихология на практике",
-   "summary": "Персональный компьютер – это ЛСД 21 века Тимоти Лири доктор клинической психологии Сингулярность – это точка, где наши привычные модели придётся отбросить. Точка, где правит новая реальность.",
-   "link": "https://habr.com/ru/articles/1116408/?utm_campaign=1116408&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/33/66/95/3366956ef69e59eafe5b7dcd1898d3e5.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T20:54:22+00:00",
-   "category": "models"
-  },
-  {
-   "id": "03ab832ce195",
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-05T20:22:40+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ae817665979b",
-   "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-   "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption.",
-   "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T20:04:56+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e4b510f53247",
-   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-   "summary": "Freehand gives language models a Bash shell and lets them manage their own memory.",
-   "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T20:00:14+00:00",
-   "category": "models"
-  },
-  {
-   "id": "aa094c677227",
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-05T19:49:32+00:00",
-   "category": "models"
   }
  ]
 }
