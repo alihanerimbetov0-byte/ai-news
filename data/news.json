@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:05:17.166674+00:00",
+ "updated": "2026-12-09T11:51:52.646385+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,171 @@
   }
  ],
  "items": [
+  {
+   "id": "d0085e814138",
+   "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+   "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+   "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+   "image": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-09T11:45:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "c3d435e36452",
+   "title": "Google: «С ИИ ищут больше». Сайты: «Переходов на 40% меньше». Как обе стороны могут быть правы — разбор цифр",
+   "summary": "Google рассказывает рекламодателям, что с ИИ люди ищут больше и подробнее. А медиа по данным Chartbeat получили из Google Search на 40% меньше переходов, чем годом раньше.",
+   "link": "https://habr.com/ru/companies/syntx_ai/articles/1117340/?utm_campaign=1117340&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/36/f0/a5/36f0a5e01fefce1d4061a3e1e3012d01.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T11:41:40+00:00",
+   "category": "other"
+  },
+  {
+   "id": "8a8341f1f6c5",
+   "title": "Claude помог обнаружить крупный объект за Нептуном размером до 900 км",
+   "summary": "Независимо тот же объект обнаружила группа MIT, изучавшая архивные наблюдения спутника TESS 8 декабря 2026 года компания Anthropic рассказала, как модель Claude помогла обнаружить крупный объект за орбитой Нептуна в…",
+   "link": "https://www.ixbt.com/news/2026/12/09/claude-pomog-obnaruzit-krupnyi-obieekt-za-neptunom-razmerom-do-900-km.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752388/media-5d6733ae5f4e5a5eb58a08d941ac785175ec3dcadf4259f1479821baa9ca9f32.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-09T11:41:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "baff528e605d",
+   "title": "[Перевод] Qwen4-35B-A3B против Qwen3.6: тестирование на шести конфигурациях домашнего ПК",
+   "summary": "В день выхода Qwen4-35B-A3B исследователь Джан Лука Байло протестировал модель на трех домашних компьютерах, включая рабочие станции с процессорами Xeon 2013 и 2014 годов выпуска.",
+   "link": "https://habr.com/ru/articles/1117944/?utm_campaign=1117944&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/58/02/9a/58029a1db7aa708c290eacec715124dd.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T11:16:47+00:00",
+   "category": "models"
+  },
+  {
+   "id": "57a632b40210",
+   "title": "[Перевод] Kubernetes для ИИ-агентов: Agent Substrate сохраняет простаивающие сессии в снимок и освобождает worker-поды",
+   "summary": "ИИ-агенты большую часть времени простаивают: ждут промпта от человека, результата инструмента или ответа модели. Kubernetes для такого не создавался.",
+   "link": "https://habr.com/ru/companies/vktech/articles/1117926/?utm_campaign=1117926&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/be/f2/28/bef228e397d33779b97984a78b914219.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T11:08:57+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8e0420c6af08",
+   "title": "Квантовая атака Google на блокчейн заняла 21 секунду",
+   "summary": "Исследователи из Google Quantum AI совместно с коллегой из Королевского технологического института Швеции Мартином Экерей представили метод, который ускоряет взлом современной криптографии до 21 секунды.",
+   "link": "https://habr.com/ru/articles/1117938/?utm_campaign=1117938&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9c/a7/d2/9ca7d208046b2f0f483076e892c7e9af.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T11:07:23+00:00",
+   "category": "research"
+  },
+  {
+   "id": "1b047ce6ee39",
+   "title": "Облачно-распределённая ИИ система управления робототехническими комплексами в недетерминированной среде",
+   "summary": "В 2017 году Google опубликовала работу Attention Is All You Need , в которой была предложена архитектура трансформера.",
+   "link": "https://habr.com/ru/articles/1117672/?utm_campaign=1117672&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/16/c0/b1/16c0b1e69b3de6ea87d78f5f78fe304c.JPG",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T11:04:06+00:00",
+   "category": "other"
+  },
+  {
+   "id": "96eb927b1d1c",
+   "title": "Соучастие в собственном вытеснении",
+   "summary": "Не буду лукавить - большую часть работы я сразу передаю нейронкам и выигрываю от этого. ИИ может разобрать длинный отчёт, сопоставить две версии документа, найти слабое место в аргументации.",
+   "link": "https://habr.com/ru/articles/1117934/?utm_campaign=1117934&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b6/dc/fe/b6dcfe5bde416dcd7f57b00c085abbf3.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T10:58:51+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a09da7d58e6f",
+   "title": "Автоматизация работает, а бизнес теряет деньги. Как вы решаете эту проблему?",
+   "summary": "Автоматизация работает, ошибок в логах нет, ИИ-агент успешно выполняет запросы. Но получает ли бизнес тот результат, ради которого всё это внедрялось?",
+   "link": "https://habr.com/ru/articles/1117928/?utm_campaign=1117928&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1117928/b54acd290d4bcf0d8428ed0afa2726c1/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T10:49:31+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "c81b0af15cb1",
+   "title": "Разработчики ИИ всё чаще запрещают другим сравнивать свои модели с конкурентами — и это угрожает развитию отрасли",
+   "summary": "Исследователи обнаружили рост числа поставщиков ПО, которые устанавливают собственные условия использования и запрещают сравнительное тестирование своих продуктов.",
+   "link": "https://3dnews.ru/1152390",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152390/contract.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T10:44:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e2a289a02b24",
+   "title": "Nintendo разработала собственный ИИ-апскейлер NDSR, и уже встроила его в десяток игр",
+   "summary": "Nintendo разработала собственную технологию масштабирования изображения на алгоритмах искусственного интеллекта.",
+   "link": "https://3dnews.ru/1152389",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152389/nintendo_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-09T10:40:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "f6778651f50d",
+   "title": "Главные изменения WordPress 7.2: новые API редактора, тема Ipsum и поддержка ИИ-агентов",
+   "summary": "8 декабря 2026 года команда разработки WordPress выпустила финальную версию 7.2, получившую кодовое имя «Vince» в честь американского джазового пианиста и композитора Винса Гуаральди.",
+   "link": "https://habr.com/ru/companies/selectel/articles/1117916/?utm_campaign=1117916&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8e/83/7b/8e837b7850875e5fe2b5f28843c6a678.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T10:30:28+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "dbd081e95b34",
+   "title": "Гибрид кода и агента в проде: зачем мы запретили LLM отвечать текстом и стираем ей память после 6 часов тишины",
+   "summary": "Обычный софт ломается о человеческий контекст, а чистых LLM-агентов пользователи уговорят обойти любые правила за пару сообщений.",
+   "link": "https://habr.com/ru/articles/1117876/?utm_campaign=1117876&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6f/8f/d5/6f8fd5420fa7a7133bc472dadce964c2.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-09T10:22:12+00:00",
+   "category": "models"
+  },
+  {
+   "id": "48634a913827",
+   "title": "Anthropic запретила использовать Claude для разработки методов взлома криптографии",
+   "summary": "Anthropic приняла решение запретить пользователям задействовать модель Claude для исследования уязвимостей в широко распространённых стандартах шифрования.",
+   "link": "https://habr.com/ru/articles/1117898/?utm_campaign=1117898&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6b/8f/df/6b8fdf512a6a6b8588f9ea883c5eb8c1.JPG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T10:17:26+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a0e03fb86b55",
+   "title": "Итоги 2026 года. Поздравлять как будто не с чем",
+   "summary": "Мы построили технологии, которые уронили себестоимость производства чего угодно — кода, лекарств, текстов, видео — почти до нуля.",
+   "link": "https://habr.com/ru/articles/1117912/?utm_campaign=1117912&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1a/56/de/1a56de13979bc6c99e1402e714e8d158.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T10:08:14+00:00",
+   "category": "other"
+  },
   {
    "id": "03f0352e843f",
    "title": "Security AI Talks: 18 декабря обсудим LLM в AppSec",
@@ -1272,6 +1437,17 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-08T14:49:28+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bc43c86f3078",
+   "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+   "summary": "The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on. But they've been unanimous on one thing: that society will be upended by the technology they're developing.",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-08T14:30:39+00:00",
    "category": "other"
   },
   {
@@ -4331,182 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-05T06:54:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "3e2edb99d3f6",
-   "title": "Alibaba выпустила первую открытую модель Qwen4 — её можно запустить на обычном ПК",
-   "summary": "Alibaba выпустила Qwen4-35B-A3B — первую модель семейства Qwen4 с открытыми весами. Она принимает текст, изображения и видео, отвечает текстом и поддерживает контекст до 1 048 576 токенов.",
-   "link": "https://3dnews.ru/1152227",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152227/qwen_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-05T06:48:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2664a1d18463",
-   "title": "16 открытых репозиториев для работы с 3D для Fable 5.2 или Opus 5.5 в одной галерее",
-   "summary": "Разработчик под ником rari🈀 представил промпт доля сбора в одну галерею 16 открытых репозиториев для работы с 3D.",
-   "link": "https://habr.com/ru/articles/1116204/?utm_campaign=1116204&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/14/33/0a/14330a431b7653b9554cb0d25ba99c14.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-05T06:26:45+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b1f2700ce537",
-   "title": "Почему агенту важнее хороший проверяющий, чем сильная модель: математика разработки с ИИ",
-   "summary": "Лонгрид-справочник. Целиком около полутора часов чтения, но читать подряд не обязательно, карта ниже.",
-   "link": "https://habr.com/ru/articles/1116198/?utm_campaign=1116198&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1116198/b8ecb34a891131229181d0bb04496fe0/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T05:44:29+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a59567fd74b7",
-   "title": "Ты мне не ври",
-   "summary": "Цветы и секрет романтики первого свидания Осторожно: после прочтения ваши свидания будут искренними",
-   "link": "https://habr.com/ru/articles/1113800/?utm_campaign=1113800&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f5/12/75/f512755dd8138aacc25e08ab0e57180b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T05:00:19+00:00",
-   "category": "other"
-  },
-  {
-   "id": "3ade975bb7f7",
-   "title": "Amazon задаёт тренд на отказ от ИИ-солюционизма",
-   "summary": "Как мы все видим, мир начинает потихоньку уставать от ИИ-солюционизма (внедрения ИИ-технологий во все аспекты нашей жизни) и уставать не от самих технологий, а от их количества, неуместности и, главное, неэффективности.",
-   "link": "https://habr.com/ru/articles/1116184/?utm_campaign=1116184&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1116184/f0651ac66bdf8abae24f1a2adb4acfad/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-05T03:03:04+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b60826091ad0",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-05T01:29:08+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "dde2fffd59d4",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-05T00:14:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ce4323b6ee58",
-   "title": "MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона",
-   "summary": "Продолжение истории о MacAmp, репродукции Winamp 2.95 для macOS на Swift: закрытые issues, Lyrics и Subsonic по просьбам читателей, HD-скины для Retina и 4K, отделённое от плагинов ядро со своим контрактом, веб-пульт,…",
-   "link": "https://habr.com/ru/articles/1115882/?utm_campaign=1115882&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4c/29/71/4c29718544f64b109f0ec1cc6bfc1cd8.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-05T00:09:18+00:00",
-   "category": "other"
-  },
-  {
-   "id": "0e8759300aa8",
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-04T22:07:35+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "a37aed59ac67",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-04T21:02:42+00:00",
-   "category": "research"
-  },
-  {
-   "id": "9b3e71dd75c4",
-   "title": "ИИ Google решил геометрическую задачу, над которой математики бились 69 лет — это упростит работу с 3D в виртуальном и реальном мирах",
-   "summary": "Искусственный интеллект Google Gemini 4 Carbon с помощью группы исследователей компании обосновал математическое утверждение, выдвинутое почти 70 лет назад.",
-   "link": "https://3dnews.ru/1152223",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152223/math.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-04T20:53:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "87f5741f8f83",
-   "title": "ИИ захватывает соцсети: в каждой пятой публикации обнаружены признаки работы нейросетей",
-   "summary": "Компания GPTZero обнаружила признаки работы искусственного интеллекта в 18 % публикаций, проверенных с июля по октябрь 2026 года в пяти социальных сетях.",
-   "link": "https://3dnews.ru/1152221",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152221/GPTZero_18_no_footer_800x600.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-04T20:49:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d11da8cbbe9c",
-   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-   "summary": "A cash crunch has led a humanoid robotics company to miss payroll periods and to fire one of its co-founders after he asked the CEO to repay a company loan to purchase a luxury home.",
-   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-04T20:37:49+00:00",
-   "category": "business"
-  },
-  {
-   "id": "0def228c51b4",
-   "title": "Биткоин рухнул ниже $50 тыс. — инвесторов сильно напугало то, что ИИ когда-то может взломать шифрование криптовалюты",
-   "summary": "Стоимость биткоина в пятницу впервые за два года опустилась ниже отметки в $50 тыс. Инвесторы опасаются, что искусственный интеллект однажды сможет взломать его систему шифрования, пишет CNBC.",
-   "link": "https://3dnews.ru/1152220",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/04/1152220/bitcoin-champion-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-04T20:22:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "e4b395c252db",
-   "title": "[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования",
-   "summary": "Код я сам не пишу. Я работаю в закупках, отвечаю за внедрение ИИ, и всё, что я делаю для коллег, пишет агент на моём ноутбуке. На случай, если с ним что-то случится, настроен запасной агент другого производителя.",
-   "link": "https://habr.com/ru/articles/1116160/?utm_campaign=1116160&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/89/49/c9/8949c9bfca4acdac3a7185839728c48f.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-04T20:10:16+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ef03ebd7b561",
-   "title": "Как проверить сайт для нейросетей: что исправлять по правилам OpenAI, Google и Яндекса",
-   "summary": "Я собрал порядок технической проверки сайта по документации OpenAI, Google и Яндекса: от разрешений для роботов до основного адреса страницы. Начинать стоит с того, что получает робот.",
-   "link": "https://habr.com/ru/articles/1116154/?utm_campaign=1116154&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a7/93/27/a79327b5337eabc32068d0b6542968a8.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-04T20:04:00+00:00",
-   "category": "other"
   }
  ]
 }
