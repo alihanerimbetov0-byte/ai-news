@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:32:43.274617+00:00",
+ "updated": "2026-12-10T23:37:18.128341+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 5
   },
   {
    "source": "Google AI",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "dd6b45593897",
+   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+   "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+   "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+   "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-10T23:21:20+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d13b1ffc15f1",
+   "title": "ИИ-агенты научились самостоятельно настраивать три ускорителя и улучшать параметры пучка",
+   "summary": "Одна агентная система прошла испытания на трёх научных установках в США: на FACET-II она сократила настройку инжектора с 1–2 часов до 15–25 минут, а на синхротроне ALS увеличила заряд электронного пучка в 2,2 раза…",
+   "link": "https://www.ixbt.com/news/2026/12/11/ii-agenty-naucilis-samostoiatelno-nastraivat-tri-uskoritelia-i-ulucsat-parametry-pucka.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753042/media-d51d67f39b66e028357a82cda780279323edb4c809e4ca76a66429944fcc2afc.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-10T22:59:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "3fba159e11b9",
+   "title": "ИИ-агент для ускорителя СКИФ обучили на тысяче диссертаций и испытали на реальной установке",
+   "summary": "Разработка ИЯФ СО РАН и Сбера на базе GigaChat умеет настраивать электронный пучок и искать неисправности, но получает доступ к управлению оборудованием только после согласования своих действий с оператором Пресс-служба…",
+   "link": "https://www.ixbt.com/news/2026/12/11/ii-agent-dlia-uskoritelia-skif-obucili-na-tysiace-dissertacii-i-ispytali-na-realnoi-ustanovke.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753038/media-0f393afdd81c91fb19a8f96a4a72aa736c73dee0f1b0673c0569a52e9319a514.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-10T22:46:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "328fd53bc5ab",
+   "title": "ИИ-анализ логов: как LLM разбирает недельный поток и не создаёт мусорных задач",
+   "summary": "Как мы научили LLM разбирать недельный поток прод-логов, не отдавая модели ни одной сырой записи: агрегация в Elasticsearch, fingerprint, скоринг, дедупликация через Jira и лимиты. Читать",
+   "link": "https://habr.com/ru/articles/1118680/?utm_campaign=1118680&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2b/83/0d/2b830dc46f6dc571a0729fcc0bee408a.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T22:43:49+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3e2d33c3e7af",
+   "title": "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ",
+   "summary": "Платформа для создания музыки Suno собирается с помощью новой маркировки отделить полностью сгенерированную музыку от той, в создании которой участвовал человек, пишет TechCrunch.",
+   "link": "https://habr.com/ru/articles/1118172/?utm_campaign=1118172&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6b/60/08/6b600870410934d9e08763f07aa44edb.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-10T22:30:29+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5ba1faecf873",
+   "title": "Конвейер вопросов между мной и десятью сессиями Claude Code",
+   "summary": "У меня на одной кодовой базе около десяти сессий Claude Code: координатор и агенты, у каждого своя зона. Одновременно работают не больше трёх. Самым трудным оказался не код, а вопросы.",
+   "link": "https://habr.com/ru/articles/1118678/?utm_campaign=1118678&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1118678/6a61007cdb28a3506977664092f610a9/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T22:27:57+00:00",
+   "category": "models"
+  },
+  {
+   "id": "fdcb2aed703a",
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the…",
+   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-10T21:59:56+00:00",
+   "category": "models"
+  },
+  {
+   "id": "27926604d8e5",
+   "title": "Google запустила продажи умных очков с Gemini, которые работают даже с iPhone — но не без ограничений",
+   "summary": "Коллекции умных очков от Google, работающие на базе ИИ-модели Gemini, созданные в партнёрстве с компаниями Samsung, Warby Parker и Gentle Monster, доступны для покупки онлайн и в розничных магазинах, начиная с 10…",
+   "link": "https://3dnews.ru/1152485",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/10/1152485/70215-148009-Product-2-WarbyParker-xl.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-10T21:55:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "62bf511ec413",
+   "title": "Amazon готовит россыпь мобильных ИИ-гаджетов — среди них могут оказаться умные очки",
+   "summary": "Amazon подтвердила намерение расширить линейку устройств с искусственным интеллектом и выйти в сегмент мобильных ИИ-гаджетов в 2027 году.",
+   "link": "https://3dnews.ru/1152484",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/10/1152484/65454.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-10T21:47:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "35295b496018",
+   "title": "Хуанг признал ошибки и пообещал изменить бизнес Nvidia, чтобы ИИ-ускорители не попадали в Китай",
+   "summary": "Генеральный директор Nvidia Дженсен Хуанг (Jensen Huang) намерен изменить принципы работы компании с зарубежными заказчиками, чтобы предотвратить нелегальные поставки передовых ИИ-ускорителей в Китай.",
+   "link": "https://3dnews.ru/1152483",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/10/1152483/nvidia_logo_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-10T21:42:00+00:00",
+   "category": "hardware"
+  },
   {
    "id": "2428f0133924",
    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
@@ -4396,116 +4506,6 @@
    "source": "Хабр · ML",
    "lang": "ru",
    "date": "2026-12-08T08:29:46+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5505d9fd523b",
-   "title": "Как я перестала ждать аналитиков, примерила роль Product Builder и закрыла 98% продуктовых исследований с помощью ИИ",
-   "summary": "Привет, Хабр! Меня зовут Дарья Косова, я продакт-менеджер инфраструктурных сервисов Рег.облака. Для проверки продуктовых гипотез мне регулярно нужны данные, которых нет на готовых дашбордах.",
-   "link": "https://habr.com/ru/companies/runity/articles/1117252/?utm_campaign=1117252&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/da/2f/21/da2f21a18e791638ddc0eccd7ac5ecf9.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T08:21:50+00:00",
-   "category": "research"
-  },
-  {
-   "id": "9074b7a8ac35",
-   "title": "ASINT: анализируем код ИИ-агентов по OWASP ASI Top 10",
-   "summary": "ASINT (Agentic Security Initiative Neuro-symbolic Tester) — наш анализатор агентных приложений, то есть кода, который создает LLM-агентов, управляет их взаимодействием или вызывает их как инструменты.",
-   "link": "https://habr.com/ru/companies/pt/articles/1115032/?utm_campaign=1115032&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ac/db/2e/acdb2eb4797b743ed0e0d5eb8e3da555.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T08:20:42+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ddbf358d6305",
-   "title": "Импортозамещение в телекоме: МТС запустила собственную ИИ-систему NEO",
-   "summary": "По данным компании, новая система позволила сократить число инцидентов в шесть раз Команда МТС ввела в эксплуатацию собственную платформу автоматизированного мониторинга мобильной и фиксированной сетей NEO (Network…",
-   "link": "https://www.ixbt.com/news/2026/12/08/importozameshhenie-v-telekome-mts-zapustila-sobstvennuiu-ii-sistemu-neo.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751879/media-86b3de6949bab56fb9b1c148c3a9df615d5db94fc1cf83fdf4c106a323ce3926.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-08T08:04:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "f6628f33b72f",
-   "title": "Память как главный дефицит, возвращение DDR4 и фотонные пулы на 16 ТБ — дайджест новинок серверного рынка ноября",
-   "summary": "Как и каждый предыдущий месяц, ноябрь набрал десяток анонсов, и почти все вокруг ИИ.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1115892/?utm_campaign=1115892&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/21/6d/4e/216d4eefda2b0a811ea7f47b6e2b5ac6.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T08:00:40+00:00",
-   "category": "other"
-  },
-  {
-   "id": "cc87b25e8611",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-08T08:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3358cd0bd0e0",
-   "title": "Кто оплачивает ваши токены: разбираемся в экономике ИИ-подписок — часть 1",
-   "summary": "Ваш ноутбук сутками генерирует код? Сжигаете ли вы больше токенов, чем предполагала ваша подписка? И остается ли профит для ИИ-компаний? Есть ли риск, что использовать ИИ будет все дороже? Давайте разбираться вместе.",
-   "link": "https://habr.com/ru/companies/hexlet/articles/1117236/?utm_campaign=1117236&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/75/62/64/7562643061a05adbae4da39946635c43.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T07:58:12+00:00",
-   "category": "other"
-  },
-  {
-   "id": "1225f7ad33b6",
-   "title": "У нас есть Sonnet дома, разгоняем Qwen 4 до космических скоростей на RTX 4090",
-   "summary": "Всем привет! В начале декабря у меня было два очень хороших дня. Купил аккаунт Google, взял подписку на Gemini Neon, и всё, что раньше работало у меня в Claude, завелось с полпинка: скиллы, хуки, весь мой харнес.",
-   "link": "https://habr.com/ru/articles/1117168/?utm_campaign=1117168&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ce/4f/fb/ce4ffb5c3dae716aba72858473255d20.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T07:53:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "591e335b1308",
-   "title": "Двести иллюстраций к роману: от Gemini до своего конвейера на Codex",
-   "summary": "Я пишу фантастику для подростков, и в моём романе «Архив „Константы“» почти двести иллюстраций — не просто обложка и пара заставок, а по нескольку картинок на каждую главу.",
-   "link": "https://habr.com/ru/articles/1116172/?utm_campaign=1116172&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/98/eb/5e/98eb5e568c954bb2eb2e5e871fd40c58.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T07:47:44+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2d8dadf47373",
-   "title": "Сэм Альтман: человечество находится на пороге технологической сингулярности",
-   "summary": "Человечество приблизилось к порогу технологической сингулярности, заявил гендиректор OpenAI Сэм Альтман (Sam Altman).",
-   "link": "https://3dnews.ru/1152322",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152322/openai.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T07:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "3ab6724a2ac9",
-   "title": "101 задача, 9 моделей, 1 126 ответов — всё открыто: как LLM ошибаются молча",
-   "summary": "Девять модельных линеек, 101 задача, 1 126 ответов — и только машинные проверки при temperature=0, без оценок «нравится / не нравится». Главное открытие оказалось не в рейтинге.",
-   "link": "https://habr.com/ru/articles/1117206/?utm_campaign=1117206&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f3/e3/38/f3e3387238e1bcbd6047147511eb1ce4.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T06:51:29+00:00",
    "category": "models"
   }
  ]
