@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:55:18.167669+00:00",
+ "updated": "2026-12-10T03:52:53.921022+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "50b6bd6d3f00",
+   "title": "Один запрос к ChatGPT расходует 0,33 Вт·ч и каплю воды",
+   "summary": "0,33 Вт·ч — столько потребляет телевизор за 15 секунд работы OpenAI опубликовала интересную статистику: компания раскрыла, сколько электричества и воды требуется для обработки одного запроса к ChatGPT или Codex.",
+   "link": "https://www.ixbt.com/news/2026/12/10/odin-zapros-k-chatgpt-rasxoduet-033-vtc-i-kapliu-vody.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752653/media-97fa7ac1ed8df5c930ec2ee8c7bfacc5653ae458543219f567be9564eb8a1448.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-10T02:50:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "df4c6874f536",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-10T02:00:00+00:00",
+   "category": "other"
+  },
   {
    "id": "1a0feb354722",
    "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -4485,28 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-06T11:27:24+00:00",
    "category": "research"
-  },
-  {
-   "id": "1a3c072d28a5",
-   "title": "AI models may be building Plato's vision of one shared factual world",
-   "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them.",
-   "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-06T11:10:17+00:00",
-   "category": "models"
-  },
-  {
-   "id": "964d496707f6",
-   "title": "Ролевая трансформация IT-команд под влиянием ИИ",
-   "summary": "Привет снова, Хабр! Меня зовут Сергей Гончарук, в команде Yandex Cloud я занимаюсь внедрением on-prem продуктов искусственного интеллекта Yandex.",
-   "link": "https://habr.com/ru/articles/1116500/?utm_campaign=1116500&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6b/34/e3/6b34e3b2524449cdcab479c2114d7f53.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-06T10:00:18+00:00",
-   "category": "other"
   }
  ]
 }
