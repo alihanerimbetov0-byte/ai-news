@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:50:02.136304+00:00",
+ "updated": "2026-12-10T19:43:08.317012+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,138 @@
   }
  ],
  "items": [
+  {
+   "id": "dac325a2e44d",
+   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+   "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does.",
+   "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-10T19:35:48+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d02666a7309a",
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.",
+   "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-10T19:29:32+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d144f5d457de",
+   "title": "The Open Data Behind Nemotron Models",
+   "summary": "",
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-10T19:15:09+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d759a4490d71",
+   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+   "summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy.",
+   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-10T19:01:31+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b4e87c7f7e28",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-10T18:49:39+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ce669f95777f",
+   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+   "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+   "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+   "image": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-10T18:38:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "413451614da8",
+   "title": "Nvidia поможет Rapidus ускорить производство чипов в четыре раза с помощью ИИ и цифровых двойников фабрик",
+   "summary": "Японский производитель полупроводников Rapidus договорился с Nvidia о сотрудничестве в области искусственного интеллекта и цифрового моделирования фабрик.",
+   "link": "https://3dnews.ru/1152474",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/10/1152474/65475.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-10T18:37:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b9372438e472",
+   "title": "Компании не раскрывают, сколько воды потребляет ИИ, — учёные подозревают худшее и хотят докопаться до истины",
+   "summary": "Стремительное развитие искусственного интеллекта сопровождается ростом потребления воды центрами обработки данных (ЦОД), причём точные масштабы этого расхода пока остаются неизвестными.",
+   "link": "https://3dnews.ru/1152471",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/10/1152471/ai_woter.png",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-10T18:27:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "b885f163d22a",
+   "title": "32 ГБ HBM2 за 32 тысячи рублей: MoE-модель на 35B со скоростью 60 ток/с на двух AMD Instinct MI50",
+   "summary": "Тяжёлые локальные нейросети дома упираются всегда в одно и то же: объём видеопамяти и её пропускную способность.",
+   "link": "https://habr.com/ru/articles/1118624/?utm_campaign=1118624&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4a/b5/fa/4ab5fa911cfb0e1965920311636c8094.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-10T18:21:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6ddeaa075752",
+   "title": "[Перевод] Сотни откликов и ни одного оффера. Что происходит с рынком IT?",
+   "summary": "Спрос на программное обеспечение по-прежнему высок, но найти работу разработчику становится всё сложнее.",
+   "link": "https://habr.com/ru/companies/otus/articles/1117494/?utm_campaign=1117494&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/55/a0/9b/55a09bd6d794a0c12a185f053e54c013.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T18:09:44+00:00",
+   "category": "other"
+  },
+  {
+   "id": "cffd0a8111f3",
+   "title": "Роботы будут работать, а мы? Перечитал «R.U.R.» на фоне бума ИИ",
+   "summary": "У Чапека роботов выращивали на фабрике, чтобы человек больше не работал ради куска хлеба. Спустя сто лет похожие обещания звучат вокруг ИИ.",
+   "link": "https://habr.com/ru/articles/1118606/?utm_campaign=1118606&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/92/df/64/92df64bd8fc6f42426cb443a3f5bd4ae.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T17:56:02+00:00",
+   "category": "other"
+  },
+  {
+   "id": "db4522e7a9a0",
+   "title": "Как превратить локальную LLM из студента в инженера: Qwen4, Freehand, tmux и субагенты",
+   "summary": "Сейчас все массово стали запускать на своих ноутбуках и игровых компах Qwen4-35B-A3B модель не только в режиме чат-бота но и в режиме кодинг-агента.",
+   "link": "https://habr.com/ru/articles/1118604/?utm_campaign=1118604&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/14/2e/a7/142ea733e6773b128150196077cc52ba.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T17:53:00+00:00",
+   "category": "models"
+  },
   {
    "id": "2ebcd3ab814f",
    "title": "В QEMU смягчили запрет на использование нейросетей в разработке",
@@ -4374,138 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-07T22:50:55+00:00",
-   "category": "other"
-  },
-  {
-   "id": "284986648934",
-   "title": "Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?",
-   "summary": "Digital Replica, цифровая матка и инженерная интроспекция через полтора года плотной работы с LLM Полтора года назад я думал, что просто учусь работать с большими языковыми моделями .",
-   "link": "https://habr.com/ru/articles/1117156/?utm_campaign=1117156&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/aa/61/10/aa6110e0282c1e4b6d62a84f67c9e413.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-07T22:14:17+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f0dcab9c7be3",
-   "title": "Институт Клэя назвал заявление о доказательстве гипотезы Римана исторически значимым, но не признал задачу решённой",
-   "summary": "Формальная проверка доказательства, созданного при участии Claude, прошла, однако математикам ещё предстоит разобраться в его содержании Институт Клэя назвал исторически значимым заявление математика Левента Альпёге…",
-   "link": "https://www.ixbt.com/news/2026/12/08/institut-kleia-nazval-zaiavlenie-o-dokazatelstve-gipotezy-rimana-istoriceski-znacimym-no-ne-priznal-zadacu-resennoi.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751744/media-ce770d5f1f7db50fa6a5a975cd7817e3227709dae26742d4dd7af93b775286d3.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-07T21:58:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4d1b87209aab",
-   "title": "Chronos-3: Amazon научила ИИ прогнозировать спрос и нагрузку с учётом событий из текстовых сообщений",
-   "summary": "Модель учитывает сведения, даже если эти события ещё не отразились в числовой истории наблюдений.",
-   "link": "https://www.ixbt.com/news/2026/12/08/chronos-3-amazon-naucila-ii-prognozirovat-spros-i-nagruzku-s-ucetom-sobytii-iz-tekstovyx-soobshhenii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751743/media-246ff27f2bf54e5dfe7d2a1a91b741c18ffcbb6431eae5b46b7df5781ccd17c2.gif",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-07T21:50:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3b606aa8a783",
-   "title": "Strata — Qwen4-35B‑A3B на RTX 3070 8 ГБ (102 t/s)",
-   "summary": "Про Страту на Хабре наверняка слышали многие, и многие ее щупали. И про Qwen4 аналогично.",
-   "link": "https://habr.com/ru/articles/1117150/?utm_campaign=1117150&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b0/41/e0/b041e0d46f4750ea82b07ea9b4113a41.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-07T21:48:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9b4ea3bd6d90",
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-07T21:23:35+00:00",
-   "category": "models"
-  },
-  {
-   "id": "273e3812293b",
-   "title": "Sans AI font turns scraped web text into gibberish for AI bots",
-   "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally.",
-   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-07T20:39:38+00:00",
-   "category": "other"
-  },
-  {
-   "id": "1b74bcffcfe7",
-   "title": "Китайский ИИ тоже стал угрожать криптографии — MiniMax ограничила доступ к модели M4",
-   "summary": "Китайская компания MiniMax ограничила доступ к возможностям своей новейшей ИИ-модели M4 в области криптоанализа и отложила публикацию ее весов в открытом доступе.",
-   "link": "https://3dnews.ru/1152311",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152311/MiniMax_M4_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-07T20:37:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9c635c989ec3",
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-07T20:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b4ade30aedfc",
-   "title": "LLM-лудоманы сгорят, LLM-фобы проиграют. А кто останется?",
-   "summary": "В статье разбираю, почему проигрывают и те, кто принципиально не пользуется агентами, и те, кто отдаёт им фичи целиком, не вникая в результат. Рассказываю, как сам решаю, какую часть задачи поручить болванчику.",
-   "link": "https://habr.com/ru/articles/1117116/?utm_campaign=1117116&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/83/59/5d/83595d76048f6527c03d9f70750fa920.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-07T19:37:46+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0aa9a1ed19d5",
-   "title": "ИИ поможет взломать программные ограничения Nvidia — энтузиасты создают альтернативный Windows-драйвер GeForce",
-   "summary": "На GitHub появился проект nvdriver-windows — это адаптация выпущенного недавно Linux-драйвера nvdriver для видеокарт от Nvidia, призванная снять некоторые программные ограничения от производителя.",
-   "link": "https://3dnews.ru/1152305",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/07/1152305/driver_nvidias.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-07T19:36:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "b6e5ccdd6482",
-   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-   "summary": "A US drone boat successfully rescued an F-16 fighter jet pilot from the waters near the Strait of Hormuz after the aircraft was mistakenly shot down by another US fighter jet.",
-   "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-07T19:02:43+00:00",
-   "category": "other"
-  },
-  {
-   "id": "e31688b98db9",
-   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
-   "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot.",
-   "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_workers-1-scaled.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-07T18:36:06+00:00",
    "category": "other"
   }
  ]
