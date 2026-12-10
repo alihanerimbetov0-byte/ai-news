@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:16:11.831749+00:00",
+ "updated": "2026-12-10T11:58:31.051500+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "MIT Tech Review",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "f78c3412b541",
+   "title": "AI-native SDLC. Как снизить затраты на разработку ИТ-систем с помощью ИИ-агентов",
+   "summary": "Пока компании формируют бюджеты на 2027 год, мы спланировали еще один вебинар о том, как эффективнее и экономичнее развивать ИТ-системы в новой реальности.",
+   "link": "https://habr.com/ru/companies/korus_consulting/articles/1118390/?utm_campaign=1118390&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8a/83/a7/8a83a77ad1b98c502a96e54608a7d203.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T11:49:29+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "a022397f9c67",
+   "title": "Делаем российский AI App Builder ещё способнее",
+   "summary": "Многие зададут вопрос – зачем мне ещё какой-то агент по кодированию, когда у меня есть мои друзья Claude, Codex, Cursor или модель из Поднебесной. Зачем делать Yet Another ИИ-агента по кодированию?",
+   "link": "https://habr.com/ru/companies/amvera/articles/1118388/?utm_campaign=1118388&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e6/d8/ad/e6d8ad7226725ad9a3db804a97eafd46.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T11:49:18+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8e743c2d2828",
+   "title": "Делаем ассеты для игры в стиле ГТА с Nano Banana 2.1",
+   "summary": "Nano Banana 2.1 дебютировала в октябре и сразу зашла с козырей, предложив генерацию картинок в два раза дешевле в сравнении с предыдущей версией.",
+   "link": "https://habr.com/ru/companies/studyai/articles/1117936/?utm_campaign=1117936&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/84/55/92/845592d9bc1c3c1a608a54f8e49696e1.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T11:01:34+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "7749c6d30384",
+   "title": "SaaS умер? Объясняю, можно ли навайбкодить таск-трекер за выходные",
+   "summary": "Вы навайбкодили собственный таск-трекер за выходные, отменили подписку и сэкономили деньги. Поздравляю, теперь у вас собственная софтверная компания.",
+   "link": "https://habr.com/ru/companies/yougile/articles/1118358/?utm_campaign=1118358&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9c/2f/a5/9c2fa50f3c5a1c8259928770c3f5bdf1.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T10:42:53+00:00",
+   "category": "other"
+  },
+  {
+   "id": "32314c87ea94",
+   "title": "Карл Пей хочет сделать Nothing крупным производителем ИИ-гаджетов — и Ear (note) только начало",
+   "summary": "Гендиректор компании Nothing Карл Пей (Carl Pei) рассказал, почему она ориентирует новое устройство Ear (note) на продвинутых пользователей, как записи встреч помогают наполнить системы искусственного интеллекта…",
+   "link": "https://3dnews.ru/1152451",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/10/1152451/nothing_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-10T10:35:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "93222bd96c10",
+   "title": "RAG-системы. Часть II: расчёт GPU-ресурсов для моделей векторизации",
+   "summary": "Это вторая статья из цикла статей про RAG-системы.",
+   "link": "https://habr.com/ru/companies/itglobalcom/articles/1118346/?utm_campaign=1118346&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b4/a8/ff/b4a8ffe1c6e75b7c9ea74a10b6373185.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T10:27:48+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c1c2bda3f9e3",
+   "title": "Нейросеть решила задачу. Пользователю об этом не сказали, хотя по логам ошибки не было",
+   "summary": "— Сколько будет 17 × 24? — Семнадцать на двадцать — триста сорок. Ещё семнадцать на четыре… Тишина. В серверном логе при этом есть полный ответ: 408 . Если автотест ищет число в тексте, он пройдёт.",
+   "link": "https://habr.com/ru/articles/1118344/?utm_campaign=1118344&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1118344/cc3a673dd4a328c4740118dbd0d91adc/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-10T10:26:27+00:00",
+   "category": "other"
+  },
   {
    "id": "2ee721181c18",
    "title": "АНБ заявило, что иностранные хакеры охотятся за технологиями OpenAI, Anthropic и других американских ИИ-компаний",
@@ -260,6 +337,17 @@
    "source": "The Decoder",
    "lang": "en",
    "date": "2026-12-10T08:32:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4bf07b956449",
+   "title": "Мы хотели развернуть OpenClaw, а написали свой харнесс для агентов. Опыт Fix Price",
+   "summary": "Claude Code, Codex и GigaCode уже умеют вести сессии и вызывать инструменты. Нам нужна была среда, в которой они смогут обращаться к нашим системам и запускать тесты на корпоративном коде.",
+   "link": "https://habr.com/ru/companies/fix_price/articles/1118276/?utm_campaign=1118276&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/26/3b/09/263b0939458cd8b969bcb3bb4ea559c7.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-10T08:28:44+00:00",
    "category": "models"
   },
   {
@@ -4418,94 +4506,6 @@
    "source": "Хабр · ML",
    "lang": "ru",
    "date": "2026-12-07T08:00:46+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "2823f9114ee2",
-   "title": "MWS Cloud Platform: скидки на ночные тарифы, модель Clef Flash и другие новости платформы",
-   "summary": "Привет, Хабр! В ноябре мы анонсировали скидки до 30% в GPT Model Hub, запустили новую модель Clef Flash в Preview, а заодно обновили внешний вид консоли, вернули приветственные гранты и ещё многое другое.",
-   "link": "https://habr.com/ru/companies/mws/articles/1115842/?utm_campaign=1115842&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c5/61/11/c561112714beba2c10ba4c473d5ffb2b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-07T08:00:45+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3096be2693b5",
-   "title": "Claude Code банят в России. Что на самом деле написано в правилах Anthropic и как не остаться без ИИ",
-   "summary": "9 из 10. Столько активных российских аккаунтов Claude, по оценке MWS AI, этой осенью столкнулись с ограничениями, от проверки личности до бана. Апелляции почти не помогают.",
-   "link": "https://habr.com/ru/articles/1116194/?utm_campaign=1116194&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/98/b1/aa/98b1aa0114ab69f6c14c6c3a6636c8f4.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-07T07:54:40+00:00",
-   "category": "models"
-  },
-  {
-   "id": "18059c48e88b",
-   "title": "Kimi K3.1 Pro без цензуры: самая умная модель с открытыми весами",
-   "summary": "Что изменилось у Kimi K3.1 Pro после удаления отказов из весов. Отрыв в 13 баллов от ближайшей модели с открытыми весами. Как запустить.",
-   "link": "https://habr.com/ru/articles/1116748/?utm_campaign=1116748&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6d/ff/ae/6dffaef4a3ee135290820935fd974b2f.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-07T07:46:02+00:00",
-   "category": "models"
-  },
-  {
-   "id": "602b995c2999",
-   "title": "Имитация квалиа как механизм естественного отбора",
-   "summary": "Дисклеймер: данный пост, возможно, написан ИИ, либо человеком, либо в соавторстве ИИ и человека, либо с использованием одного другим. Внимание: может содержать следы мыслей других разумов.",
-   "link": "https://habr.com/ru/articles/1116734/?utm_campaign=1116734&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/94/b8/fb/94b8fb6a7c6c862e9ce936f42e0c9bbc.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-07T07:35:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "cd196f51a11b",
-   "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео",
-   "summary": "19 ноября вышла GTA 6, и я решил наконец стримить по вечерам. Хотелось двух вещей. Первая: чтобы трёхчасовые стримы сами нарезались на шортсы.",
-   "link": "https://habr.com/ru/articles/1116738/?utm_campaign=1116738&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/0c/86/aa/0c86aafbd671b066c119d6ae682e221f.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-07T07:29:03+00:00",
-   "category": "other"
-  },
-  {
-   "id": "02e82e7f4497",
-   "title": "[Перевод] Как ИИ-агенты копируют уязвимости из существующего кода",
-   "summary": "Вы просите ИИ-агента добавить обработчик нового API-метода. Агент ищет похожий метод в проекте, смотрит, как там проверяют входные данные, и пишет код в том же стиле. Обычно именно этого мы от него и ждём.",
-   "link": "https://habr.com/ru/articles/1116670/?utm_campaign=1116670&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b7/3d/52/b73d52ce9224fb08da7aa2af8d786d00.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-07T07:27:15+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "3075a1956eaf",
-   "title": "Камера 50 Мп, сенсор 1/2,75 дюйма и запись видео в 4K. Xiaomi рассекретила совершенно новые очки AI Glasses Pro",
-   "summary": "Их выпустят уже 10 декабря Компания Xiaomi раскрыла подробности о новых флагманских умных очках AI Glasses Pro.",
-   "link": "https://www.ixbt.com/news/2026/12/07/kamera-50-mp-sensor-1275-diuima-i-zapis-video-v-4k-xiaomi-rassekretila-soversenno-novye-ocki-ai-glasses-pro.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751407/media-d88dc0f678448601c53ea12ac635763645b728730ba00d5f54dafce84932e3fc.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-07T06:29:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2c0bb165d483",
-   "title": "Samsung Galaxy S27 сможет создавать короткие видеоролики из фото и видео",
-   "summary": "Samsung готовит новую ИИ-функцию для Galaxy S27 Samsung разрабатывает новую функцию на основе искусственного интеллекта для будущей серии смартфонов Galaxy S27.",
-   "link": "https://www.ixbt.com/news/2026/12/07/samsung-galaxy-s27-smozet-sozdavat-korotkie-videoroliki-iz-foto-i-video.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751373/media-fdc6ce5e837b0e7d342c41c76c82dbe1d4adaeeb2fbd45d2a563b598fe4f0acc.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-07T05:47:00+00:00",
    "category": "tools"
   }
  ]
