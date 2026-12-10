@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:43:08.317012+00:00",
+ "updated": "2026-12-10T21:32:43.274617+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "2428f0133924",
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.",
+   "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-10T21:28:16+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "1b5fcaa34683",
+   "title": "ИИ развивается быстрее ожиданий, выяснили авторы прогноза AI 2027 об уничтожении человечества к 2030 году",
+   "summary": "В апреле 2025 года исследователи из AI Futures Project представили прогноз-сценарий AI 2027, в котором описали несколько вариантов развития искусственного интеллекта.",
+   "link": "https://3dnews.ru/1152481",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/10/1152481/6545.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-10T21:27:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "17ca301e274a",
+   "title": "«Яндекс Такси» внесло в реестр Минцифры мощный комплекс уровня Nvidia B200 — с 48-ядерными процессорами, 2 ТБ ОЗУ и поддержкой восьми GPU",
+   "summary": "Сервер «Яндекса» за сотни миллионов рублей получил статус российского «Яндекс Такси» зарегистрировало в реестре Минцифры программно-аппаратный комплекс для искусственного интеллекта «Яндекс ДатаХаб Д.2.2-3ВВ».",
+   "link": "https://www.ixbt.com/news/2026/12/11/iandeks-taksi-vneslo-v-reestr-mincifry-moshhnyi-kompleks-urovnia-nvidia-b200-s-48-iadernymi-processorami-2-tb-ozu-i-podderzkoi-vosmi-gpu.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753026/media-7fe7712c247c2120d33e8a4837807397f2aefb6d6e1771ba4435369748ccfd0c.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-10T21:23:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "7c0c07d53168",
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+   "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-10T21:20:03+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "8163b3f10519",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-10T21:14:59+00:00",
+   "category": "other"
+  },
+  {
+   "id": "73ff39cba79a",
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors.",
+   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-10T20:55:33+00:00",
+   "category": "models"
+  },
+  {
+   "id": "82d7d52331d0",
+   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+   "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+   "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+   "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-10T20:31:32+00:00",
+   "category": "models"
+  },
+  {
+   "id": "875c3a8dc0ba",
+   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+   "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries.",
+   "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-10T20:20:21+00:00",
+   "category": "models"
+  },
+  {
+   "id": "63219bbe2f8f",
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "summary": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg's Power On podcast.",
+   "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-10T19:48:22+00:00",
+   "category": "models"
+  },
   {
    "id": "dac325a2e44d",
    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
@@ -934,6 +1033,17 @@
    "category": "models"
   },
   {
+   "id": "869e6acd58c4",
+   "title": "Additional privacy information for Australian users",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "link": "https://openai.com/policies/au-privacy-information",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1t85Yg4rJ9rVTzbqKfwkbw/9f15e6f25f6d43706fd5f488d952889b/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-10T12:00:00+00:00",
+   "category": "other"
+  },
+  {
    "id": "19ceed84da44",
    "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
    "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program.",
@@ -1259,6 +1369,17 @@
    "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
    "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
    "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-10T08:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f21ee4ef23ad",
+   "title": "Reconstructing molecular structures with AI",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
    "lang": "en",
    "date": "2026-12-10T08:00:00+00:00",
    "category": "models"
@@ -4386,127 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T06:51:29+00:00",
    "category": "models"
-  },
-  {
-   "id": "754b6103fdd1",
-   "title": "Разработка с ИИ-агентами: за что мы платим после генерации",
-   "summary": "С появлением агентов изменилась стратегия разработки, и жить по-старому уже не получается. Я вижу это и в своих открытых проектах, и в большой разработке, где в процессе участвуют десятки инженеров.",
-   "link": "https://habr.com/ru/articles/1115646/?utm_campaign=1115646&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2f/be/80/2fbe80541941088c63194c4213e2474a.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T06:30:32+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e760fbeb92ce",
-   "title": "Мы доверили шахматную партию ChatGPT и DeepSeek. Один из них уверенно привёл нас к поражению",
-   "summary": "В обной из недавних командировок мы с коллегами решили выяснить, какая нейросеть лучше играет в шахматы. Дело кстати было в кальянке, внезапно.",
-   "link": "https://habr.com/ru/articles/1117198/?utm_campaign=1117198&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a6/6b/9a/a66b9a195016ba64489850c6a4895e32.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T06:11:29+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ce09b8a24780",
-   "title": "Альпёге заявил о решении abc-гипотезы. Что лежит в 41 файле Lean",
-   "summary": "Левент Альпёге сообщил о результатах по abc, Войте и задаче Сколема, полученных при помощи Claude. В архиве 41 файл Lean, и каждый заканчивается sorry.",
-   "link": "https://habr.com/ru/articles/1117186/?utm_campaign=1117186&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117186/430dd298c0d2a022c3dd9c83adc13ca0/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T05:30:42+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9d8294588bf0",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "link": "https://openai.com/index/millennium-expands-openai-access",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-08T05:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9ac6ec6c3191",
-   "title": "«Мы находимся на пороге сингулярности». Сэм Альтман заявил, что ИИ сможет создать космические лифты и нанороботов",
-   "summary": "Глава OpenAI признал, что предсказать развитие технологий даже на три года вперед становится все сложнее, и призвал ограничить возможности саморазвития искусственного интеллекта.",
-   "link": "https://www.ixbt.com/news/2026/12/08/my-naxodimsia-na-poroge-singuliarnosti-sem-altman-zaiavil-cto-ii-smozet-sozdat-kosmiceskie-lifty-i-nanorobotov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1751800/media-e9f028880eba6c66bb02b222943b753b89368fe5b04db94825256f40d7596943.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-08T04:44:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a9a7588b5e36",
-   "title": "Разработчик обучил нейросеть узнавать шахматистов по времени хода",
-   "summary": "Разработчик Vercel Эндрю Хили (Andrew Healey) в качестве эксперимента обучил нейросеть распознавать шахматистов по показаниям таймера ходов. В результате модель узнавала игроков только в 34,1% случаев.",
-   "link": "https://habr.com/ru/articles/1117176/?utm_campaign=1117176&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1d/84/40/1d8440de2eb57ee968bbe4c2a8b56ddc.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T03:33:32+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a2b5728e6955",
-   "title": "Про соотношение цены ПО/железа",
-   "summary": "Я помню, как в какой-то старой ещё наверное советской книжке про историю вычислительной техники вычитал интересную статистику: с течением времени, начиная с появления первых компьютеров, стоимость железа неуклонно…",
-   "link": "https://habr.com/ru/articles/1117174/?utm_campaign=1117174&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117174/b6bd1610299dd1f7c5af3f27963df7b2/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T03:17:42+00:00",
-   "category": "other"
-  },
-  {
-   "id": "58b934a41ffd",
-   "title": "Post-quantum SSH on the Hub",
-   "summary": "",
-   "link": "https://huggingface.co/blog/ssh-post-quantum",
-   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-08T00:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b9c85b8a1882",
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-07T23:21:34+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "7bb8730825b8",
-   "title": "Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable",
-   "summary": "Снимаю страницы книги камерой телефона и через несколько секунд слушаю первую страницу на грузинском или армянском, без интернета.",
-   "link": "https://habr.com/ru/articles/1117164/?utm_campaign=1117164&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8e/fb/b0/8efbb09c09e411b37bd097044bf194cb.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-07T23:13:28+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "c216d4560fbc",
-   "title": "Может ли десяток Клавдиев собрать Game Dev Story обратно",
-   "summary": "Почему именно Game Dev Story?",
-   "link": "https://habr.com/ru/articles/1116166/?utm_campaign=1116166&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/35/0a/2e/350a2e89a73101a76791a40df26c6d87.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-07T22:50:55+00:00",
-   "category": "other"
   }
  ]
 }
