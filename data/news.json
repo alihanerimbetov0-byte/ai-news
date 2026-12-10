@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:20:25.102707+00:00",
+ "updated": "2026-12-10T01:55:18.167669+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "1a0feb354722",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-10T00:38:14+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "1c8f96beb94f",
+   "title": "[Перевод] Мой Один год с ИИ",
+   "summary": "Год назад статью The Era of AI я закончил списком того, что AI-агент может делать для разработчика: писать тесты, читать логи, объяснять легаси-код, генерировать конфиги.",
+   "link": "https://habr.com/ru/articles/1109998/?utm_campaign=1109998&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/db/f9/52/dbf9520726d8b76210de72c2dc443520.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-09T23:22:43+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "ec8b3cc9d965",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-09T23:19:04+00:00",
+   "category": "other"
+  },
   {
    "id": "1f21968723fc",
    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
@@ -4473,39 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-06T10:00:18+00:00",
-   "category": "other"
-  },
-  {
-   "id": "3952a7933bda",
-   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-   "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean.",
-   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-06T09:57:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "747173fb54fc",
-   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-   "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API.",
-   "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-06T09:47:05+00:00",
-   "category": "research"
-  },
-  {
-   "id": "6878f0370652",
-   "title": "YouTube полностью отключит выплаты авторам ИИ‑треков и урежет им охваты",
-   "summary": "В YouTube заявили о принятии ряда мер, направленных на защиту музыкантов от влияния искусственного интеллекта. При этом платформа не намерена удалять музыку, созданную с помощью ИИ.",
-   "link": "https://habr.com/ru/articles/1116478/?utm_campaign=1116478&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/aa/e3/68/aae368fa1d9d5a74593eaf79f1b08f03.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-06T09:17:15+00:00",
    "category": "other"
   }
  ]
