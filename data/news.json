@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:54:33.906821+00:00",
+ "updated": "2026-12-11T08:02:29.309174+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 5
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "3cac27a4307c",
+   "title": "От перевода с пониманием смысла до уроков английского: Яндекс обновил «Переводчик», подключив «Алиса AI»",
+   "summary": "Теперь сервис не только точнее переводит тексты, но и помогает разбирать грамматику, изучать выражения и составлять деловые письма Команда Яндекса представила обновлённую версию «Яндекс Переводчика» с новыми языковыми…",
+   "link": "https://www.ixbt.com/news/2026/12/11/ot-perevoda-s-ponimaniem-smysla-do-urokov-angliiskogo-iandeks-obnovil-perevodcik-podkliuciv-alisa-ai.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753173/ai-image-kayrtl7bedew6d8yn8lxw8cf.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-11T08:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "bdc8908758e2",
+   "title": "Система AnyShot позволила роботу забросить 50 баскетбольных мячей подряд без единого промаха",
+   "summary": "Исследователи разработали AnyShot — новую систему, позволяющую человекоподобным роботам забрасывать баскетбольные мячи с высокой точностью.",
+   "link": "https://habr.com/ru/articles/1118750/?utm_campaign=1118750&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/da/b3/5e/dab35ea4480ffabe314e365ad99f04d1.JPG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T07:57:16+00:00",
+   "category": "research"
+  },
+  {
+   "id": "63f70c8cec8d",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-11T07:41:20+00:00",
+   "category": "business"
+  },
+  {
+   "id": "a3184b0ed49d",
+   "title": "Как сэкономить на нейросетях пятьсот рублей и потерять миллион",
+   "summary": "«Кто автор?» — спросила Екатерина II в 1790 году, познакомившись с «Путешествием из Петербурга в Москву». Александру Радищеву признание его авторства особой радости не принесло.",
+   "link": "https://habr.com/ru/articles/1118742/?utm_campaign=1118742&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/40/05/87/4005877008bf3d7d2cb08244754d122c.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T07:38:40+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b19e0336b92e",
+   "title": "Nvidia перестанет продавать ИИ-серверы некоторым клиентам — их будут сдавать в аренду, чтобы пресечь контрабанду",
+   "summary": "Гендиректор Nvidia Дженсен Хуанг (Jensen Huang) предложил существенно изменить бизнес-модель компании, чтобы восстановить доверие к ней в вопросах национальной безопасности.",
+   "link": "https://3dnews.ru/1152501",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152501/nvidia.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T07:28:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "99a0cbc40a74",
+   "title": "Тысяча терминов и восемь часов аудио: Google выпустила модели Gemini Transcribe 1 для расшифровки речи, в том числе русской",
+   "summary": "Google перевела предназначенные для работы с речью модели искусственного интеллекта на новый формат наименования и представила Gemini Transcribe 1 и Gemini Transcribe Live 1.",
+   "link": "https://3dnews.ru/1152498",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152498/gemini_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T07:14:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "13d4613c4374",
+   "title": "Почти 100 языков и восемь часов аудио: Google научила Gemini лучше понимать речь для YouTube и Chrome",
+   "summary": "Новые модели точнее распознают акценты, справляются с шумом и ускоряют создание субтитров на YouTube Компания Google представила две новые модели искусственного интеллекта для преобразования речи в текст — Gemini…",
+   "link": "https://www.ixbt.com/news/2026/12/11/pocti-100-iazykov-i-vosem-casov-audio-google-naucila-gemini-lucse-ponimat-rec-dlia-youtube-i-chrome.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753178/ai-image-agb8mndw5seewgnidxxizudr.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-11T07:07:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7cd222866095",
+   "title": "Как описывать объектив в промпте: тест 24, 85 и 200 мм и перевод фокуса в Gemini",
+   "summary": "В промптах для картинок и видео постоянно пишут «85mm, f/1.8», как будто модель знает оптику.",
+   "link": "https://habr.com/ru/articles/1118286/?utm_campaign=1118286&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1118286/c5375ade2533065e9ac80d9744f3f2cc/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T07:00:10+00:00",
+   "category": "models"
+  },
+  {
+   "id": "04eafcc3b1b3",
+   "title": "Безопасность ИИ-систем — 2026. Часть 3: обзор open source-инструментов для red team",
+   "summary": "В первой статье цикла мы рассмотрели нормативную базу и методологии, во второй — техники атаки на ИИ-системы, от ручных jailbreak-промптов до автоматизированных атак по схеме «LLM против LLM».",
+   "link": "https://habr.com/ru/companies/ussc/articles/1118710/?utm_campaign=1118710&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8f/65/7a/8f657a28a0fe6095209ff3691fdcb2bd.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T06:23:20+00:00",
+   "category": "models"
+  },
   {
    "id": "f2f45daf731b",
    "title": "4K, крупный сенсор, ИИ-стабилизация и автономность 16 часов. Представлены умные очки Xiaomi AI Glasses Pro",
@@ -4408,105 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T11:17:00+00:00",
    "category": "business"
-  },
-  {
-   "id": "1c988a233c6d",
-   "title": "Nvidia заподозрила утечку ИИ-чипов в Китай ещё в 2025 году — тогда компания начала блокировать сделки с Supermicro",
-   "summary": "Появились новые подробности о показаниях главного юрисконсульта Nvidia Тима Тетера (Tim Teter) в Капитолии на прошлой неделе.",
-   "link": "https://3dnews.ru/1152335",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152335/brecht-corbeel-5nElvwT2LhQ-unsplash1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T11:06:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "d225005933e1",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting…",
-   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T11:00:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "fe5239c44c7c",
-   "title": "Голосовой ассистент в операционной: как мы автоматизировали чек-лист хирургической безопасности",
-   "summary": "Привет, Хабр, я Виктор Парфенов, руководитель группы «Прикладные решения ИИ» направления «Искусственный интеллект» ИТ‑холдинга Т1. Чек‑лист хирургической безопасности — штука парадоксальная.",
-   "link": "https://habr.com/ru/companies/T1Holding/articles/1117026/?utm_campaign=1117026&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6d/02/cb/6d02cb130e8f7f7da8147a5d45b96479.gif",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T10:38:30+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "349b2d78d182",
-   "title": "Как я сделал шестиминутный анимационный фильм о своём open source проекте за $10–15",
-   "summary": "Для своего open source проекта Chatballs я решил сделать не обычную запись экрана, а полноценный анимационный фильм с четырьмя авторскими персонажами, сюжетом, диалогами, музыкой и демонстрацией реальных интерфейсов…",
-   "link": "https://habr.com/ru/articles/1117368/?utm_campaign=1117368&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3d/ac/2d/3dac2ddc2a3b01a03caac3d93e18a226.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T10:35:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ff13393f81ff",
-   "title": "От чата к агентной разработке: первые шаги с DeepSeek Harness",
-   "summary": "Как-то я вёл внутренний митап об ИИ в разработке. В какой-то момент один из коллег написал в чат: «С чего вообще начать работу с агентами?» Я удивился, ведь он уверенно пишет код и проектирует системы.",
-   "link": "https://habr.com/ru/companies/alfa/articles/1117288/?utm_campaign=1117288&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2d/58/56/2d5856c08353127c0fd536229b945cad.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T10:32:25+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f10b45ff01b9",
-   "title": "Один CTO и триста ИИ-агентов. Победа meat proxy?",
-   "summary": "В последнее время все чаще ощущаю, что обыватели либо излишние паникеры представляют себе образ компании, в которой сидит один CTO, триста ИИ-агентов выполняют работу семисот разработчиков.",
-   "link": "https://habr.com/ru/articles/1117364/?utm_campaign=1117364&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117364/d3e0a6a470c51326db4b06f2326c8e59/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T10:30:24+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "ad68727850ba",
-   "title": "Когда память агента не влезает в окно: RLM в Hermes на практике",
-   "summary": "Под прошлой статьёй про память агента мне задали очень правильный вопрос.",
-   "link": "https://habr.com/ru/articles/1117344/?utm_campaign=1117344&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a4/6e/2a/a46e2afb48c0cd397472d75756ced0b2.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T10:06:45+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "d82bbb96e152",
-   "title": "Почему каждый раз мы пишем одно и то же приложение",
-   "summary": "Почему мы все пишем одно и тоже приложение. Как из табуретки рождается раз за разом металлургический завод? Для любого ИИ-агенты, мы пишем: Чат, авторизация, история, агентный цикл, интеграции с LLM.",
-   "link": "https://habr.com/ru/articles/1117158/?utm_campaign=1117158&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5a/25/fe/5a25fe79ef69c24b8049691b16b396d7.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T09:59:39+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f98d8ac97526",
-   "title": "«Орды орков у ворот. Нужно удержать оборону»: SQLite 3.54.1 стала последней, полностью написанной человеком",
-   "summary": "Создатель SQLite Ричард Хипп (D. Richard Hipp, DRH) сообщил , что версия СУБД SQLite 3.54.1 является последним релизом SQLite, созданным человеком от начала и до конца.",
-   "link": "https://habr.com/ru/articles/1117338/?utm_campaign=1117338&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/19/d5/5f/19d55f60599f14cfe7a3e5e1663c9862.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T09:55:46+00:00",
-   "category": "models"
   }
  ]
 }
