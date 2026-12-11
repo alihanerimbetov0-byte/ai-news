@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:23:18.144325+00:00",
+ "updated": "2026-12-11T23:22:15.704004+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "1c8aad50fffc",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-11T23:13:05+00:00",
+   "category": "other"
+  },
+  {
+   "id": "41db26f3adaa",
+   "title": "web-search-mcp на основе DeepSeek Search API",
+   "summary": "Локальная AI-инфраструктура редко обходится без веб-поиска: модели нужны свежие данные, а не только то, что попало в обучение.",
+   "link": "https://habr.com/ru/articles/1119144/?utm_campaign=1119144&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/06/02/12/0602122b5c464a814bcfd6ee7368df38.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T22:55:12+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f912281fcf44",
+   "title": "Как мы для заказчика модели бизнес‑процессов нейрослопили или…",
+   "summary": "... как понять, что мы компетентные бизнес-аналитики собрались.",
+   "link": "https://habr.com/ru/articles/1119140/?utm_campaign=1119140&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e9/1d/d1/e91dd1761bba63364647895b6d19f03f.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T22:11:05+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4a2cd74f8eea",
+   "title": "США готовят «Манхэттенский проект» для ИИ: разработки могут засекретить, а ведущие специалисты рискуют остаться за бортом",
+   "summary": "Органы национальной безопасности США и крупнейшие ИИ-компании обсуждают в частном порядке возможность своего рода «мягкой национализации» сферы ИИ, включающей засекречивание передовых исследований, более жёсткий…",
+   "link": "https://3dnews.ru/1152535",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152535/steve-a-johnson-ZPOoDQc8yMw-unsplash.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T21:24:00+00:00",
+   "category": "policy"
+  },
   {
    "id": "1a527ce35c4c",
    "title": "OpenAI представила GPT-6.3 Astra — флагманская ИИ-модель научилась сама слышать и видеть",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T20:24:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "a10aa35d3ecd",
-   "title": "AgentWard: однофайловый сканер безопасности AI-агентов, SKILL.md и MCP на Rust (~3 МБ, GUI + CLI + MCP)",
-   "summary": "Бесплатный однофайловый сканер безопасности AI-агентов (Claude Code, Cursor, Antigravity, Codex) на Rust (~3 МБ): закрывает Pre-Trust RCE (GitSpawn, CVE-2025-53773, CVE-2026-21852), невидимые Unicode Tags / Sneaky Bits,…",
-   "link": "https://habr.com/ru/articles/1117680/?utm_campaign=1117680&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/49/b3/dc/49b3dc02ce70fb3ff89a0b4bd182d5ce.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T20:14:24+00:00",
-   "category": "models"
-  },
-  {
-   "id": "cc13536b529a",
-   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T20:08:46+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "7f54199f24ce",
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "summary": "",
-   "link": "https://huggingface.co/blog/allenai/specter3",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-08T20:06:21+00:00",
-   "category": "other"
-  },
-  {
-   "id": "05226cc69f3a",
-   "title": "Вечерний шутер с Google AI Поиском и Supermium породил AlchimickАрхиватор на встроенном языке 1С через святкодинг",
-   "summary": "Задача по упаковке ресурсов для мобильных приложений на 1С привела к созданию автономного архиватора на чистом встроенном языке.",
-   "link": "https://habr.com/ru/articles/1117666/?utm_campaign=1117666&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117666/0c3a2ba5fe1a80d5db885aaccfdc8505/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T20:02:34+00:00",
-   "category": "tools"
   }
  ]
 }
