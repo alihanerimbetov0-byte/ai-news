@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:54:29.727703+00:00",
+ "updated": "2026-12-11T15:48:56.344662+00:00",
  "categories": [
   {
    "id": "models",
@@ -59,7 +59,7 @@
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "OpenAI",
@@ -108,6 +108,138 @@
   }
  ],
  "items": [
+  {
+   "id": "783de38cad91",
+   "title": "Прогнозирование волатильности BTC и ETH. Эксперимент 1.1",
+   "summary": "Продолжение первого эксперимента по прогнозированию суточной RV.",
+   "link": "https://habr.com/ru/articles/1119060/?utm_campaign=1119060&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c4/4f/94/c44f94bd8371ccc0e9ce15684b9e1966.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T15:28:48+00:00",
+   "category": "other"
+  },
+  {
+   "id": "c17a02aa90f2",
+   "title": "Как перестать тратить ресурсы на несостоятельный ИИ-пилот: 12 признаков для вызова «панели управления» ходом событий",
+   "summary": "На демо ИИ-агент успешно решает задачи, но на этапе пилота результаты оказываются скромнее ожидаемых: возникают сбои, сотрудники тратят время на проверки и исправления, растут расходы на инфраструктуру.",
+   "link": "https://habr.com/ru/companies/cloud_ru/articles/1117906/?utm_campaign=1117906&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7c/9c/e5/7c9ce58396b881a9aa688acfe03664c3.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T15:13:14+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "25cd1d3ed422",
+   "title": "Цифровые кадавры компьютерной томографии",
+   "summary": "Привет, Хабр! Сегодня предлагаем посмотреть на цифровые фантомы, которые применяются в компьютерной томографии, и понять зачем нужно было так извращаться.",
+   "link": "https://habr.com/ru/companies/smartengines/articles/817857/?utm_campaign=817857&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/getpro/habr/upload_files/c95/2af/cbe/c952afcbe1689a3514b261905a3bee66.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T15:08:10+00:00",
+   "category": "other"
+  },
+  {
+   "id": "863409817b61",
+   "title": "Google выпустила Gemini Transcribe 1, но к ней есть вопросы",
+   "summary": "10 декабря Google перезапустила свою линейку распознавания речи: на смену Gemini 3.5 Transcribe и старым моделям Chirp пришла Gemini Transcribe 1 (в паре с Live 1 для звонков в реальном времени).",
+   "link": "https://habr.com/ru/companies/selectel/articles/1119010/?utm_campaign=1119010&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/68/15/5d/68155d82bb21c5c72779f3589b7756be.jpeg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T15:00:21+00:00",
+   "category": "models"
+  },
+  {
+   "id": "34b91454b0bc",
+   "title": "The minimalist phones are starting to figure it out",
+   "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in.",
+   "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0%2C10.579334928726%2C100%2C78.841330142548&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-11T15:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "0bc028137c3d",
+   "title": "Как мы внедряем ИИ-агентов в команде разработки 1С",
+   "summary": "Всем привет! Меня зовут Александр Свойкин. Раньше я занимался развитием специалистов в DNS, а сейчас руковожу группой разработчиков, но до сих пор считаю, что обучение у меня не только в голове, но и в сердце.",
+   "link": "https://habr.com/ru/companies/infostart/articles/1119046/?utm_campaign=1119046&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d7/80/43/d7804320feba0857f8d95a640486bd64.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T14:55:22+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "bc4e5f2de6d8",
+   "title": "Российские студенты выиграли серебряные медали на международной олимпиаде по ИИ",
+   "summary": "Первокурсники из МФТИ завоевали серебро в командном туре первого Международного студенческого соревнования по искусственному интеллекту (ICAIC) в Сингапуре.",
+   "link": "https://habr.com/ru/articles/1119044/?utm_campaign=1119044&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f3/c0/97/f3c097879b705a659c732c9015b8e767.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T14:50:11+00:00",
+   "category": "other"
+  },
+  {
+   "id": "50dad4d2076c",
+   "title": "Поиск уязвимостей в продуктах VK доверили ИИ-хакеру",
+   "summary": "Автоматическим поиском уязвимостей в продуктах и сервисах компании VK занимается система AI Red Team на основе алгоритмов искусственного интеллекта.",
+   "link": "https://3dnews.ru/1152519",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152519/vk.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T14:45:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "ab168ed8bd59",
+   "title": "Как мы обучаем языковые модели в Авито — от замены токенизатора до ассистента для поиска товаров",
+   "summary": "Привет, я Булат Шарипов, DS-инженер команды LLM в Авито . Мы адаптируем открытые языковые модели под свои задачи. Основная мотивация обучать свои модели — ускорение инференса.",
+   "link": "https://habr.com/ru/companies/avito/articles/1118272/?utm_campaign=1118272&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9d/a1/4a/9da14ab286d8655aa788829383e9f601.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T14:36:28+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f3d69555ff3c",
+   "title": "ЦРУ начало передавать американским ИИ-компаниям секретную аналитику о разработках Китая",
+   "summary": "В числе возможных получателей — OpenAI, Anthropic, Google, xAI и Meta*.",
+   "link": "https://www.ixbt.com/news/2026/12/11/cru-nacalo-peredavat-amerikanskim-ii-kompaniiam-sekretnuiu-analitiku-o-razrabotkax-kitaia.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753357/media-ec9bb72f4365d224b068e0b67aa8020246cfefa9163bf495317b02c7d071cf6f.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-11T14:28:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "9f82e312db8b",
+   "title": "Как мы перестали пересказывать друг другу пресейлы: общий контекст с Онтологией",
+   "summary": "Когда к пресейлу подключается новый специалист, команда платит «налог на пересказы»: встреча на час, уточнения в личке, материалы, которые сами себя не объясняют.",
+   "link": "https://habr.com/ru/companies/agima/articles/1119026/?utm_campaign=1119026&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/75/6b/5c/756b5cbf5f70f7be238746cc78fe8501.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T14:07:08+00:00",
+   "category": "other"
+  },
+  {
+   "id": "4cc6b7943be4",
+   "title": "10 вопросов себе, прежде чем покупать платформу ИИ-агентов",
+   "summary": "Привет, коллеги! Пока мы с командой аналитического центра «Круги Громова» разбирали 13 российских платформ для ИИ-агентов по 116 критериям, я несколько раз возвращалась к двум кейсам из исследования.",
+   "link": "https://habr.com/ru/articles/1119016/?utm_campaign=1119016&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4b/cb/cc/4bcbccd087baa771f66fc604ece57e51.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T13:54:05+00:00",
+   "category": "research"
+  },
   {
    "id": "4a114f163d04",
    "title": "Ноды, шаги и ИИ-агент: как собрать рекламный ролик из пяти нейросетей и не открыть ни одной лишней вкладки",
@@ -4375,138 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T16:54:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "378913b4a47b",
-   "title": "Microsoft призвала запретить ИИ, угрожающий защите интернета, — и взять передовые модели под государственный контроль",
-   "summary": "Microsoft призвала правительства взять под контроль разработку передовых моделей ИИ, в том числе ввести запрет на внедрение технологий, способных взламывать шифрование.",
-   "link": "https://3dnews.ru/1152348",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152348/microsoft-3dnews.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T16:53:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4a5a2b1e18a3",
-   "title": "Харнесс одибиливает LLM",
-   "summary": "Сегодня утром пришла рассылка на почту от HF, я, обычно, ознакамливаюсь с содержимым, если на первых трех местах есть что-то по моим интересам. И что же я увидел сегодня? Узнать",
-   "link": "https://habr.com/ru/articles/1117600/?utm_campaign=1117600&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117600/0513624aee26f2a6147f8e6ff96c75f2/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T16:42:08+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1f964cd63f1d",
-   "title": "Детектор турецкого придрался к нашему словарю: какой крымскотатарский «правильный»",
-   "summary": "В четвёртой статье я написал, что мне неважно, кто написал текст, человек или машина, лишь бы это был чистый, правильный крымскотатарский язык. Под той статьей один читатель зацепился именно за это слово.",
-   "link": "https://habr.com/ru/articles/1117594/?utm_campaign=1117594&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ca/70/8f/ca708f4a1be3602d7dd904d2e5f558d0.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T16:40:50+00:00",
-   "category": "other"
-  },
-  {
-   "id": "213deb32cd8e",
-   "title": "[Перевод] Как спроектировать кластер для LLM с триллионами параметров на 100 000 одновременных потоков",
-   "summary": "Я перевел статью Фарида Хана о том, как из памяти на один запрос получается расчет на 21 стойку.",
-   "link": "https://habr.com/ru/companies/cloud_ru/articles/1117354/?utm_campaign=1117354&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d6/1d/9c/d61d9c011127f6172c400beca628a693.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T16:30:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3ada4fa2cce0",
-   "title": "Корпоративный бот на графах знаний помнил всё. Мои проекты в него не влезали",
-   "summary": "Сначала был корпоративный OmnesBot: Python, OneKE, граф знаний KAG на OpenSPG, роли и ветки. Он помнил всё про работу и ничего про мои проекты.",
-   "link": "https://habr.com/ru/articles/1117586/?utm_campaign=1117586&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/74/6b/29/746b29c1090e90a4b5f146c334bafd25.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T16:26:06+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d2609df0e005",
-   "title": "Что останется от гитары, если убрать вокал? Сравниваем три минусовки",
-   "summary": "Мы свели гитару и голос из двух отдельных записей, а потом разделили один и тот же микс на Android, на устройстве Apple и в облаке. Какая из трёх минусовок лучше сохранила гитару?",
-   "link": "https://habr.com/ru/articles/1117524/?utm_campaign=1117524&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/68/86/df/6886df621463c3cef2a68200f52e5920.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T16:07:29+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e4b89381288c",
-   "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T16:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "330596fd3a77",
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T16:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "168f06d52528",
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock.",
-   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-08T16:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c72215c4114c",
-   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T16:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "dd2c7da6bb0e",
-   "title": "Nvidia keeps finding out about chip diversion from journalists",
-   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T15:47:40+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "0b5b3ee92d12",
-   "title": "Roblox brings its AI game creation tool Build to the US",
-   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T15:41:08+00:00",
-   "category": "business"
   }
  ]
 }
