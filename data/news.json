@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:55:35.005590+00:00",
+ "updated": "2026-12-11T03:52:47.672962+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "bd31b3a8bf12",
+   "title": "Обратная сторона ИИ: Ловушка производительности",
+   "summary": "Менеджер с помощью AI ставит задачи, разработчик с помощью AI их декомпозирует и выполняет. В результате компания закрывает 300 задач в месяц вместо прежних 50. Производительность выросла в шесть раз. Или нет?",
+   "link": "https://habr.com/ru/articles/1118696/?utm_campaign=1118696&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/52/fb/a8/52fba8bfb3603d20c1599ae1a752a195.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T02:44:57+00:00",
+   "category": "other"
+  },
   {
    "id": "55e4423f9010",
    "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -4496,17 +4507,6 @@
    "lang": "en",
    "date": "2026-12-08T08:53:06+00:00",
    "category": "policy"
-  },
-  {
-   "id": "f818f922f588",
-   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
-   "summary": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder .",
-   "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/08/suno_ai_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-08T08:52:05+00:00",
-   "category": "tools"
   }
  ]
 }
