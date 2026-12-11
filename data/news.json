@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:52:47.672962+00:00",
+ "updated": "2026-12-11T05:54:33.906821+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "f2f45daf731b",
+   "title": "4K, крупный сенсор, ИИ-стабилизация и автономность 16 часов. Представлены умные очки Xiaomi AI Glasses Pro",
+   "summary": "За 350 долларов Xiaomi выпустила новые умные очки AI Glasses Pro, позиционируемые как устройство для съёмки видео от первого лица и взаимодействия с искусственным интеллектом.",
+   "link": "https://www.ixbt.com/news/2026/12/11/4k-krupnyi-sensor-ii-stabilizaciia-i-avtonomnost-16-casov-predstavleny-umnye-ocki-xiaomi-ai-glasses-pro.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753132/media-123bcae825fc4805750b9b4b52196435432cc50afe99e1ae8d47ece575fbadf2.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-11T05:49:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "af8c76276225",
+   "title": "Мы привыкли искать по тексту. А что, если искать по скриншотам?",
+   "summary": "Если текст на странице можно выделить и скопировать, зачем поисковику её скриншот? Авторы PixelRAG сравнили оба подхода на английской Википедии.",
+   "link": "https://habr.com/ru/articles/1118546/?utm_campaign=1118546&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/74/38/37/743837610c117c66b0573255b0f100a0.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T05:46:28+00:00",
+   "category": "other"
+  },
+  {
+   "id": "0e4ba344f7fc",
+   "title": "Как появление ИИ-агентов в организациях повлияет на развитие менеджмента?",
+   "summary": "Агент - это тот, кто действует по поручению другого лица. В этом смысле ИИ-агент достаточно хорошо вписывается в распространённую сегодня систему управления по поручениям.",
+   "link": "https://habr.com/ru/articles/1118714/?utm_campaign=1118714&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/55/91/3f/55913fcc1dee97f3ac4b5d404ad7612b.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T05:30:22+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "14d92a3d4d9b",
+   "title": "4K, три камеры, ночная съёмка с ИИ и питание от солнечной панели. Baseus представила видеорегистратор PrimeTrip V2 Pro",
+   "summary": "За 160 долларов Baseus выпустила Security PrimeTrip V2 Pro — трёхканальный видеорегистратор с солнечной панелью и системой ночного наблюдения.",
+   "link": "https://www.ixbt.com/news/2026/12/11/4k-tri-kamery-nocnaia-sieemka-s-ii-i-pitanie-ot-solnecnoi-paneli-baseus-predstavila-videoregistrator-primetrip-v2-pro.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753116/media-faf07768a16462776b565eb684804b1d2e058b2f9fcd44d3f14b50c0c1b2623b.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-11T05:17:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "67b0bf95aaed",
+   "title": "ИИ не должен выдумывать слова пользователя: проверка цитат, чужие алфавиты и цепочка из четырёх моделей",
+   "summary": "Я Айжан Ли, автор методики «Лестница», делаю сайт в одиночку.",
+   "link": "https://habr.com/ru/articles/1113508/?utm_campaign=1113508&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1113508/177e0d5ba84a4a576f74ebb6550c609d/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T05:00:24+00:00",
+   "category": "models"
+  },
   {
    "id": "bd31b3a8bf12",
    "title": "Обратная сторона ИИ: Ловушка производительности",
@@ -4452,61 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T09:55:46+00:00",
    "category": "models"
-  },
-  {
-   "id": "0812a3898a58",
-   "title": "Китайские контрабандисты нашли новый путь к ИИ-чипам Nvidia — теперь через Европу",
-   "summary": "В связи с ужесточением контроля США за маршрутами поставок оборудования Nvidia для ИИ-систем в Юго-Восточной Азии китайские контрабандисты чипов переключились на Европу, сообщила газета Financial Times со ссылкой на…",
-   "link": "https://3dnews.ru/1152325",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152325/mariia-berezovsky-0SqsTxWhgNU-unsplash1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T09:12:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "55352338f519",
-   "title": "Не галлюцинирует, но врёт",
-   "summary": "Нейросети, ни разу не соврав, могут так собрать подборку утверждений, что в голове человека родится чуть ли не противоположная интерпретация.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1114774/?utm_campaign=1114774&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bb/16/ab/bb16ab5f7160845f30ee28e50443d273.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T09:08:46+00:00",
-   "category": "other"
-  },
-  {
-   "id": "e19beea2d3d3",
-   "title": "Галлюцинации недели: Qwen4-35B-A3B, Amazon Ergo и постквантовый аврал",
-   "summary": "CEO Cloudflare спросили, какую криптографию задели находки AI-лабораторий, о которых предупредили власти США. Он ответил, что задетым стоит считать всё, что работает на RSA и эллиптических кривых.",
-   "link": "https://habr.com/ru/articles/1117068/?utm_campaign=1117068&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/fe/e2/9b/fee29b8007cc1e3fcbb08780f3c9245e.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T09:01:45+00:00",
-   "category": "models"
-  },
-  {
-   "id": "00ca7a2d5948",
-   "title": "ИИ-агент на веб-CTF: четыре типа задач и разбор его решений",
-   "summary": "В одной веб-CTF-задаче агенту нужно объяснить, какое правило приложения нарушено. В другой — разобраться, почему два парсера по-разному поняли одни и те же данные.",
-   "link": "https://habr.com/ru/companies/cloud4y/articles/1117280/?utm_campaign=1117280&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7a/f5/1e/7af51e875fd1d169ba12c8ec244c9a1a.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T09:00:36+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0d67eb0e556c",
-   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-   "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
-   "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-   "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-08T08:53:06+00:00",
-   "category": "policy"
   }
  ]
 }
