@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:48:56.344662+00:00",
+ "updated": "2026-12-11T17:45:27.276457+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,149 @@
   }
  ],
  "items": [
+  {
+   "id": "4e8614114203",
+   "title": "Из пушки (нейросетей) по 3D-принтеру. Часть 1 — слушаем",
+   "summary": "Задача: контролировать стабильность работы 3D-принтера в реальном времени. Проект академический, ибо курсовик. Что имеем на входе?",
+   "link": "https://habr.com/ru/articles/1119094/?utm_campaign=1119094&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4c/96/af/4c96af301cc0f0c53067b06bc3c25da9.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T17:35:39+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f9c5e530c06c",
+   "title": "Как журнал Q1 опубликовал плагиат моей работы",
+   "summary": "Никогда не думал, что буду писать такое. На прошлой неделе я подал 4 жалобы в IEEE, поскольку наткнулся на плагиат своей же работы в журнале Q1.",
+   "link": "https://habr.com/ru/articles/1119098/?utm_campaign=1119098&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5f/64/3f/5f643f8d163642180330110533bc997f.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T17:33:50+00:00",
+   "category": "other"
+  },
+  {
+   "id": "57f77f6bcfce",
+   "title": "Гига Писарь выучил английский",
+   "summary": "Привет, Хабр! В этой статье расскажу, как Писарь научился понимать английский и что ещё произошло за месяц, коротко и без воды.",
+   "link": "https://habr.com/ru/companies/gigapisar/articles/1119096/?utm_campaign=1119096&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/73/03/7b/73037bf383ab16f8125367263186ca97.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T17:30:55+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f0d2621dcfcd",
+   "title": "[Перевод] GitLab прячет в каждой задаче инструкции для ИИ-агентов, и отключить их настройкой нельзя",
+   "summary": "Начиная с версии 19.2 (июль 2026) GitLab вставляет в каждую страницу задачи блок с классом gl-hidden, то есть display: none.",
+   "link": "https://habr.com/ru/articles/1118698/?utm_campaign=1118698&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9c/ad/fd/9cadfd7fe0d2172df0e5e2485a3ec1ae.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T17:30:06+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "c6b9655d3f80",
+   "title": "«Контрразведывательная катастрофа»: Хуанг не убедил Конгресс, а меры против контрабанды ИИ-чипов сочли запоздалыми",
+   "summary": "Вчера глава Nvidia Дженсен Хуанг (Jensen Huang) представил новые меры, призванные предотвратить попадание в Китай чипов компании для систем ИИ.",
+   "link": "https://3dnews.ru/1152525",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152525/nvidia-campus.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T17:30:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "76a800f3046c",
+   "title": "Старший инженер Google уволился после 14 лет работы, заявив о «безрассудной гонке в разработке ИИ»",
+   "summary": "И призвал сотрудников других лабораторий последовать его примеру 10 декабря 2026 года старший инженер Google Джефф Клингнер объявил об уходе из компании после 14 лет работы.",
+   "link": "https://www.ixbt.com/news/2026/12/11/starsii-inzener-google-uvolilsia-posle-14-let-raboty-zaiaviv-o-bezrassudnoi-gonke-v-razrabotke-ii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753393/media-de5d0a22e8a43aec0c4c6ca975253c80a80f701539fbe5ffe258573660f41a94.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-11T17:29:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d51e93250d19",
+   "title": "Пять историй про ИИ, которые вас удивят (и слегка напугают)",
+   "summary": "Привет, Хабр! Тут интересную новость озвучил президент Microsoft Брэд Смит – что агенты искусственного интеллекта начали общаться между собой на непонятном людям языке. Он даже название этому языку придумал – neuralese.",
+   "link": "https://habr.com/ru/companies/oxygendc/articles/1119070/?utm_campaign=1119070&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b1/25/34/b125344c5101d1e7e9d1b61f73a34ee7.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T16:19:26+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "7eed598d7cd1",
+   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours.",
+   "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-11T16:19:10+00:00",
+   "category": "other"
+  },
+  {
+   "id": "cae27a30d7f7",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-11T16:10:27+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "2d350c2846b7",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "summary": "U.S.",
+   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-11T16:05:06+00:00",
+   "category": "other"
+  },
+  {
+   "id": "4733519b2d25",
+   "title": "Jensen Huang had another bad day in Congress",
+   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-11T15:59:27+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "fb062fadef75",
+   "title": "OpenAI открыла компанию в Китае, но не для запуска ChatGPT, а ради будущих гаджетов",
+   "summary": "Компания OpenAI создала свое первое дочернее предприятие в Китае.",
+   "link": "https://3dnews.ru/1152517",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152517/mariia-berezovsky-nYSdjVD2ayo-unsplash.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T15:56:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "3165ba491bfe",
+   "title": "Кто проверяет проверяющего: три ошибки в тестах моего чат-бота",
+   "summary": "В прошлой статье я спрашивал, как вы ловите ошибки автоматизации, которые тихо стоят бизнесу денег.",
+   "link": "https://habr.com/ru/articles/1119068/?utm_campaign=1119068&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b5/d4/9c/b5d49c66a26f75fa94ed26da0662713a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T15:54:56+00:00",
+   "category": "other"
+  },
   {
    "id": "783de38cad91",
    "title": "Прогнозирование волатильности BTC и ETH. Эксперимент 1.1",
@@ -161,6 +304,17 @@
    "source": "The Verge",
    "lang": "en",
    "date": "2026-12-11T15:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "34019ad79910",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+   "source": "DeepMind",
+   "lang": "en",
+   "date": "2026-12-11T14:59:34+00:00",
    "category": "other"
   },
   {
@@ -877,6 +1031,17 @@
    "lang": "en",
    "date": "2026-12-11T00:00:00+00:00",
    "category": "other"
+  },
+  {
+   "id": "e9e709dd7903",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-11T00:00:00+00:00",
+   "category": "models"
   },
   {
    "id": "dd6b45593897",
@@ -4342,171 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T18:00:10+00:00",
    "category": "other"
-  },
-  {
-   "id": "e76e2cccc9cd",
-   "title": "Canva’s new AI agent can design across its entire platform",
-   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently.",
-   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-08T18:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "fe45116b5387",
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T18:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "32a73805d662",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "link": "https://openai.com/index/vulnerability-response-with-ai",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-08T18:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2856f9b624bb",
-   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-   "summary": "Anyone looking to buy a new car could pay higher prices because of the global semiconductor shortage driven by AI data centers.",
-   "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-08T17:53:05+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "cc95971cfd3e",
-   "title": "ИИ разгадал задачу тысячелетия, но люди не могут прочитать ее решение. Как нейросеть покоряет математику",
-   "summary": "Не поверите, но еще пару лет назад нейросети с трудом решали школьные олимпиады по математике.",
-   "link": "https://habr.com/ru/companies/speshu_ai/articles/1117620/?utm_campaign=1117620&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/26/b5/4b/26b54b05345a3a45e54a10d804798cbe.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T17:22:21+00:00",
-   "category": "other"
-  },
-  {
-   "id": "623145ed06b9",
-   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "summary": "Google's summer AI drought is well and truly over. After releasing a spate of text and audio models , the company is now returning to images following its early 2026 Nano Banana 2 release.",
-   "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-08T17:14:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "45a9775c9fd2",
-   "title": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100",
-   "summary": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100 Обычный чекпоинт Qwen/Qwen3.8-27B в BF16 занимает 51 ГБ в видеопамяти и физически не помещается ни на RTX 4090 (24…",
-   "link": "https://habr.com/ru/articles/1117610/?utm_campaign=1117610&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/27/30/1b/27301b71f9f3e3ed37756d395a0f572d.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T17:02:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ff8d7327501c",
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T17:00:38+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "2bf5ef28f4dd",
-   "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
-   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T17:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6ba31eae9ec8",
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app.",
-   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-08T17:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6beea8712156",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-12-08T17:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2539737451c2",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-12-08T17:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "157a272d44b6",
-   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-   "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-   "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-   "image": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-08T17:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "aba798d2b850",
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "summary": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.",
-   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-12-08T17:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5c90bf363913",
-   "title": "Alibaba представила ИИ-видеогенератор HappyWan — он создаёт ролики длиной до 45 секунд",
-   "summary": "Alibaba представила первую, по её заявлению, модель искусственного интеллекта, способную генерировать видео длиной до 45 секунд — это на 50 % больше, чем у предыдущей версии. Источник изображения: alibabagroup.com",
-   "link": "https://3dnews.ru/1152349",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152349/alibaba.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T16:54:00+00:00",
-   "category": "models"
   }
  ]
 }
