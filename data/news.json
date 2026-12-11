@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:40:04.783787+00:00",
+ "updated": "2026-12-11T21:23:18.144325+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -109,6 +109,83 @@
  ],
  "items": [
   {
+   "id": "1a527ce35c4c",
+   "title": "OpenAI представила GPT-6.3 Astra — флагманская ИИ-модель научилась сама слышать и видеть",
+   "summary": "OpenAI выпустила новую флагманскую модель искусственного интеллекта GPT-6.3 Astra, способную напрямую анализировать аудио- и видеозаписи.",
+   "link": "https://3dnews.ru/1152534",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152534/gpt63_astra_800x600_nofields_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T21:06:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1c8d5b8f2e54",
+   "title": "Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске",
+   "summary": "Два MIT-инструмента (CrossMem v1.8 и AntiGravity Features v5.6), которые объединяют поиск за 14 мс, автоматическую память проекта на 3 полках и умное сжатие контекста между Google AntiGravity, OpenAI Codex и Claude…",
+   "link": "https://habr.com/ru/articles/1119132/?utm_campaign=1119132&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/96/aa/e6/96aae6850f2736852410ac4411a7872d.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T21:03:33+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4c485b99ab31",
+   "title": "Вышел Unreal Engine 5.9: движок напичкали ИИ и добавили запуск игр в браузере",
+   "summary": "Epic Games выпустила Unreal Engine 5.9, добавив в игровой движок новые инструменты на основе генеративного ИИ, автоматизацию работы с анимацией и экспериментальную поддержку запуска игр непосредственно в браузере.",
+   "link": "https://3dnews.ru/1152532",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152532/36475.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T21:02:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "258b5fbced17",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-11T20:57:05+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "4af8e700ab55",
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day.",
+   "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-11T20:45:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9b8169a93746",
+   "title": "Вышел GPT-6.3 Astra. Сравниваем их с Claude и Gemini по качеству и стоимости",
+   "summary": "GPT‑6.3 Astra лидирует в семи из девяти тестов, опубликованных OpenAI.",
+   "link": "https://habr.com/ru/articles/1119110/?utm_campaign=1119110&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c6/13/07/c61307be4abbe32d2092ce9857e85a04.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T20:07:27+00:00",
+   "category": "models"
+  },
+  {
+   "id": "fb096f883c4a",
+   "title": "Midjourney is back with a major V9 update to its AI image generator",
+   "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks.",
+   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+   "image": "https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-11T19:43:33+00:00",
+   "category": "models"
+  },
+  {
    "id": "d129fd3a77cb",
    "title": "GPT-6.3 Astra обошла Claude Fable 5.2 в Terminal-Bench 4.1",
    "summary": "OpenAI выпустили GPT-6.3 Astra. В Terminal-Bench 4.1 новый флагман набрал 67,3% против 65,8% у Claude Fable 5.2. Задача с Astra в этом тесте обошлась примерно в 11 раз дешевле: $4,40 против $49,98.",
@@ -117,6 +194,17 @@
    "source": "Хабр · ML",
    "lang": "ru",
    "date": "2026-12-11T19:29:17+00:00",
+   "category": "models"
+  },
+  {
+   "id": "87bf684a20ba",
+   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress.",
+   "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-11T19:28:21+00:00",
    "category": "models"
   },
   {
@@ -137,6 +225,17 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
    "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-11T19:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a0beaac744c1",
+   "title": "Introducing GPT‑6.3 Astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+   "source": "OpenAI",
    "lang": "en",
    "date": "2026-12-11T19:00:00+00:00",
    "category": "models"
@@ -294,6 +393,17 @@
    "lang": "en",
    "date": "2026-12-11T16:05:06+00:00",
    "category": "other"
+  },
+  {
+   "id": "5f965315227b",
+   "title": "Сколько нейросетей вышло за год: считаем по анонсам и разбираем, что это значит для тех, кто их осваивает",
+   "summary": "С 1 января по 10 декабря в SYNTX.AI появилось 64 новые модели, а с вариантами вроде Flash и Pro — 82. С сентября по ноябрь вышло 25 новых, столько же, сколько с января по май.",
+   "link": "https://habr.com/ru/companies/syntx_ai/articles/1119072/?utm_campaign=1119072&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/51/41/4a/51414af52eb6c90cbb749370fe6cee08.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T16:03:07+00:00",
+   "category": "models"
   },
   {
    "id": "4733519b2d25",
@@ -4397,116 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T20:02:34+00:00",
    "category": "tools"
-  },
-  {
-   "id": "6e5daaebf4ab",
-   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-   "summary": "Amazon has returned to testing delivery robots for dropping off packages at customers’ homes nearly four years after abandoning its first attempt.",
-   "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-08T19:53:50+00:00",
-   "category": "other"
-  },
-  {
-   "id": "0c74f7b722d8",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T19:45:07+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a128a6e40500",
-   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-   "summary": "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities…",
-   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-08T19:44:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a2c35f269a2e",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
-   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-08T19:40:46+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "27474ad936db",
-   "title": "Anthropic запретила Claude искать новые способы взлома шифрования",
-   "summary": "Компания Anthropic запретила использовать ИИ-модели Claude для разработки новых методов взлома широко применяемых алгоритмов шифрования.",
-   "link": "https://3dnews.ru/1152362",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152362/Claude_Anthropic_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T19:36:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d3b479ff1c44",
-   "title": "M**a представила Muse Ember 1.1 для создания армий ИИ-субагентов — так низко цена на токены ещё не падала",
-   "summary": "M**a представила Muse Ember 1.1 — обновлённую версию компактной языковой модели, ориентированной на выполнение большого количества повторяющихся операций ИИ-агентами.",
-   "link": "https://3dnews.ru/1152360",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152360/agent.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T19:34:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6bc4b238dcda",
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "summary": "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-08T19:22:29+00:00",
-   "category": "models"
-  },
-  {
-   "id": "393a7630f066",
-   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-   "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K.",
-   "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-08T19:18:26+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8188a33c2df8",
-   "title": "[Перевод] Три сотрудника с ИИ работают за целый отдел. Почему компания от этого не становится эффективнее?",
-   "summary": "Даже если все 10 000 сотрудников компании получат по ИИ-ассистенту, у компании вполне может оказаться просто 10 000 отдельных чатов.",
-   "link": "https://habr.com/ru/companies/otus/articles/1115164/?utm_campaign=1115164&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7a/98/f4/7a98f4a2a5e45727df393a566e60c3fa.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T19:16:35+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "37e46f30a7a8",
-   "title": "Прокуратура США обвинила скандальную Megaspeed в контрабанде ИИ-серверов Nvidia в Китай",
-   "summary": "Американская прокуратура обвинила китайского предпринимателя Шувэя Шао (Shuwei Shao) в организации незаконных поставок ИИ-серверов с ускорителями Nvidia в Китай.",
-   "link": "https://3dnews.ru/1152358",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152358/NVIDIA_DGX_SuperPOD_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T18:58:00+00:00",
-   "category": "hardware"
   }
  ]
 }
