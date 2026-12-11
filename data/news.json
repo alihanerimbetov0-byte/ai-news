@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:45:27.276457+00:00",
+ "updated": "2026-12-11T19:40:04.783787+00:00",
  "categories": [
   {
    "id": "models",
@@ -59,7 +59,7 @@
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "OpenAI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "d129fd3a77cb",
+   "title": "GPT-6.3 Astra обошла Claude Fable 5.2 в Terminal-Bench 4.1",
+   "summary": "OpenAI выпустили GPT-6.3 Astra. В Terminal-Bench 4.1 новый флагман набрал 67,3% против 65,8% у Claude Fable 5.2. Задача с Astra в этом тесте обошлась примерно в 11 раз дешевле: $4,40 против $49,98.",
+   "link": "https://habr.com/ru/articles/1119116/?utm_campaign=1119116&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/36/f0/9f/36f09ffcbc9e03443e8037f2aff5f2be.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T19:29:17+00:00",
+   "category": "models"
+  },
+  {
+   "id": "06c54ebd0c85",
+   "title": "OpenAI выпустила GPT-6.3 Astra",
+   "summary": "OpenAI представила GPT-6.3 Astra — обновление флагманской модели для ChatGPT, Codex и API.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1119112/?utm_campaign=1119112&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119112/853a42f8e687975bba784e381255450e/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T19:24:21+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b981da76d36a",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-11T19:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "11717f083d73",
+   "title": "ИИ-брелок M**a Muse Charm похвалили за удобство и раскритиковали за ограниченность и ошибки",
+   "summary": "Профильные сайты опубликовали первые обзоры ИИ-брелока M**a Muse Charm стоимостью $299 — новинка не впечатлила журналистов.",
+   "link": "https://3dnews.ru/1152528",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152528/meta_muse_charm_1_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T18:57:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b6eb3b962eac",
+   "title": "Why dim software factories are the way forward",
+   "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+   "source": "MIT Tech Review",
+   "lang": "en",
+   "date": "2026-12-11T18:23:07+00:00",
+   "category": "other"
+  },
+  {
+   "id": "9ed489fd9d7b",
+   "title": "Опыты с AI Halo — часть 2",
+   "summary": "Всем добрый день, год назад я купил мини-ПК на Ryzen AI Halo, в первую очередь, для инференса нейросетей, но оказалось он прекрасен и для других разовых задачек.",
+   "link": "https://habr.com/ru/articles/1100320/?utm_campaign=1100320&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1100320/a8f6b09acc1f872665ade036976c96ef/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T18:09:56+00:00",
+   "category": "other"
+  },
+  {
+   "id": "8a4efa2b8fe5",
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code.",
+   "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-11T17:47:29+00:00",
+   "category": "models"
+  },
   {
    "id": "4e8614114203",
    "title": "Из пушки (нейросетей) по 3D-принтеру. Часть 1 — слушаем",
@@ -4430,83 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T18:58:00+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "11ea0f3918f7",
-   "title": "[Перевод] State of AI 2026 от OpenRouter: анализ 3,13 квадриллиона токенов",
-   "summary": "OpenRouter опубликовали годовой отчёт State of AI 2026 , собранный на основе 3,13 квадриллиона токенов и 209,3 млрд запросов с декабря 2025 по ноябрь 2026 года.",
-   "link": "https://habr.com/ru/articles/1117654/?utm_campaign=1117654&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/12/26/ad/1226adc440698ef31a3e6d78122be330.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T18:50:29+00:00",
-   "category": "business"
-  },
-  {
-   "id": "c8c764fe443b",
-   "title": "Nothing выпустила ИИ-наушники Ear (note), которые запоминают рабочие встречи и превращают разговоры в задачи",
-   "summary": "Nothing представила беспроводные наушники Ear (note), ориентированные на запись рабочих встреч, расшифровку разговоров и обработку информации с помощью искусственного интеллекта.",
-   "link": "https://3dnews.ru/1152354",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152354/476856.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T18:45:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6470e15d4f3e",
-   "title": "Google выпустила Nano Banana 3: нейросеть научилась редактировать изображения по слоям",
-   "summary": "Google представила Nano Banana 3 — новую версию ИИ-модели для генерации и редактирования изображений.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1117650/?utm_campaign=1117650&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9b/8c/89/9b8c897e27e0e661ae10d4435b381b32.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T18:28:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4904b6c2b0b1",
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift…",
-   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-08T18:21:20+00:00",
-   "category": "other"
-  },
-  {
-   "id": "bb345b4a38dd",
-   "title": "Понятие «Технологии искусственного интеллекта» в нормативных актах РФ: дополнение",
-   "summary": "Начало – тут (так изначально не задумывалось, но так получилось).",
-   "link": "https://habr.com/ru/articles/1117646/?utm_campaign=1117646&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117646/6f4dd09e94ad4a0c96fb6e437ef87858/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T18:07:30+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ccbd5e3cd687",
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T18:04:02+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e4c50447247e",
-   "title": "ИИ самый лучший продажник себя",
-   "summary": "Мне так много рассказывали что ChatGPT начинает сама советовать как себя применять для бизнеса и тд. Я столько этих историй слышал. Но сегодня меня вот такое встретило:",
-   "link": "https://habr.com/ru/articles/1117638/?utm_campaign=1117638&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b9/8c/e3/b98ce341d27d87370e0c5d50d0384aba.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T18:00:10+00:00",
-   "category": "other"
   }
  ]
 }
