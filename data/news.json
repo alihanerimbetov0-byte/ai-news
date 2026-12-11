@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:37:18.128341+00:00",
+ "updated": "2026-12-11T01:55:35.005590+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "55e4423f9010",
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-11T00:55:42+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "655e6d06903e",
+   "title": "Паспорт для загрузки нейросети: США хотят ввести KYC на Hugging Face и GitHub",
+   "summary": "9 декабря 2026 года в Конгрессе США представили законопроект TRACE Act , предусматривающий обязательную идентификацию пользователей платформ, распространяющих определённые модели искусственного интеллекта.",
+   "link": "https://habr.com/ru/articles/1118688/?utm_campaign=1118688&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1118688/d0737b08219cb61e682166709768f107/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T00:37:23+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4b59299b85e5",
+   "title": "Неубиваемые умные часы с огромной батареей 1600 мА·ч и встроенным фонариком — всего $40. Представлены Rollme Surge",
+   "summary": "Одна зарядка на 100 дней работы Rollme представила защищенные смарт-часы Surge с огромным аккумулятором емкостью 1600 мА·ч, металлическим корпусом и встроенным фонариком. Стоимость новинки составляет всего $40.",
+   "link": "https://www.ixbt.com/news/2026/12/11/neubivaemye-umnye-casy-s-ogromnoi-batareei-1600-mac-i-vstroennym-fonarikom-vsego-40-predstavleny-rollme-surge.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753054/media-28cfe9588f59e90e62fe2203944f8fe0c349e22474879df1d3b96000bde80cbe.avif",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-11T00:28:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5341a2437fc3",
+   "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+   "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+   "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+   "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-11T00:00:13+00:00",
+   "category": "hardware"
+  },
   {
    "id": "dd6b45593897",
    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
@@ -4463,50 +4507,6 @@
    "lang": "en",
    "date": "2026-12-08T08:52:05+00:00",
    "category": "tools"
-  },
-  {
-   "id": "bebe322ceef9",
-   "title": "IT хоронят 70 лет",
-   "summary": "Последнее время на хабре популярная тема про то что “ИТ все” и хоронить джунов\\фронтов\\php и т.д. и т.п. стало прямо настоящим мейнстримом. Но так ли все плохо на самом деле?",
-   "link": "https://habr.com/ru/articles/1117272/?utm_campaign=1117272&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/df/a5/90/dfa590eaac8bf9e3878191090e65c86a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T08:50:02+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2987318a7c0a",
-   "title": "Почему компании продолжают платить за статический анализ в эпоху AI?",
-   "summary": "Кажется, на трёх последних конференциях вопрос “Зачем нужен статический анализ, если есть ИИ?” мне задавали чаще, чем все остальные вопросы вместе взятые.",
-   "link": "https://habr.com/ru/companies/pvs-studio/articles/1117270/?utm_campaign=1117270&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/af/c2/5e/afc25ecf3a514a8dc9198a4ea243921b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T08:43:23+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f7bfc95f52f7",
-   "title": "Как создать свой MCP сервер",
-   "summary": "У любой большой языковой модели есть ограничение — модель много знает, но у неё нет доступа к вашим вещам.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1117258/?utm_campaign=1117258&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3a/c5/10/3ac51034091b5c253300445ed0bf4de8.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T08:30:51+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1e8dcc77e16c",
-   "title": "Помогает ли LoRA модели ESM-2 искать родственные белковые домены?",
-   "summary": "Что даёт больший прирост в поиске родственных белковых доменов: адаптация ESM-2 с помощью LoRA или обучение линейной проекции поверх её эмбеддингов?",
-   "link": "https://habr.com/ru/articles/1117256/?utm_campaign=1117256&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/25/3c/a2/253ca25ce2445169cca0cee47d75e923.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T08:29:46+00:00",
-   "category": "models"
   }
  ]
 }
