@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:59:26.014647+00:00",
+ "updated": "2026-12-11T11:45:56.633585+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,94 @@
   }
  ],
  "items": [
+  {
+   "id": "25a99e12746f",
+   "title": "Ваши интересы раскрыты. Узнайте, как Ozon решает, какой пуш вам отправить",
+   "summary": "Всем привет! Меня зовут Нурлан, я ведущий математик-разработчик в команде рекомендаций Ozon. В этой статье расскажу, как и зачем мы каждый день генерируем миллионы кандидатов для рекомендательной системы пуш-рассылок.",
+   "link": "https://habr.com/ru/companies/ozontech/articles/1117192/?utm_campaign=1117192&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a4/51/cd/a451cd5e8b3c89d3c3a2b68254522a84.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T11:30:18+00:00",
+   "category": "other"
+  },
+  {
+   "id": "6c09197f6372",
+   "title": "Как «Северсталь» построила платформу для инспекции поверхности проката",
+   "summary": "Высокая скорость перемещения полосы (до 6 м/с, на современных линиях — до 20 м/с) исключает возможность одновременного визуального контроля верхней и нижней поверхностей листа оператором, что и обусловило разработку…",
+   "link": "https://habr.com/ru/companies/severstal/articles/1118940/?utm_campaign=1118940&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1c/13/2c/1c132c4f1ef91ae1de7b5928c6217242.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T11:23:33+00:00",
+   "category": "other"
+  },
+  {
+   "id": "48f1ce5adec9",
+   "title": "Модели начали учиться на практике — но за счёт конспектов, а не памяти: разбор EBR-bench",
+   "summary": "В Epoch AI проверили, учатся ли модели на практике: дали 22 моделям 8 тренировочных партий в сложную настольную игру и сравнили с режимом без практики.",
+   "link": "https://habr.com/ru/companies/syntx_ai/articles/1118758/?utm_campaign=1118758&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8d/ee/50/8dee505716d2c8a30610fc553afeba01.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T11:16:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b49c1fd0403a",
+   "title": "Сомнения в надёжности шифрования цифрового мира",
+   "summary": "Только успокоились слухи об уязвимости в алгоритмах RSA, о которых мы рассказывали ранее, как OpenAI и Anthropic сообщили , что нашли уязвимости в современных методах шифрования.",
+   "link": "https://habr.com/ru/companies/ruvds/articles/1118862/?utm_campaign=1118862&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d3/82/0c/d3820c7c98af28131d3bfee113a6a2d8.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T11:01:02+00:00",
+   "category": "research"
+  },
+  {
+   "id": "70d6535dbc21",
+   "title": "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
+   "summary": "Qwen4-35B-A3B вышла 4 декабря. A3B означает три миллиарда активных параметров на токен. Наш локальный агент на Qwen3.6-35B-A3B ищет по документам и отвечает по-русски. Хотел понять, пора ли менять модель.",
+   "link": "https://habr.com/ru/articles/1118924/?utm_campaign=1118924&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8f/b9/29/8fb929dbd0c2f9884fa75553b143b722.jpeg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-11T11:00:02+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b2123e0abfa8",
+   "title": "Anthropic обвинили в пиратстве: компания скачивала музыку и книги для обучения ИИ",
+   "summary": "Гендиректор Anthropic Дарио Амодеи (Dario Amodei) признал, что одобрил скачивание музыки на пиратских ресурсах для её использования в обучении моделей искусственного интеллекта, говорится в поданном против компании…",
+   "link": "https://3dnews.ru/1152511",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152511/pirate.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-11T10:40:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "93fa36dfc203",
+   "title": "Вайбкодинг добрых дел: время подводить итоги",
+   "summary": "Наш конкурс подошёл к концу, а значит, пришло время узнать, чья идея оказалась самой интересной и кто получит заслуженный приз!",
+   "link": "https://habr.com/ru/companies/X5Tech/articles/1118870/?utm_campaign=1118870&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/5e/84/a5/5e84a575224315d21751c3cff146208a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T09:59:26+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d96acc931c63",
+   "title": "290 выпускников, один день и проект для Пушкинского: как мы готовили облако для IT-продлёнки Практикума",
+   "summary": "Субботнее утро. В московский офис Яндекса приходят 290 выпускников Яндекс Практикума : дизайнеры, аналитики, маркетологи, разработчики.",
+   "link": "https://habr.com/ru/companies/yandex_praktikum/articles/1114302/?utm_campaign=1114302&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ef/82/51/ef8251977d1907138cf4108607119463.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T09:59:00+00:00",
+   "category": "other"
+  },
   {
    "id": "060afa59a09a",
    "title": "Минцифры предложило дать разработчикам ИИ доступ к госданным по заявке",
@@ -481,6 +569,17 @@
    "lang": "en",
    "date": "2026-12-11T00:00:13+00:00",
    "category": "hardware"
+  },
+  {
+   "id": "347d71f1c41d",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "summary": "",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-11T00:00:00+00:00",
+   "category": "other"
   },
   {
    "id": "dd6b45593897",
@@ -4408,105 +4507,6 @@
    "lang": "en",
    "date": "2026-12-08T13:35:49+00:00",
    "category": "other"
-  },
-  {
-   "id": "353d791e9ecc",
-   "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-   "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers.",
-   "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-08T13:11:17+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "492fd31a428c",
-   "title": "Структура нейрослопа: почему даже у хорошего нейротекста есть нежный аромат LLM",
-   "summary": "В прошлой статье я разбирался, почему нейрослоп бывает так тяжело читать.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1111638/?utm_campaign=1111638&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/30/1e/87/301e8770a2f8241aa7ce5c968002ef57.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T13:03:09+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1af459f75a0b",
-   "title": "Figma больше не нужна, ИИ делает все. А теперь к реальности",
-   "summary": "Судя по LinkedIn, подписку на Figma уже можно отменять. Пока одни дизайнеры собирают приложения за несколько промптов, другие пытаются понять, что им вообще делать со своей профессией дальше.",
-   "link": "https://habr.com/ru/articles/1117496/?utm_campaign=1117496&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/79/e9/c1/79e9c10be2bc73a0a81885bfdb3a2d34.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T13:02:51+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "320b6a94d0a9",
-   "title": "«В авангарде слишком дорого»: Microsoft сознательно отстала от OpenAI и Anthropic на несколько месяцев — и не считает это проблемой",
-   "summary": "Отставание от наиболее совершенных моделей искусственного интеллекта OpenAI и Anthropic является для Microsoft намеренным решением, заявил глава профильного подразделения корпорации Мустафа Сулейман (Mustafa Suleyman).",
-   "link": "https://3dnews.ru/1152339",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152339/mustafa.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T13:02:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2f30f696cafd",
-   "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-   "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years.",
-   "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-David-Sinclair-scaled.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-08T12:59:58+00:00",
-   "category": "business"
-  },
-  {
-   "id": "d53057ff9e84",
-   "title": "LLM как тренажёр собеседования: вопросы, уточнения и разбор ответов",
-   "summary": "У меня бывало так: после собеседования кажется, что разговор прошёл нормально, а потом приходит отказ. Начинаешь вспоминать, о чём спрашивали и где стоило привести пример или подробнее объяснить своё решение.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1117478/?utm_campaign=1117478&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/df/4b/72/df4b72835f2049cc12b3bbe2b30e3da9.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T12:59:38+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f196df9c31b6",
-   "title": "Ноябрьский дайджест — деплой из реестра, расходы по проектам и ИИ-компоненты",
-   "summary": "В одном списке дел уже соседствуют «выкатить релиз», «сверить бюджет» и «купить подарки».",
-   "link": "https://habr.com/ru/companies/timeweb/articles/1117484/?utm_campaign=1117484&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/33/f6/fa/33f6fa59d29dac7d56ca8c6bed1d9d18.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T12:45:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "230bd4c959a6",
-   "title": "Убедительно не значит правильно. Как AI не потерять связь с реальностью",
-   "summary": "«Я видел такое, что вам, людям, и не снилось.",
-   "link": "https://habr.com/ru/articles/1117458/?utm_campaign=1117458&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/aa/df/83/aadf835e1270a43455d00ec62b5f775a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T12:41:01+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7857dfaaf103",
-   "title": "Как два стажёра закрыли 100% техдолга и причём тут ИИ в автоскрининге",
-   "summary": "Привет, Хабр! Меня зовут Алексей Курманов, я тимлид кроссфункциональной команды трека привлечения в «Циан.Сделка», а ещё довольно давно занимаюсь адаптацией и развитием коллег.",
-   "link": "https://habr.com/ru/companies/cian/articles/1117474/?utm_campaign=1117474&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f7/4b/71/f74b714bfb6ecc9227ae6a90cb0665dd.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-08T12:33:39+00:00",
-   "category": "business"
   }
  ]
 }
