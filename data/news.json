@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:22:15.704004+00:00",
+ "updated": "2026-12-12T01:52:45.460931+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "cc07113791c6",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-12T00:11:21+00:00",
+   "category": "models"
+  },
+  {
+   "id": "47577ecfb537",
+   "title": "Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру",
+   "summary": "Все тесты зелёные, линтеры молчат, а локальный ИИ-агент уже готов слить содержимое вашей рабочей папки в облако.",
+   "link": "https://habr.com/ru/articles/1119148/?utm_campaign=1119148&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ca/29/3e/ca293e067166eb4ec6fc16f23ba949c0.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-11T23:33:40+00:00",
+   "category": "policy"
+  },
   {
    "id": "1c8aad50fffc",
    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -4484,28 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-08T20:49:08+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ca039f23cbf9",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch.",
-   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T20:32:13+00:00",
-   "category": "business"
-  },
-  {
-   "id": "d99b9b3f8d08",
-   "title": "Исторический рубеж для кибербезопасности: Anthropic запретила применять Claude для взлома шифрования",
-   "summary": "Решение принято на фоне интереса АНБ США к ограничению исследований в области криптографии с помощью искусственного интеллекта Компания Anthropic вводит запрет на использование своих моделей искусственного интеллекта…",
-   "link": "https://www.ixbt.com/news/2026/12/08/istoriceskii-rubez-dlia-kiberbezopasnosti-anthropic-zapretila-primeniat-claude-dlia-vzloma-sifrovaniia.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752142/media-b9327b7215d7f7025e6f5692ce3102746527129c0772c86363f56e8856187195.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-08T20:24:00+00:00",
    "category": "models"
   }
  ]
