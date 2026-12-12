@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:44:36.630372+00:00",
+ "updated": "2026-12-12T07:50:19.483293+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "2f9a44a5a9ce",
+   "title": "Более 150 криптографов потребовали от OpenAI и Anthropic разрешить им ломать шифрование с помощью ИИ",
+   "summary": "Более 150 специалистов в области криптографии призвали OpenAI и Anthropic пересмотреть ограничения на использование передовых ИИ-моделей для поиска способов взлома современных криптографических алгоритмов.",
+   "link": "https://3dnews.ru/1152547",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152547/claude.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T07:44:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0ae45a18430c",
+   "title": "M**a с помощью МРТ заглянула в человеческий мозг и достала оттуда видео со звуком и диалогами",
+   "summary": "Компания M**a представила экспериментальную ИИ-систему Brain Perception Decoder, которая позволяет по данным функциональной магнитно-резонансной томографии (МРТ) воссоздать фрагмент фильма, который человек смотрел во…",
+   "link": "https://3dnews.ru/1152546",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152546/Untitled-1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T07:34:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "890eee3c02be",
+   "title": "Всего пять минут вместо нескольких часов. GPT-6.3 очень быстро создала целую игру, в отличие от Fable 5.2",
+   "summary": "Скорость новой модели заметно выросла Председатель совета директоров китайской компании Cheetah Mobile Фу Шэн рассказал о результатах эксперимента с новой моделью OpenAI GPT-6.3 .",
+   "link": "https://www.ixbt.com/news/2026/12/12/vsego-piat-minut-vmesto-neskolkix-casov-gpt-63-ocen-bystro-sozdala-celuiu-igru-v-otlicie-ot-fable-52.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753569/media-2039342c6eb0e79a5880f0785f00c82ef3bea0e1bf206c4dfd0f71d6235a7467.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T07:24:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9fc1ea94b920",
+   "title": "Успех Anthropic не даёт покоя OpenAI — создатель ChatGPT торопится на IPO уже в первой половине 2027 года",
+   "summary": "Успешный выход Anthropic на биржу в ноябре, похоже, придал уверенности её главному конкуренту — OpenAI.",
+   "link": "https://3dnews.ru/1152545",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152545/openai.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T07:06:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "31a505ae15a3",
+   "title": "ИИ ускорил разработку Российской орбитальной станции",
+   "summary": "Полностью развернуть национальную орбитальную станцию Россия рассчитывает к 2034 году Искусственный интеллект уже применяется во всех производственных процессах Роскосмоса, включая проектирование и создание Российской…",
+   "link": "https://www.ixbt.com/news/2026/12/12/razrabotku-rossiiskoi-orbitalnoi-stancii-uskoriaiut.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753509/media-fa204efe1f346646df63ea4ace3e9e8cac52259ef595d3e0f8b42488f7ec9bbf.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T06:13:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "565dce3cadb9",
+   "title": "Кодинг-агенты, скворечники и будущее разработки",
+   "summary": "Размышлял сейчас, куда в свете бурного развития кодинг-агентов, движется индустрия разработки и придумал дивную аналогию. Допустим, вы решили повесить на даче скворечник. Можно его купить, а можно сделать своими руками.",
+   "link": "https://habr.com/ru/articles/1119162/?utm_campaign=1119162&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a7/b5/b6/a7b5b6c6a60f127176fa8275bce3ffbf.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T05:48:12+00:00",
+   "category": "tools"
+  },
   {
    "id": "3972ef1711eb",
    "title": "ИИ, который работает сутками: OpenAI представила флагманскую модель GPT-6.3 Astra — она обходит Gemini и Claude в тестах и обходится дешевле",
@@ -4441,72 +4507,6 @@
    "lang": "en",
    "date": "2026-12-08T23:06:51+00:00",
    "category": "policy"
-  },
-  {
-   "id": "7cbd2a27b999",
-   "title": "Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном",
-   "summary": "Microsoft создала семейство ИИ-моделей, которые могут управлять Android-устройством от лица пользователя. Эти модели получили название Sico-GUI и доступны в четырёх вариантах: 0,8 / 2 / 4 / 9 млрд параметров.",
-   "link": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3e/03/d7/3e03d71cade32a7eca9d6c24687c9921.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T22:38:01+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d9303628cab3",
-   "title": "Всемирная история умного дома. Банк тут ни при чём",
-   "summary": "Тысячи лет семейная жизнь двигала технический прогресс от первобытной пещеры до дома с искусственным интеллектом. Семь сцен, семь эпох, семь технических достижений и одна проблема, которую никак не удаётся решить.",
-   "link": "https://habr.com/ru/articles/1117686/?utm_campaign=1117686&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b5/4a/14/b54a14b062cf2e1a66e8568957eb3c53.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T21:57:43+00:00",
-   "category": "other"
-  },
-  {
-   "id": "e94cbfe69674",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-08T21:31:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6651d57d5bc6",
-   "title": "Google научила ИИ редактировать картинки почти как Photoshop — представлена Nano Banana 3",
-   "summary": "Компания Google представила Nano Banana 3 — свою новую и самую точную ИИ-модель для генерации и редактирования изображений.",
-   "link": "https://3dnews.ru/1152366",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/08/1152366/nano-banana_blog-header-no-bran.width-1600.format-webp.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T21:13:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4847887451b9",
-   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-   "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research.",
-   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-08T21:03:07+00:00",
-   "category": "models"
-  },
-  {
-   "id": "48883786a3d0",
-   "title": "Новая статья: Обзор ноутбука ASUS Zenbook 14 (UX3480AA) с Copilot+ PC: автономность – это я",
-   "summary": "Сколько времени автономной работы вам нужно от ноутбука? Восьми часов хватит? А, вы трудоголик? Ну тогда 14 часов должно хватить. А, вы собираетесь лететь из Сингапура в Нью-Йорк?",
-   "link": "https://3dnews.ru/1152236",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/05/1152236/sm.00_asZB14UX_logo.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T21:00:00+00:00",
-   "category": "research"
   }
  ]
 }
