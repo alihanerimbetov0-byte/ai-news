@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:37:17.044057+00:00",
+ "updated": "2026-12-12T11:19:49.440686+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,149 @@
   }
  ],
  "items": [
+  {
+   "id": "b919d9ce87fa",
+   "title": "Инстанциация. Как AI порождает экономику воображения",
+   "summary": "Эссе о человеческом воображении, инженерии и экономике воплощения. Термин инстанциация (англ. instantiation , от лат. instantia ) означает воплощение, создание конкретного экземпляра.",
+   "link": "https://habr.com/ru/articles/1119222/?utm_campaign=1119222&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/99/c3/3c99c36f7590f619aa2be0d26229e1d0.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T11:19:47+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fa7f88d87f6c",
+   "title": "Боты входят под пользователем claude, но не берут ключи: месяц на SSH-ловушке",
+   "summary": "С конца октября у меня крутится SSH-ловушка на Cowrie. Это контейнер, который делает вид, что он обычный Linux-сервер, пускает почти с любым паролем и пишет в журнал всё, что внутри набирают.",
+   "link": "https://habr.com/ru/articles/1119228/?utm_campaign=1119228&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ff/c2/57/ffc2570fa2d3430d8e8eb436f495ee56.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T11:15:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d7bf94153ac6",
+   "title": "Провал GPT-6.2 ударил по кошельку OpenAI — теперь вся надежда на GPT-6.3 Astra",
+   "summary": "Квартальные показатели выручки OpenAI оказались ниже целевых значений почти по всем направлениям деятельности.",
+   "link": "https://3dnews.ru/1152553",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152553/astra.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T11:10:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3e51395fcbc4",
+   "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+   "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra.",
+   "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-12T11:01:38+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f55e5350edb8",
+   "title": "Поставки ИИ-ускорителей Huawei Ascend превысили 1 млн единиц",
+   "summary": "В 2026 году объём поставок вычислительных продуктов Huawei Technologies серии Ascend, предназначенных для задач искусственного интеллекта, превысил 1 млн единиц, что превзошло ожидания.",
+   "link": "https://3dnews.ru/1152552",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152552/Huawei-Ascend.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T10:51:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "67969256b3df",
+   "title": "Записки нейроманта №01. Почему RAG для меня мёртв?",
+   "summary": "Идея внедрения RAG на каждом углу была в своё время у меня идеей-фикс, и я его впендюривал везде, от мала до велика.",
+   "link": "https://habr.com/ru/articles/1119220/?utm_campaign=1119220&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/25/c8/38/25c8382c84ff26c926254dfca77af96b.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-12T10:46:49+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b6a2b7231e32",
+   "title": "«Позвольте нам вас удивить», — сказал Альтман и отложил анонс загадочного ИИ-гаджета OpenAI",
+   "summary": "OpenAI не представит в этом году своё первое потребительское устройство, над которым работает совместно с бывшим главным дизайнером Apple Джони Айвом (Jony Ive).",
+   "link": "https://3dnews.ru/1152550",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152550/542.png",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T10:45:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "261d8e80e475",
+   "title": "Как 15 NPC принимают решения на CPU. Utility AI на Go",
+   "summary": "Реальные функции нашей космической стратегии и замер оптимизации генератора кандидатов В космической стратегии капитан постоянно выбирает между несколькими разумными действиями.",
+   "link": "https://habr.com/ru/articles/1119218/?utm_campaign=1119218&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/24/8b/a9/248ba9c4da9dc402365e6c3c1367133a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T10:31:39+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "bf7cc46364f4",
+   "title": "OpenAI готовится к IPO в 2027 году, но отстаёт от плана корпоративных продаж на 42%",
+   "summary": "Расходы трёх крупных клиентов на GPT-6.2 Astra оказались на 95% ниже, чем на предыдущую модель за сопоставимый период после запуска OpenAI рассчитывает подготовиться к первичному публичному размещению акций (IPO) в…",
+   "link": "https://www.ixbt.com/news/2026/12/12/openai-gotovitsia-k-ipo-v-2027-godu-no-otstaet-ot-plana-korporativnyx-prodaz-na-42.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753645/media-9af6c200ca4f34a5274d5b41bb12b20e8c1b0d62672b19e99fd7f22193320a16.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T10:31:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a3a5a38c3c24",
+   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+   "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+   "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+   "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-12T10:30:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "30a46b52086c",
+   "title": "Claude Code (не)написал поисковик. Срез [:1] поднял F1 в 2,4 раза",
+   "summary": "Вы спрашиваете у поисковика, что будет, если держать Reset десять секунд. Он выдаёт десять страниц инструкции. На первой написано, что настройки сотрутся.",
+   "link": "https://habr.com/ru/articles/1119212/?utm_campaign=1119212&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119212/31695cae27b3fc1fa7f4fbdd616b3244/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-12T10:23:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "dd85a7a80d3c",
+   "title": "Гейтс: в 2027 году кибератаки будут происходить каждую неделю",
+   "summary": "Основатель Microsoft Билл Гейтс прогнозирует , что в 2027 году кибератаки могут стать еженедельным явлением, поскольку хакеры начинают активно использовать всё более совершенные модели искусственного интеллекта.",
+   "link": "https://habr.com/ru/articles/1119206/?utm_campaign=1119206&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c3/fe/67/c3fe6719a9fe76f3d49717874798b90c.JPG",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-12T10:17:42+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3a0d175dff28",
+   "title": "«Наше время на исходе» — президент Microsoft предупредил о риске катастрофы из-за ИИ в ближайшие 60 дней",
+   "summary": "Искусственный интеллект развивается быстрее, чем средства контроля над ним, предупредил президент Microsoft Брэд Смит (Brad Smith).",
+   "link": "https://3dnews.ru/1152549",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152549/ai_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T10:16:00+00:00",
+   "category": "other"
+  },
   {
    "id": "fc6f427bd74d",
    "title": "Как дешевле оплачивать ChatGPT, Antigravity и Claude",
@@ -4363,149 +4506,6 @@
    "source": "3DNews",
    "lang": "ru",
    "date": "2026-12-09T07:47:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7743cf8a5dc6",
-   "title": "[Перевод] Создаём нейроны LLM вручную",
-   "summary": "Знаете ли вы, что с помощью простой механистической интерпретируемости можно вручную добавлять нейроны в трансформер? Это правда! Я покажу вам, как создать три таких нейрона: 1.",
-   "link": "https://habr.com/ru/articles/1115994/?utm_campaign=1115994&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ba/1a/d8/ba1ad8c9f47cb5d3598706c2a4a483ce.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T07:44:34+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9b5eb23f3d41",
-   "title": "SpaceX уже зарабатывает больше $50 на каждый ватт вычислительных мощностей. Спрос на ИИ-инфраструктуру не замедляется",
-   "summary": "«Кажется, все в отрасли стучатся к нам в дверь. Мы не видим никакого замедления потребности и спроса.",
-   "link": "https://www.ixbt.com/news/2026/12/09/spacex-uze-zarabatyvaet-bolse-50-na-kazdyi-vatt-vycislitelnyx-moshhnostei-spros-na-ii-infrastrukturu-ne-zamedliaetsia.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752295/media-4bc0d5bbc083393eea0bb0b39712c54e2e0b80da8805c0ddde941cecd81b3650.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T07:34:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "9edb01a965a0",
-   "title": "На бомж-пакетах Tesla V100 в высшую лигу: IBM AC922. Работяги",
-   "summary": "Серия четвёртая, та, в которой я выбираю работягу. Коротко: в работяги я беру Qwen4-35B-A3B. На моих задачах она по качеству не хуже Flash-Next, а отвечает в разы быстрее.",
-   "link": "https://habr.com/ru/articles/1117782/?utm_campaign=1117782&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/95/9d/c1/959dc18954d9687916202155a0f2601c.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:33:48+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f396600a9d0a",
-   "title": "Apple может создать App Store для ИИ‑агентов",
-   "summary": "Как сообщает Марк Гурман из Bloomberg, в Apple обсуждалась возможность создания App Store для ИИ‑агентов.",
-   "link": "https://habr.com/ru/articles/1117784/?utm_campaign=1117784&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ae/62/5d/ae625db04772d8ba2f349533d4265f8d.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:27:25+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "6f544025a814",
-   "title": "Корпоративный ИИ и база знаний: как подготовиться к внедрению ассистента",
-   "summary": "Если компания не использует ИИ централизованно, сотрудники делают это сами: готовят коммерческие предложения, собирают презентации, ищут ответы на вопросы о продукте.",
-   "link": "https://habr.com/ru/companies/teamly/articles/1117336/?utm_campaign=1117336&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/02/76/f2/0276f2ca6c73a613abe4141b75c465c6.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:21:25+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "8126af1bab7d",
-   "title": "CoT, Self-Consistency и ToT: разбираем 3 основных подхода к reasoning в LLM-моделях",
-   "summary": "Кратко и понятно разбираем что такое Reasoning, и три его основных подхода: CoT, Self-Consistency, ToT.",
-   "link": "https://habr.com/ru/articles/1117778/?utm_campaign=1117778&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b4/ef/cb/b4efcbb26422885e12451fd4c58a6998.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T07:12:22+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b9c6e000f202",
-   "title": "Я хочу быть с тобой 24 на 7: как ИИ‑агенты захватывают наш разум",
-   "summary": "За последний год ИИ‑агенты повзрослели. Все началось осенью 2025 года, когда Питер Штайнбергер представил OpenClaw — проактивного ИИ‑ассистента. Он запоминает важные факты, выполняет длинные задачи и пишет первый.",
-   "link": "https://habr.com/ru/articles/1117776/?utm_campaign=1117776&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2f/7d/b7/2f7db715cd940de65d6a598aee8d00af.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:11:56+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0b77ad214af3",
-   "title": "Будут ли нужны программисты в будущем? Мой взгляд после двух лет соло‑разработки",
-   "summary": "Если бы я зарабатывал только тем, что превращаю подробное техническое задание в работающую страницу с помощью одного промпта «Сделай мне сайт по ТЗ» (aka вайбкодер), я бы беспокоился о своём будущем.",
-   "link": "https://habr.com/ru/articles/1117768/?utm_campaign=1117768&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9f/f5/00/9ff5005599bd49f9a5fc2a9e79e25dc0.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:04:40+00:00",
-   "category": "other"
-  },
-  {
-   "id": "0c4d67a41ca4",
-   "title": "Доказательство без понимания и покупатель без глаз: шесть ИИ-сюжетов конца 2026 года",
-   "summary": "В новостях об искусственном интеллекте этой осенью меня интересовали прежде всего события за пределами привычных сравнений моделей.",
-   "link": "https://habr.com/ru/companies/lansoft_career/articles/1117552/?utm_campaign=1117552&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/71/c3/22/71c322b7f6f0e04fe440a314da1edd3d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:02:23+00:00",
-   "category": "models"
-  },
-  {
-   "id": "092ce4680b70",
-   "title": "Четыре режима работы с ИИ-агентами: от одиночки на 1,5 млн строк до фабрики Uber",
-   "summary": "Споры про код-ревью для ИИ-агентов часто заходят в тупик, потому что одни ссылаются на опенсорс с сотнями коммитов в день, а другие держат в голове корпоративный биллинг.",
-   "link": "https://habr.com/ru/articles/1116958/?utm_campaign=1116958&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1116958/f2d2a51ec1bb6a65664c577ad69456c7/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:00:22+00:00",
-   "category": "business"
-  },
-  {
-   "id": "f8eb144b83c6",
-   "title": "Как узнать, насколько ваш сайт заметен в ИИ-поиске Яндекса и Google. И что с этим делать",
-   "summary": "Как часто нейросети ссылаются на ваш сайт и сколько трафика это приносит? На примере своего проекта покажу, где посмотреть статистику ИИ-поиска в Яндекс Вебмастере и Google Search Console.",
-   "link": "https://habr.com/ru/articles/1117760/?utm_campaign=1117760&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/09/6d/74/096d7477321c3d073515ef7d950ee643.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T06:58:14+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b50caa1c254b",
-   "title": "Как запустить 70 ГБ LLM на одной GPU в 3–10× быстрее и в 3× дешевле без потери качества (и 130 tok/s на MacBook)",
-   "summary": "Я пытался поднять Qwen/Qwen3.6-35B-A3B в полном BF16 (70 GiB, 40 слоёв по 256 экспертов, на токен активируется 8) на одной A100-40GB. Запустил стоковый vLLM 0.34 с --cpu-offload-gb 42 .",
-   "link": "https://habr.com/ru/articles/1117660/?utm_campaign=1117660&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b6/ee/ab/b6eeab95a4acc6f89e9cd92473a084d7.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T06:54:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "fd1773922c84",
-   "title": "Как современные LLM «деанонимизируют» любой товар по фото и ТТХ: случайный кейс с Хабра",
-   "summary": "Недавно на Хабре вышел мой честный инженерный обзор.",
-   "link": "https://habr.com/ru/articles/1117716/?utm_campaign=1117716&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/03/94/9e/03949e9a8f844297319cbaf9c62b28bb.webp",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T06:30:19+00:00",
    "category": "models"
   }
  ]
