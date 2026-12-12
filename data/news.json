@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:17:51.880606+00:00",
+ "updated": "2026-12-12T17:19:08.244089+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "dde272161abf",
+   "title": "Итоги года у вайбкодеров",
+   "summary": "Сидел я на этой неделе, работал, и тут мне приходит уведомление от яндекс музыки с итогами года.",
+   "link": "https://habr.com/ru/articles/1119282/?utm_campaign=1119282&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/bd/92/31/bd9231a14acc36148e4a25967d074bc9.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T16:44:57+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bc723711473f",
+   "title": "Не Neuralese, не Humanese, не Modelese, а MAIHese",
+   "summary": "ИИ-агенты заговорили на своём языке — neuralese. Учить его или переучивать агентов? Есть третий путь.",
+   "link": "https://habr.com/ru/articles/1119266/?utm_campaign=1119266&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a5/1e/df/a51edf2218ce223694b6ae9740170090.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T16:42:46+00:00",
+   "category": "models"
+  },
+  {
+   "id": "fee93c9d6c40",
+   "title": "Что делать, когда AI делает возможным всё",
+   "summary": "Что остаётся человеку, когда AI способен не только исполнять поручения, но и предлагать цели, оценивать варианты и находить лучшие решения?",
+   "link": "https://habr.com/ru/articles/1119262/?utm_campaign=1119262&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c3/47/4c/c3474c5488861ed6967652499bf3818d.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T15:46:57+00:00",
+   "category": "other"
+  },
+  {
+   "id": "1d54adb0fb68",
+   "title": "Разработчик наорал на Claude, а нейросеть затаила на него обиду и внесла в CLAUDE.md соответствующую запись",
+   "summary": "Разработчик рассказал , что извинился перед Claude Code после того, как накричал на нейросеть.",
+   "link": "https://habr.com/ru/articles/1119264/?utm_campaign=1119264&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3e/84/49/3e8449e458a6a5d7fce72e9a0fac2d31.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T15:42:56+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2f3a0e879d27",
+   "title": "Исследователь попросил ИИ проверить, не шпионят ли мониторы за людьми, и случайно взломал защиту HDMI от копирования",
+   "summary": "Исследователь в области информационной безопасности Сюйшэн Ли (Xusheng Li) с помощью ChatGPT случайно обнаружил в общедоступных прошивках мониторов закрытые ключи системы защиты цифрового контента HDCP 2.x.",
+   "link": "https://3dnews.ru/1152559",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152559/rog.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T15:37:00+00:00",
+   "category": "policy"
+  },
   {
    "id": "dfe1ce7368de",
    "title": "Qwen4 вставляет иероглифы в русский текст. Нашёл причину и убрал одним параметром",
@@ -4451,61 +4506,6 @@
    "source": "3DNews",
    "lang": "ru",
    "date": "2026-12-09T09:49:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "bd44c6f39b90",
-   "title": "Почему 100% на синтетике не пускают LLM-классификатор в релиз",
-   "summary": "Когда языковая модель раскладывает входящий поток B2B-закупок по трем статусам – go , maybe и reject – ошибки в разные стороны стоят совсем по-разному.",
-   "link": "https://habr.com/ru/articles/1117880/?utm_campaign=1117880&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117880/55fd1254278c202554b7ca408a42fd5d/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T09:36:05+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1db8fd87516c",
-   "title": "Anthropic проговорилась о создании собственных роботов",
-   "summary": "Anthropic собственными силами занимается созданием роботов — компания разместила соответствующую вакансию, но оперативно удалила её, когда журналисты попытались получить комментарии по данному вопросу.",
-   "link": "https://3dnews.ru/1152383",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152383/robot.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T09:12:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "0679cb97ad6b",
-   "title": "Claude за пять часов нашёл кандидата в карликовые планеты Солнечной системы — она годами скрывалась в архивах NASA",
-   "summary": "После нескольких месяцев совершённых искусственным интеллектом серьёзных прорывов в математике модель Anthropic Claude использовали для того, чтобы открыть объект, который претендует на статус карликовой планеты.",
-   "link": "https://3dnews.ru/1152382",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152382/sm.dwarf.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T09:10:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "18ae09475743",
-   "title": "«Ростелеком» и ФРИИ оценили трансформацию рынка музыки и чтения в России",
-   "summary": "«Ростелеком» и «Акселератор ФРИИ» представили исследование «Трансформация пользовательского опыта в музыке и чтении».",
-   "link": "https://habr.com/ru/articles/1117842/?utm_campaign=1117842&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/55/72/5b/55725b7496cbf8b00be5cd5327cb5950.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T09:03:10+00:00",
-   "category": "research"
-  },
-  {
-   "id": "aedc66657f8f",
-   "title": "RAG нашёл упавший сервис, но не смог найти ответственного",
-   "summary": "Я спросил у модели, кто руководит командой, чей сервис упал в инциденте INC-417 . Из отчёта об аварии модель узнала, что упал price-cache .",
-   "link": "https://habr.com/ru/companies/ruvds/articles/1116682/?utm_campaign=1116682&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/11/e7/88/11e7881148b1b3617e7b16165fc71ecb.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T09:01:33+00:00",
    "category": "models"
   }
  ]
