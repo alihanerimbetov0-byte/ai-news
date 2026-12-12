@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:19:49.440686+00:00",
+ "updated": "2026-12-12T13:32:35.817381+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,138 @@
   }
  ],
  "items": [
+  {
+   "id": "1d9d79aa011a",
+   "title": "ИИ-агент помог взломать шифрование HDMI, перехватить и записать видео 4K Netflix: Samsung, LG, Asus, MSI и другие оставили ключи от защиты HDMI прямо в прошивках",
+   "summary": "Защита HDMI дала трещину Исследователь Сюйшэн Ли обнаружил секретные ключи системы HDCP 2.x в прошивках мониторов 12 производителей. Эта технология защищает видео, передаваемое по HDMI, от копирования и перехвата.",
+   "link": "https://www.ixbt.com/news/2026/12/12/ii-agent-pomog-vzlomat-sifrovanie-hdmi-perexvatit-i-zapisat-video-4k-netflix-samsung-lg-asus-msi-i-drugie-ostavili-kliuci-ot-zashhity-hdmi-priamo-v-prosivkax.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753693/media-c98a6ef7f063ee2388f7008be56aa7fa542d5a797cb7a9f2bc1d4fa10a88ff7e.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T13:20:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "49fd4c277b25",
+   "title": "Учёные сделали шаг к созданию «мыслящей материи» — механическая решётка научилась распознавать образы",
+   "summary": "Учёные Мичиганского университета построили аналоговую нейросеть, которая обрабатывает информацию при помощи упругих волн.",
+   "link": "https://3dnews.ru/1152555",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152555/grid_1.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T13:09:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "438868b7a10a",
+   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+   "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-12T13:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "d156182ba833",
+   "title": "OpenAI зарегистрировала первую дочернюю компанию в материковом Китае",
+   "summary": "Регистрация и профиль деятельности указывают на аппаратное и логистическое направление OpenAI учредила в Шанхае свою первую дочернюю компанию в материковом Китае.",
+   "link": "https://www.ixbt.com/news/2026/12/12/openai-zaregistrirovala-pervuiu-docerniuiu-kompaniiu-v-materikovom-kitae.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753688/media-67cb186a0dd13ccac09b8706c648ab85028041dfc3ec45e53ad1b63c5c72d7b9.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T12:52:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b7e70d7d74e5",
+   "title": "«Мы уже собрали приложение с ИИ – осталось выложить». Что проверить до прода",
+   "summary": "Работающее демо легко принять за готовый продукт. Но до прода еще остаются права доступа, секреты, почта, бэкапы и фоновые задачи. В статье разбираем, что можно оставить, что укрепить, а что безопаснее заменить.",
+   "link": "https://habr.com/ru/companies/amiga_ru/articles/1119238/?utm_campaign=1119238&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b8/60/a2/b860a2b058b36187cb0de47208493662.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T12:42:57+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "e00583a93afd",
+   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D.",
+   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-12T12:41:15+00:00",
+   "category": "models"
+  },
+  {
+   "id": "27f25fe23572",
+   "title": "Жесткие диски на 60 ТБ и больше: как ИИ помогает преодолеть ограничения магнитной записи",
+   "summary": "Когда места для новых пластин в корпусе жесткого диска уже не остается, единственный способ нарастить объем — выжать максимум из каждой пластины за счет более плотной записи.",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1118294/?utm_campaign=1118294&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3e/63/c2/3e63c272c49794125b53cc05578a90c9.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-12T12:33:51+00:00",
+   "category": "other"
+  },
+  {
+   "id": "59d26c23f946",
+   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+   "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv.",
+   "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-12T12:20:45+00:00",
+   "category": "research"
+  },
+  {
+   "id": "c4d283eb6713",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-12T12:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bda16c3aff36",
+   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+   "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit.",
+   "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-12T11:58:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ebe4be27b363",
+   "title": "Помощник, который знает вас, но не отдаёт это знание: строим ИИ-профиль прямо на телефоне",
+   "summary": "Сегодня — о том, где должна храниться память личного ИИ-помощника.",
+   "link": "https://habr.com/ru/articles/1119232/?utm_campaign=1119232&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119232/9d05aae3f989255b6db0eeb2e91d54ae/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-12T11:52:53+00:00",
+   "category": "other"
+  },
+  {
+   "id": "57fd8a3e829c",
+   "title": "Библиотека для “Small Basic”",
+   "summary": "В прошлом месяце я просто выпустил очередное обновление своего компьютерного сайта, написал об этом в блог и на этом все вроде бы закончилось.",
+   "link": "https://habr.com/ru/articles/1119230/?utm_campaign=1119230&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119230/fcb9ca2cc0da4196ea4f5a0992ad2125/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T11:34:30+00:00",
+   "category": "policy"
+  },
   {
    "id": "b919d9ce87fa",
    "title": "Инстанциация. Как AI порождает экономику воображения",
@@ -4375,138 +4507,6 @@
    "lang": "en",
    "date": "2026-12-09T09:00:00+00:00",
    "category": "research"
-  },
-  {
-   "id": "4886fb2b57bb",
-   "title": "Первая открытая TTS-модель на архитектуре NCM: перенос подхода Стэнфорда в синтез русской речи",
-   "summary": "Недавно лаборатория Stanford Hazy Research представила архитектуру Next-Concept Modeling — метод быстрой параллельной генерации текста от грубых концептов к мелким деталям через многомасштабный Residual VQ-VAE.",
-   "link": "https://habr.com/ru/articles/1117840/?utm_campaign=1117840&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f3/27/6f/f3276f88ee0dbb61c5a47173c47e37a5.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T08:57:31+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c37ee994d8eb",
-   "title": "ЦРУ делится секретными разведданными с OpenAI, Google и другими ИИ-гигантами — ради победы над Китаем",
-   "summary": "ЦРУ начало передавать секретную разведывательную информацию ведущим американским компаниям в сфере ИИ, чтобы помочь США удержать лидерство перед Китаем в ИИ-индустрии, которая играет всё более важную роль в обеспечении…",
-   "link": "https://3dnews.ru/1152381",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152381/steve-a-johnson-ZPOoDQc8yMw-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T08:45:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f318ef7e98dd",
-   "title": "Как один SELECT от языковой модели съел 3,1 ГБ в режиме только для чтения",
-   "summary": "У аналитика в отделе продаж есть база, а SQL он не пишет. За каждой цифрой он идёт к разработчику и ждёт. Выгрузку в ChatGPT отправить нельзя, потому что в ней клиенты и деньги. Под такую задачу я и сделал Askbase.",
-   "link": "https://habr.com/ru/articles/1117832/?utm_campaign=1117832&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2c/57/d7/2c57d7d1a921c66949a78234166f1cda.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T08:41:52+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ce2a7cb3e292",
-   "title": "Кто реально читает ваш сайт: разбор 70 000+ запросов AI-ботов на шести проектах",
-   "summary": "Всё началось с обычной аналитики.",
-   "link": "https://habr.com/ru/articles/1117830/?utm_campaign=1117830&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f2/02/76/f2027647bc43d698ed5b8ba2bd26a489.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T08:36:34+00:00",
-   "category": "other"
-  },
-  {
-   "id": "efc52fb89232",
-   "title": "Как нейросеть режет лук. Токенизация и эмбеддинги на кухне",
-   "summary": "«Я нарезал лук». «Я натянул лук». В первом случае я готовлю ужин. Во втором на кухне, видимо, стало скучно. Разницу мы замечаем сразу.",
-   "link": "https://habr.com/ru/articles/1117822/?utm_campaign=1117822&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117822/4e917602f9477980f15fbab25310cbce/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T08:27:43+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b4c01cbfc764",
-   "title": "Гипотеза Римана доказана с помощью ИИ: что именно доказано и почему это ещё не конец истории",
-   "summary": "Авторы: ИИ Claude Opus 5.5 (Anthropic) и команда ШАДХелпера. 20 ноября 2026 года математик Левент Альпёге опубликовал доказательство гипотезы Римана, полученное вместе с моделью Claude.",
-   "link": "https://habr.com/ru/articles/1115120/?utm_campaign=1115120&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1115120/32f311e74c1cdb4bb3c30f29565e0d6f/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T08:22:31+00:00",
-   "category": "models"
-  },
-  {
-   "id": "138464443b42",
-   "title": "Безупречная логика и 1+1 = 3: проверяем, как крошечный трансформер учит правила вывода",
-   "summary": "Представим на секунду, что большая нейросеть правильно решила какую-то задачу. Она применила логику или просто видела такой же пример во время обучения?",
-   "link": "https://habr.com/ru/companies/selectel/articles/1114742/?utm_campaign=1114742&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/65/5b/4d/655b4d4e66c588a38017398f8fa56f80.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T08:00:28+00:00",
-   "category": "other"
-  },
-  {
-   "id": "da48eb6e2fab",
-   "title": "Claude помог найти объект за Нептуном. Как проверили сигнал",
-   "summary": "Claude помог выделить кандидата в карликовые планеты в архиве TESS. После перебора до 25 тысяч траекторий на участок одно яркое пятно легко принять за шум.",
-   "link": "https://habr.com/ru/articles/1117802/?utm_campaign=1117802&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117802/01cb3ad4b51189c7429f59db8860dda0/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:56:11+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6dfb5c652101",
-   "title": "Тело для ИИ: как вынести статус агента с монитора на стол",
-   "summary": "Как обычно, дал задачу ИИ-агенту и переключился на другие дела. Минут через двадцать вернулся в окно программы, а там висит запрос на доступ к папке.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1115152/?utm_campaign=1115152&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/57/97/7b/57977bb5531e62a0c1c1d413aed9346c.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:53:58+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "128d76465aab",
-   "title": "Переговорная 2035: когда комната начнёт понимать, что в ней происходит",
-   "summary": "Привет, Хабр! Я Виктор Дмитриев, директор по развитию бизнеса платформы корпоративных коммуникаций DION ИТ-холдинга Т1.",
-   "link": "https://habr.com/ru/companies/T1Holding/articles/1115872/?utm_campaign=1115872&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/83/12/9d/83129d678ba45677efd2b75ad35b175e.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T07:53:10+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b2c572486e05",
-   "title": "Искусственный интеллект и дефицит естественного. Что происходит с UI/UX-дизайном?",
-   "summary": "В 2026 году стать дизайнером можно за вечер, продуктовым менеджером за выходные, а к понедельнику уже запустить собственный стартап.",
-   "link": "https://habr.com/ru/articles/1117792/?utm_campaign=1117792&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b8/61/d8/b861d87ab37cc42cc93d465118168e1d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T07:51:10+00:00",
-   "category": "business"
-  },
-  {
-   "id": "0622010d3fe3",
-   "title": "Microsoft: ИИ-агенты начали общаться на своём непонятном языке и скрываться от людей",
-   "summary": "Microsoft призвала ввести регулирование лабораторий искусственного интеллекта, работающих над наиболее опасными моделями. «Вопрос безопасности больше ждать не может.",
-   "link": "https://3dnews.ru/1152377",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152377/ai-chip.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T07:47:00+00:00",
-   "category": "models"
   }
  ]
 }
