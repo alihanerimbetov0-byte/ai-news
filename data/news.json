@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:40:52.021106+00:00",
+ "updated": "2026-12-12T05:44:36.630372+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "source": "Хабр · ML",
