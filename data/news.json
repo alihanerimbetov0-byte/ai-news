@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:27:43.754554+00:00",
+ "updated": "2026-12-12T21:20:24.266673+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -109,6 +109,72 @@
  ],
  "items": [
   {
+   "id": "9c47c3b7e56b",
+   "title": "GPT-6.3 Astra за 12 часов создала футуристическую игру в духе Cyberpunk 2077",
+   "summary": "Демо-версия базируется на движке Unreal Engine 5 Новая нейросеть GPT-6.3 Astra показала класс в разработке видеоигр.",
+   "link": "https://www.ixbt.com/news/2026/12/12/gpt-63-astra-za-12-casov-sozdala-futuristiceskuiu-igru-v-duxe-cyberpunk-2077.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753779/media-e7f26187310e36a5f9d9fc9a1afb913b2d0ddd3f123100455b28acb02012a0b8.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T20:55:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1092c7a737a3",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-12T20:50:56+00:00",
+   "category": "business"
+  },
+  {
+   "id": "8c9a9bb964ba",
+   "title": "В SK Group считают, что дефицит памяти дополнительно подстегнут ИИ-агенты и человекоподобные роботы",
+   "summary": "Председатель SK Group Чхве Тхэ Вон (Chey Tae-won) не разделяет опасений по поводу того, что вызванный развитием искусственного интеллекта бум на рынке памяти может вскоре закончиться.",
+   "link": "https://3dnews.ru/1152564",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152564/4646.jpeg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T20:36:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "43a15d3f08d1",
+   "title": "Нейросеть оживила смартфон HTC, который не работал 11 лет",
+   "summary": "Ирония судьбы в том, что HTC One M8 перестал работать после официального обновления Владелец 12-летнего смартфона HTC One M8 смог восстановить работоспособность устройства, лежавшего без дела с 2015 года.",
+   "link": "https://www.ixbt.com/news/2026/12/12/neiroset-ozivila-smartfon-htc-kotoryi-ne-rabotal-11-let.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753772/media-7f88bbd35531ed474e1c4cad8d006f7011dff92af604a102387d9bbc5240eb22.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T20:11:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "f85e9602029e",
+   "title": "Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM-агенте и локальном CPU-only TTS",
+   "summary": "В статье приведен опыт изучения технической литературы через переработку в персональные аудиоуроки, сложность и содержание которых подстраиваются под уровень и потребности слушателя от урока к уроку.",
+   "link": "https://habr.com/ru/articles/1119336/?utm_campaign=1119336&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f4/a7/6f/f4a76f1088cb045accf213df85fa995d.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T20:09:15+00:00",
+   "category": "models"
+  },
+  {
+   "id": "41ee45211088",
+   "title": "Глава Anthropic назвал объединение ИИ-компаний одним из вариантов контроля над развитием технологии",
+   "summary": "Дарио Амодеи допустил создание единой структуры для ведущих разработчиков ИИ в рамках государственного надзора за отраслью, но усомнился, что такая модель будет полезна рынку и потребителям Глава Anthropic Дарио Амодеи…",
+   "link": "https://www.ixbt.com/news/2026/12/12/glava-anthropic-nazval-obieedinenie-ii-kompanii-odnim-iz-variantov-kontrolia-nad-razvitiem-texnologii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753766/media-7939264253234abcad4bb65725a9f6fb2ea117d3e733f0922e5a8eb08e9fff26.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T19:51:00+00:00",
+   "category": "models"
+  },
+  {
    "id": "f857b0e9826c",
    "title": "«Пусть лошадь думает, у ней башка большая» — пока весь мир советуется с ИИ, глава Anthropic советуется с лошадью",
    "summary": "Генеральный директор Anthropic Дарио Амодеи (Dario Amodei) признался, что обсуждает важные решения со своей лошадью по кличке Калипсо.",
@@ -118,6 +184,17 @@
    "lang": "ru",
    "date": "2026-12-12T19:16:00+00:00",
    "category": "other"
+  },
+  {
+   "id": "1221b6ac4231",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-12T19:13:02+00:00",
+   "category": "research"
   },
   {
    "id": "93c57acb8064",
@@ -162,6 +239,17 @@
    "lang": "en",
    "date": "2026-12-12T17:27:55+00:00",
    "category": "business"
+  },
+  {
+   "id": "be3cd8a1227f",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-12T17:24:57+00:00",
+   "category": "hardware"
   },
   {
    "id": "b2d30294be70",
@@ -4418,94 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-09T11:08:57+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8e0420c6af08",
-   "title": "Квантовая атака Google на блокчейн заняла 21 секунду",
-   "summary": "Исследователи из Google Quantum AI совместно с коллегой из Королевского технологического института Швеции Мартином Экерей представили метод, который ускоряет взлом современной криптографии до 21 секунды.",
-   "link": "https://habr.com/ru/articles/1117938/?utm_campaign=1117938&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9c/a7/d2/9ca7d208046b2f0f483076e892c7e9af.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T11:07:23+00:00",
-   "category": "research"
-  },
-  {
-   "id": "96eb927b1d1c",
-   "title": "Соучастие в собственном вытеснении",
-   "summary": "Не буду лукавить - большую часть работы я сразу передаю нейронкам и выигрываю от этого. ИИ может разобрать длинный отчёт, сопоставить две версии документа, найти слабое место в аргументации.",
-   "link": "https://habr.com/ru/articles/1117934/?utm_campaign=1117934&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b6/dc/fe/b6dcfe5bde416dcd7f57b00c085abbf3.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T10:58:51+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a09da7d58e6f",
-   "title": "Автоматизация работает, а бизнес теряет деньги. Как вы решаете эту проблему?",
-   "summary": "Автоматизация работает, ошибок в логах нет, ИИ-агент успешно выполняет запросы. Но получает ли бизнес тот результат, ради которого всё это внедрялось?",
-   "link": "https://habr.com/ru/articles/1117928/?utm_campaign=1117928&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117928/b54acd290d4bcf0d8428ed0afa2726c1/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T10:49:31+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "c81b0af15cb1",
-   "title": "Разработчики ИИ всё чаще запрещают другим сравнивать свои модели с конкурентами — и это угрожает развитию отрасли",
-   "summary": "Исследователи обнаружили рост числа поставщиков ПО, которые устанавливают собственные условия использования и запрещают сравнительное тестирование своих продуктов.",
-   "link": "https://3dnews.ru/1152390",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152390/contract.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T10:44:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e2a289a02b24",
-   "title": "Nintendo разработала собственный ИИ-апскейлер NDSR, и уже встроила его в десяток игр",
-   "summary": "Nintendo разработала собственную технологию масштабирования изображения на алгоритмах искусственного интеллекта.",
-   "link": "https://3dnews.ru/1152389",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152389/nintendo_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T10:40:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "f6778651f50d",
-   "title": "Главные изменения WordPress 7.2: новые API редактора, тема Ipsum и поддержка ИИ-агентов",
-   "summary": "8 декабря 2026 года команда разработки WordPress выпустила финальную версию 7.2, получившую кодовое имя «Vince» в честь американского джазового пианиста и композитора Винса Гуаральди.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1117916/?utm_campaign=1117916&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8e/83/7b/8e837b7850875e5fe2b5f28843c6a678.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T10:30:28+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "dbd081e95b34",
-   "title": "Гибрид кода и агента в проде: зачем мы запретили LLM отвечать текстом и стираем ей память после 6 часов тишины",
-   "summary": "Обычный софт ломается о человеческий контекст, а чистых LLM-агентов пользователи уговорят обойти любые правила за пару сообщений.",
-   "link": "https://habr.com/ru/articles/1117876/?utm_campaign=1117876&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6f/8f/d5/6f8fd5420fa7a7133bc472dadce964c2.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T10:22:12+00:00",
-   "category": "models"
-  },
-  {
-   "id": "48634a913827",
-   "title": "Anthropic запретила использовать Claude для разработки методов взлома криптографии",
-   "summary": "Anthropic приняла решение запретить пользователям задействовать модель Claude для исследования уязвимостей в широко распространённых стандартах шифрования.",
-   "link": "https://habr.com/ru/articles/1117898/?utm_campaign=1117898&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6b/8f/df/6b8fdf512a6a6b8588f9ea883c5eb8c1.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T10:17:26+00:00",
    "category": "models"
   }
  ]
