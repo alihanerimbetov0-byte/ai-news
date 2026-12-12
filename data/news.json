@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:19:08.244089+00:00",
+ "updated": "2026-12-12T19:27:43.754554+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "f857b0e9826c",
+   "title": "«Пусть лошадь думает, у ней башка большая» — пока весь мир советуется с ИИ, глава Anthropic советуется с лошадью",
+   "summary": "Генеральный директор Anthropic Дарио Амодеи (Dario Amodei) признался, что обсуждает важные решения со своей лошадью по кличке Калипсо.",
+   "link": "https://3dnews.ru/1152561",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152561/1500x500.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-12T19:16:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "93c57acb8064",
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts.",
+   "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-12T18:41:18+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c716b8658c21",
+   "title": "Технологическая сингулярность. День двадцать второй: как у математики забилось сердце",
+   "summary": "20 ноября опубликовали формальное доказательство гипотезы Римана, полученное вместе с Claude и проверенное в Lean.",
+   "link": "https://habr.com/ru/articles/1119304/?utm_campaign=1119304&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cb/e3/4a/cbe34ad499d262e8f4a70cc0909cfab5.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T18:28:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2f46df91b6db",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-12T18:00:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "77edadc1211c",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-12T17:27:55+00:00",
+   "category": "business"
+  },
+  {
+   "id": "b2d30294be70",
+   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+   "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks.",
+   "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-12T17:18:55+00:00",
+   "category": "models"
+  },
   {
    "id": "dde272161abf",
    "title": "Итоги года у вайбкодеров",
@@ -4440,72 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-09T10:17:26+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a0e03fb86b55",
-   "title": "Итоги 2026 года. Поздравлять как будто не с чем",
-   "summary": "Мы построили технологии, которые уронили себестоимость производства чего угодно — кода, лекарств, текстов, видео — почти до нуля.",
-   "link": "https://habr.com/ru/articles/1117912/?utm_campaign=1117912&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1a/56/de/1a56de13979bc6c99e1402e714e8d158.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T10:08:14+00:00",
-   "category": "other"
-  },
-  {
-   "id": "03f0352e843f",
-   "title": "Security AI Talks: 18 декабря обсудим LLM в AppSec",
-   "summary": "18 декабря на Security AI Talks поговорим, как LLM помогают находить и исправлять уязвимости, и поделимся своим опытом. Прийти можно лично или подключиться онлайн.",
-   "link": "https://habr.com/ru/companies/avito/articles/1117460/?utm_campaign=1117460&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d5/f0/ba/d5f0ba7348dacd41114359ce77fd1bfa.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T10:00:55+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3696f7d5bc76",
-   "title": "Сортировка пузырьком как морфогенез: 26 000 прогонов по статье М. Левина и вопрос 4×100",
-   "summary": "Попался очень интересный эксперимент Майкла Левина, профессора биологии из Университета Тафтса, про «умную» сортировку пузырьком.",
-   "link": "https://habr.com/ru/articles/1117904/?utm_campaign=1117904&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c8/df/7e/c8df7e342215451b0773e723abcecaa9.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T09:58:06+00:00",
-   "category": "other"
-  },
-  {
-   "id": "bc98f0f57858",
-   "title": "Как использовать AI, когда готовите тему для доклад",
-   "summary": "Привет, Хабр! Меня зовут Катя Ярадайкина, я работаю Developer Relations в Garage Eight: помогаю командам собирать программы митапов, готовить сотрудников как спикеров и находить темы для работы с аудиторией.",
-   "link": "https://habr.com/ru/companies/garage8/articles/1117896/?utm_campaign=1117896&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/41/55/33/415533d2ab19fe4eab76591a1ba1cf3b.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T09:51:44+00:00",
-   "category": "other"
-  },
-  {
-   "id": "899cafaec49b",
-   "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-   "summary": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes.",
-   "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-09T09:49:28+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "1645c2239160",
-   "title": "Создатели Pokémon Go научили ИИ строить 3D-карты реального мира за минуты — достаточно пройтись с камерой",
-   "summary": "Компания Niantic Spatial («дочка» создателя Pokémon Go) представила ИИ-модель Vega, которая превращает фотографии, видеозаписи с дронов и данные сенсоров в точную 3D-карту окружающего пространства с возможностью её…",
-   "link": "https://3dnews.ru/1152387",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152387/vega_neural-map.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T09:49:00+00:00",
    "category": "models"
   }
  ]
