@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:52:45.460931+00:00",
+ "updated": "2026-12-12T03:40:52.021106+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "3972ef1711eb",
+   "title": "ИИ, который работает сутками: OpenAI представила флагманскую модель GPT-6.3 Astra — она обходит Gemini и Claude в тестах и обходится дешевле",
+   "summary": "GPT-6.3 Astra может видеть и слышать OpenAI представила новую флагманскую модель искусственного интеллекта GPT-6.3 Astra.",
+   "link": "https://www.ixbt.com/news/2026/12/12/ii-kotoryi-rabotaet-sutkami-openai-predstavila-flagmanskuiu-model-gpt-63-astra-ona-obxodit-gemini-i-claude-v-testax-i-obxoditsia-desevle.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753456/media-c749ef2a1ecefd42479d0270efd1c09ef6ea0f9e6324c8fb1e4b1d2f6a0ffb6f.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T02:50:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "fb07707493f1",
+   "title": "Ваш ИИ-агент мощный, как T-Rex. Но без retrieval он даже не осознаёт, что уже вымер",
+   "summary": "Вот и дошли ваши руки до личного ИИ-агента. Вы долго выбирали себе вендора, потом ещё дольше обдумывали, зачем он вам нужен и куда бы его прикрутить.",
+   "link": "https://habr.com/ru/articles/1119058/?utm_campaign=1119058&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119058/453026a4ed0f824fd68fab31bd2112b0/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T02:26:05+00:00",
+   "category": "tools"
+  },
   {
    "id": "cc07113791c6",
    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -4485,28 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-08T21:00:00+00:00",
    "category": "research"
-  },
-  {
-   "id": "af51677e1dae",
-   "title": "Новая статья: Диффузионный ИИ продолжает и выигрывает (кое-где)",
-   "summary": "Авторегрессионные модели чудо как хороши практически для любых задач — за исключением разве что тех, при решении которых всё-таки разумнее опираться на диффузию",
-   "link": "https://3dnews.ru/1151949",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/11/30/1151949/sm.diff-01.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-08T21:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2135fd367292",
-   "title": "Промпты с точки зрения математики",
-   "summary": "Как теория вероятностей, теория информации, теория вычислений и оптимизация объясняют работу промптов в больших языковых моделях.",
-   "link": "https://habr.com/ru/articles/1117688/?utm_campaign=1117688&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1117688/5d6508144fbdf2998a78174d696aa24c/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-08T20:49:08+00:00",
-   "category": "models"
   }
  ]
 }
