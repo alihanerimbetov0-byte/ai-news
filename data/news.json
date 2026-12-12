@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:50:19.483293+00:00",
+ "updated": "2026-12-12T09:37:17.044057+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "fc6f427bd74d",
+   "title": "Как дешевле оплачивать ChatGPT, Antigravity и Claude",
+   "summary": "Что-то давно я шашкой не махал не писал тут ничего. Но внезапно вот захотелось, а причина этому простая: суббота такая замечательная, снежная!",
+   "link": "https://habr.com/ru/articles/1119106/?utm_campaign=1119106&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4c/e0/25/4ce025ff583c8fc8739ab62c56c438d8.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T09:31:26+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7a4e21d006f8",
+   "title": "Можно ли доверить ИИ свои инвестиции: как работает MCP «Финама»",
+   "summary": "Совсем недавно мы рассказывали на Хабре, как обновился AI‑скринер «Финама»: подборки инструментов теперь можно собирать прямо в диалоге с ИИ‑ассистентом, а собственные индикаторы, бэктесты и торговые сигналы — создавать…",
+   "link": "https://habr.com/ru/companies/finam_broker/articles/1118252/?utm_campaign=1118252&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/85/9c/37/859c37bde3ba18a23e552aae4140cce8.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T09:25:38+00:00",
+   "category": "business"
+  },
+  {
+   "id": "a3378fcf3d57",
+   "title": "Как монтажник без строчки кода навэйбкодил себе калькулятор радиаторов, которого ни у кого нет за выходные",
+   "summary": "Неделю назад я не мог сам поменять строку в прайсе на своём сайте — звонил вебмастеру и ждал очереди.",
+   "link": "https://habr.com/ru/articles/1119156/?utm_campaign=1119156&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2e/72/a1/2e72a10d79965cc903cc4610c197edbf.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T09:12:36+00:00",
+   "category": "other"
+  },
+  {
+   "id": "23855b96df0a",
+   "title": "ИИ взломал шифрование? Всё не так, как пишут",
+   "summary": "В начале декабря лента решила, что ИИ взломал шифрование. Потом туда насыпало АНБ, OpenAI, Chrome, какие-то кривые и дату 15 марта.",
+   "link": "https://habr.com/ru/articles/1119048/?utm_campaign=1119048&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/81/bf/84/81bf849b3e25d7dedd6b1ad4813250cb.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T09:01:35+00:00",
+   "category": "other"
+  },
+  {
+   "id": "51c103dc5430",
+   "title": "Google начала продажи умных очков с Gemini, которые работают даже с iPhone",
+   "summary": "Они стоят от 395 долларов Google начала продажи умных очков Intelligent Eyewear, созданных совместно с Samsung. Новинка работает с ИИ-ассистентом Gemini и поддерживает не только Android-смартфоны, но и iPhone.",
+   "link": "https://www.ixbt.com/news/2026/12/12/google-nacala-prodazi-umnyx-ockov-s-gemini-kotorye-rabotaiut-daze-s-iphone.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753600/media-f15786bbdb3d82e5346700d75d560eab1c5dc3a9ea85470da789cfaf586bfc65.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T08:43:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "04f3f3138a13",
+   "title": "Перенёс харнес на 14 агентов с Claude Code на Codex и Antigravity: что сломалось и почему одна система не переносится",
+   "summary": "В обсуждениях последних недель один и тот же вопрос: на что переходить с Claude Code после блокировки аккаунта или упирания в лимиты.",
+   "link": "https://habr.com/ru/articles/1119188/?utm_campaign=1119188&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/01/b0/9c/01b09c7b252a875408bd351330984115.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T08:42:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3f17f244f38d",
+   "title": "[Перевод] ИИ‑агенты под капотом — визуальный гайд по инструментам, памяти и контексту",
+   "summary": "Разбираем Pi, OpenCode, Hermes и OpenClaw. Агентские харнесы устроены совсем по-разному. У Pi, OpenCode, Hermes и OpenClaw разная философия и разный набор возможностей.",
+   "link": "https://habr.com/ru/articles/1119184/?utm_campaign=1119184&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2c/03/67/2c036772f540fa32b6b135bde43dc6d2.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T08:33:20+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "2cc5f8fca6d5",
+   "title": "GPT-6.3 Astra помогла найти кандидата на роль затонувшего в 1917 году парохода SS Vedamore",
+   "summary": "Пользователь GPT-6.3 Astra в Codex сопоставил показания капитана SS Vedamore с каталогом затонувших судов у берегов Ирландии. На работу с моделью, по словам автора проекта, ушло около 2,5 часа.",
+   "link": "https://habr.com/ru/articles/1119182/?utm_campaign=1119182&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4b/d1/76/4bd176f3b5dce1221b7d1ba7de5606da.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T08:32:40+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c8805f48a36b",
+   "title": "Второй агент не читает ваш CLAUDE.md: шесть ошибок, которые ловит ревью кода ИИ-агента",
+   "summary": "Агент заметил, что его код противоречит документации, и поправил документацию. Разбираем шесть типовых ошибок, которые ревью нашло в коде от Codex.",
+   "link": "https://habr.com/ru/articles/1119170/?utm_campaign=1119170&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/bc/34/71/bc34713b066edd3fe6626d30a724ff51.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-12T08:15:30+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f863a1a7a56c",
+   "title": "Новые дата-центры под угрозой: строительство огромного ЦОД в Техасе приостановлено",
+   "summary": "Объект мощностью 400 МВт возводится в городе Темпл В американском штате Техас остановлено строительство крупного центра обработки данных Stampede, предназначенного для задач искусственного интеллекта.",
+   "link": "https://www.ixbt.com/news/2026/12/12/novye-data-centry-pod-ugrozoi-stroitelstvo-ogromnogo-cod-v-texase-priostanovleno.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753583/media-896aa78db2816c16057604fe56fd2f5bc7e1b2acb1b1feb06edfed1e5b56642c.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T07:56:00+00:00",
+   "category": "hardware"
+  },
   {
    "id": "2f9a44a5a9ce",
    "title": "Более 150 криптографов потребовали от OpenAI и Anthropic разрешить им ломать шифрование с помощью ИИ",
@@ -4397,116 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-09T06:30:19+00:00",
    "category": "models"
-  },
-  {
-   "id": "4ee4650d991f",
-   "title": "[Перевод] Qdrant vs Elasticsearch vs Manticore Search: сравнение на одном и том же бенчмарке поиска по векторам на диске",
-   "summary": "Летом 2026 года Elastic и Qdrant в трёх постах в блогах спорили об одном и том же бенчмарке векторного поиска: 21 млн фрагментов Википедии, эмбеддинги e5-base-v2 (768 измерений), полнота recall@100 около 0.96, четыре…",
-   "link": "https://habr.com/ru/articles/1117732/?utm_campaign=1117732&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5a/ed/24/5aed245a99d9d93366f713351b1463d5.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T06:26:28+00:00",
-   "category": "models"
-  },
-  {
-   "id": "39d28274f88f",
-   "title": "78% музыкальных релизов оказались работой нейросетей: итоги года от «Кион Музыки»",
-   "summary": "Полностью сгенерированные композиции исключили из рейтинга Сервис «Кион Музыка» подвел музыкальные итоги 2026 года.",
-   "link": "https://www.ixbt.com/news/2026/12/09/78-muzykalnyx-relizov-okazalis-rabotoi-neirosetei-itogi-goda-ot-kion-muzyki.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752003/media-75a1401017f6795214ecb970e1eafa2b0a7005c2dc3cac88d82553b51a99c617.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T06:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "66b0b2249b2a",
-   "title": "У ИИ-агентов OpenAI ChatGPT Dots появились собственные почтовые ящики",
-   "summary": "Им можно отправлять задания, пересылать документы и подключать к почтовым перепискам Компания OpenAI добавила возможность использовать собственные адреса электронной почты для ИИ-агентов Dots.",
-   "link": "https://www.ixbt.com/news/2026/12/09/u-ii-agentov-openai-chatgpt-dots-poiavilis-sobstvennye-poctovye-iashhiki.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752240/media-0ce19610299605d883299c89add3d7556d79362f694da8b54b9c4b856f0da78b.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T05:54:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "61ab9f9f6d75",
-   "title": "[Перевод] 500к контекста на видеокарте с 16 ГБ: локальный агент от JetBrains",
-   "summary": "Недавно Thinking Machines выпустили новую модель Inkling-2-Mini . Это Mixture-of-Experts на 26,4 млрд параметров, из которых на токен активируется 3,4 млрд.",
-   "link": "https://habr.com/ru/articles/1117628/?utm_campaign=1117628&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/db/fa/4c/dbfa4c9b0a885018a01a71b5562aa707.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T05:46:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1bd2b68103b2",
-   "title": "Теоретические основы вайб-кодинга. Быстро, дешево, хорошо",
-   "summary": "Большие языковые модели с нами уже больше четырёх лет. Агенты (в юзабельном состоянии) — меньше двух лет.",
-   "link": "https://habr.com/ru/articles/1116592/?utm_campaign=1116592&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6d/c9/03/6dc903bd950776d17f0064d07c7d61ff.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T04:37:11+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4cc3a778c10d",
-   "title": "Google прокачала Nano Banana: теперь изображения можно редактировать как в Photoshop",
-   "summary": "Теперь ИИ может разделять изображения на слои, перемещать объекты с восстановлением фона, менять текст и цвета, а также экспортировать результаты в SVG Компания Google представила Nano Banana 3 — новую версию ИИ-модели…",
-   "link": "https://www.ixbt.com/news/2026/12/09/google-prokacala-nano-banana-teper-izobrazeniia-mozno-redaktirovat-kak-v-photoshop.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752186/media-ef52af3649400cdfe17bbdcd227f0e1c5e42e807e8ee03d64dffcdb1957ed25c.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T03:54:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "53d3f7280cde",
-   "title": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
-   "summary": "Учиться на пилота я начал на Cessna 140. Это двухместный самолётик с хвостовым колесом и мотором в 85 лошадиных сил: четыре цилиндра, карбюратор, никакой электроники. Кода ошибки у него не спросишь, приходится слушать.",
-   "link": "https://habr.com/ru/articles/1117710/?utm_campaign=1117710&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c1/e5/74/c1e57483b36055d355989fa89f354a81.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T00:32:23+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "26005cd2c688",
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "summary": "",
-   "link": "https://huggingface.co/blog/recall-eval",
-   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-09T00:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "8f283be08d28",
-   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-   "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T23:54:44+00:00",
-   "category": "other"
-  },
-  {
-   "id": "20245a4e49f5",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
-   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-08T23:06:51+00:00",
-   "category": "policy"
   }
  ]
 }
