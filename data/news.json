@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:32:35.817381+00:00",
+ "updated": "2026-12-12T15:17:51.880606+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "dfe1ce7368de",
+   "title": "Qwen4 вставляет иероглифы в русский текст. Нашёл причину и убрал одним параметром",
+   "summary": "Китайские слова в ответах Qwen4 мы заметили, когда начали тестировать её непосредственно через веб-интерфейс. Никакого поиска, просто общение через API, обычной библиотечкой от OpenAI.",
+   "link": "https://habr.com/ru/articles/1119024/?utm_campaign=1119024&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a3/b7/a8/a3b7a80e31824322b3590278732922fd.jpeg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-12T13:58:57+00:00",
+   "category": "models"
+  },
   {
    "id": "1d9d79aa011a",
    "title": "ИИ-агент помог взломать шифрование HDMI, перехватить и записать видео 4K Netflix: Samsung, LG, Asus, MSI и другие оставили ключи от защиты HDMI прямо в прошивках",
@@ -4496,17 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-09T09:01:33+00:00",
    "category": "models"
-  },
-  {
-   "id": "e76431827bf2",
-   "title": "How much water and electricity does AI use?",
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-09T09:00:00+00:00",
-   "category": "research"
   }
  ]
 }
