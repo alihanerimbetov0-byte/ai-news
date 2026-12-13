@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:56:26.239074+00:00",
+ "updated": "2026-12-13T03:56:51.931104+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "ad5d693e77c0",
+   "title": "Более 200 криптографов выступили против ограничений Anthropic на использование Claude",
+   "summary": "Криптографы требуют от Anthropic и OpenAI вернуть доступ к ИИ-инструментам Более 200 специалистов по криптографии и информационной безопасности подписали открытое письмо с критикой Anthropic.",
+   "link": "https://www.ixbt.com/news/2026/12/13/bolee-200-kriptografov-vystupili-protiv-ogranicenii-anthropic-na-ispolzovanie-claude.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753853/media-89d92dab11e11d50f0a68db3b79a8c31c32ec6596fab0d30ede83b12ac5a5266.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T03:18:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0d7d157067d7",
+   "title": "Volya: агент, который разогнал свой собственный мозг до отказа",
+   "summary": "Пять утра. В одном окне Cursor, в другом моя собственная программа Воля, маленький агент для кода под Windows, главная особенность которого - полная свобода.",
+   "link": "https://habr.com/ru/articles/1119372/?utm_campaign=1119372&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/23/a8/50/23a8502fd7ea2c33cb3ebde5b4258398.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-13T02:11:38+00:00",
+   "category": "tools"
+  },
   {
    "id": "ff96481d6237",
    "title": "В Якутии планируют построить ИИ-ЦОД мощностью до 100 МВт",
@@ -4485,28 +4507,6 @@
    "lang": "en",
    "date": "2026-12-09T12:00:00+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "d0085e814138",
-   "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-   "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
-   "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-   "image": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-09T11:45:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c3d435e36452",
-   "title": "Google: «С ИИ ищут больше». Сайты: «Переходов на 40% меньше». Как обе стороны могут быть правы — разбор цифр",
-   "summary": "Google рассказывает рекламодателям, что с ИИ люди ищут больше и подробнее. А медиа по данным Chartbeat получили из Google Search на 40% меньше переходов, чем годом раньше.",
-   "link": "https://habr.com/ru/companies/syntx_ai/articles/1117340/?utm_campaign=1117340&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/36/f0/a5/36f0a5e01fefce1d4061a3e1e3012d01.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T11:41:40+00:00",
-   "category": "other"
   }
  ]
 }
