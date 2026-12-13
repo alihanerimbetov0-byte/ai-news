@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:39:02.745015+00:00",
+ "updated": "2026-12-13T15:22:54.048935+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,13 +43,13 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "source": "Hugging Face",
@@ -59,7 +59,7 @@
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "source": "OpenAI",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "50a2914aad2f",
+   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality.",
+   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-13T15:08:42+00:00",
+   "category": "models"
+  },
+  {
+   "id": "17d5598f5291",
+   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+   "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files.",
+   "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-13T14:35:39+00:00",
+   "category": "models"
+  },
+  {
+   "id": "719fba93866e",
+   "title": "Автоматизация регрессионного тестирования синтеза речи",
+   "summary": "Привет, Хабр. Я Руслан Федас из команды VoiceKit Backend Speech в Т-Банке. Мы разрабатываем бэкенд речевых сервисов.",
+   "link": "https://habr.com/ru/companies/tbank/articles/1119034/?utm_campaign=1119034&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7b/cb/41/7bcb41b46b816d5198849068d3c06edd.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T14:31:32+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "8b3d34f07e68",
+   "title": "Один из величайших математиков современности Теренс Тао сравнил появление искусственного интеллекта с коперниковской революцией в представлениях об интеллекте",
+   "summary": "По мнению лауреата Филдсовской премии, человечество перестаёт считать собственный разум единственной мерой мышления: ИИ открывает возможность существования принципиально иных форм интеллектуальной деятельности Лауреат…",
+   "link": "https://www.ixbt.com/news/2026/12/13/odin-iz-velicaisix-matematikov-sovremennosti-terens-tao-sravnil-poiavlenie-iskusstvennogo-intellekta-s-kopernikovskoi-revoliuciei-v-predstavleniiax-ob-intellekte.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754071/media-ac67315ec3293ec9a1e480c81bf54fca7993505c55583dfc3207aa03b8452c16.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T14:31:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b1e25d14770b",
+   "title": "Лучшая модель персонального ИИ-агента успешно выполнила только 27,6% длительных заданий",
+   "summary": "В тесте PSIVal агенту поручали неделями вести домашние дела, организовывать поездки и координировать уход за больными Meta* Superintelligence Labs представила PSIVal — тестовую систему для оценки персональных…",
+   "link": "https://www.ixbt.com/news/2026/12/13/lucsaia-model-personalnogo-ii-agenta-uspesno-vypolnila-tolko-276-dlitelnyx-zadanii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754068/ai-image-ff6rhj9qk2bgtvnrgk5mej1i.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T14:21:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8b1720259a97",
+   "title": "Вайб-импотенция",
+   "summary": "Термин «вайб-импотенция», конечно, выдуманный. Я не смог подобрать более ёмкого определения для явления, о котором хочу поговорить. Надеюсь, в тексте мне удастся передать его суть, хоть это и нелегко.",
+   "link": "https://habr.com/ru/articles/1119526/?utm_campaign=1119526&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119526/c9393230c36e2bbd136f809b5356db28/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T14:15:20+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ff25cfa26604",
+   "title": "Пользователь показал, что GPT‑6.3 Astra умеет восстанавливать рукописный текст по движению руки",
+   "summary": "Пользователь под ником Saad показал , что нейросеть GPT‑6.3 Astra умеет восстанавливать рукописный текст по движению руки. ИИ для этого нужно только видеть работу пальцев и кисти.",
+   "link": "https://habr.com/ru/articles/1119524/?utm_campaign=1119524&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1b/98/08/1b9808c00e52a3908d1ab5e6da8da599.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T14:11:13+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9d42ceb42846",
+   "title": "Люди хотят, чтобы ИИ работал за них, но не думал вместо них — Anthropic опросила почти полмиллиона пользователей",
+   "summary": "Anthropic опубликовала результаты масштабного исследования отношения людей к искусственному интеллекту. Компания собрала почти 490 тыс.",
+   "link": "https://3dnews.ru/1152578",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/13/1152578/claude_sonnet_46_01.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-13T13:50:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "a7996f89d5d3",
+   "title": "Мощная нейросеть GPT-6.3 Astra вышла всего два дня назад, но она уже создала игру в духе Spider-Man, которая запускается прямо в браузере",
+   "summary": "Игра — с открытым миром и сложной механикой передвижения Разработчик Джейк Фицджеральд показал, на что способна GPT-6.3 Astra при создании игр.",
+   "link": "https://www.ixbt.com/news/2026/12/13/moshhnaia-neiroset-gpt-63-astra-vysla-vsego-dva-dnia-nazad-no-ona-uze-sozdala-igru-v-duxe-spider-man-kotoraia-zapuskaetsia-priamo-v-brauzere.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754056/media-8c27b132350d61006235aa51fd8a892be32efefbb548ff41299d65ae5e7baa0a.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T13:43:00+00:00",
+   "category": "models"
+  },
   {
    "id": "82f116f0579b",
    "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
@@ -4408,105 +4507,6 @@
    "lang": "en",
    "date": "2026-12-09T17:50:19+00:00",
    "category": "tools"
-  },
-  {
-   "id": "6567bd8cced0",
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T17:47:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3db4b79d8fba",
-   "title": "The transition to post-quantum cryptography is urgent but confusing",
-   "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-09T17:34:17+00:00",
-   "category": "other"
-  },
-  {
-   "id": "cd634c416f63",
-   "title": "ИИ оставил обычных пользователей без SSD: поставки накопителей в розницу рухнули на 19 % за год",
-   "summary": "Согласно последнему исследованию рынка твердотельных накопителей, проведённому аналитической компанией TrendForce, в 2025 году на мировом розничном рынке SSD для потребительского сегмента наблюдались снижение объемов…",
-   "link": "https://3dnews.ru/1152412",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152412/kingston-ssd-2.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T17:20:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "9cf05ec99a93",
-   "title": "[СКРЫТО] в документах съедает рабочее время: как безопасно использовать ИИ для работы с документами",
-   "summary": "Разработчики давно научились выжимать максимум из нейросетей, они пишут с ними код, ищут ошибки, создают артефакты.",
-   "link": "https://habr.com/ru/companies/izimask/articles/1118104/?utm_campaign=1118104&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/70/64/57/7064577631a13488dc41939011907439.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T17:19:36+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ca3ca27196e4",
-   "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-   "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers,…",
-   "link": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-09T17:17:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "be07e8209573",
-   "title": "Как я решаю проблему багов ИИ",
-   "summary": "В Beat Flow по инвайтам записалось 400 человек, а до софтланча — один день.",
-   "link": "https://habr.com/ru/articles/1118106/?utm_campaign=1118106&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/90/4e/03/904e0343b69fa728d137eabcbf179db5.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T17:14:54+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ea9365aaf40a",
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "summary": "",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-09T17:04:49+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "09528753775d",
-   "title": "«Буду рад обсудить» в каждом третьем письме: как мы вычищали нейрослоп из сопроводительных и что пошло не так",
-   "summary": "Мы делаем JobPath, и одна из вещей, которые он умеет, это писать сопроводительное письмо под конкретную вакансию.",
-   "link": "https://habr.com/ru/articles/1117844/?utm_campaign=1117844&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a8/f3/da/a8f3da12ba09b3a77ad212078c73ad82.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T17:00:18+00:00",
-   "category": "other"
-  },
-  {
-   "id": "ad7824c4b950",
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T17:00:00+00:00",
-   "category": "business"
   }
  ]
 }
