@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:11:22.662000+00:00",
+ "updated": "2026-12-13T01:56:26.239074+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "ff96481d6237",
+   "title": "В Якутии планируют построить ИИ-ЦОД мощностью до 100 МВт",
+   "summary": "Дата-центр начнут строить с мощности 1,4 МВт В Якутии готовят проект центра обработки данных для задач искусственного интеллекта.",
+   "link": "https://www.ixbt.com/news/2026/12/13/v-iakutii-planiruiut-postroit-ii-cod-moshhnostiu-do-100-mvt.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753828/media-a4b2ae4ff9bd4fb34ac5b8b9b7f5756da0b87016a31fb8b93e293bad9eeecc77.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T01:40:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "23af9d2dc273",
+   "title": "ИИ-бум оказался не таким масштабным: две трети заявок на подключение дата-центров в Техасе оказались «фантомными»",
+   "summary": "67% заявок на подключение ИИ-дата-центров в Техасе могут оказаться фиктивными Регулятор энергосистемы Техаса выяснил, что у 286 из 429 проектов дата-центров, подавших заявки на подключение к электросети, пока нет…",
+   "link": "https://www.ixbt.com/news/2026/12/13/ii-bum-okazalsia-ne-takim-masstabnym-dve-treti-zaiavok-na-podkliucenie-data-centrov-v-texase-okazalis-fantomnymi.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753827/media-ced882f91d11e263092c71c3c1eaad18ab0cae6e7ac58784973da22079b1713f.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T01:31:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d70448b32640",
+   "title": "Counter-Strike 2 разогнали до 945 тысяч FPS, но есть нюанс: это тысячи независимых игровых симуляций в разрешении 64 × 64 пикселя",
+   "summary": "Это нужно для обучения ИИ Разработчик Эллиот Арледж (Elliot Arledge) воссоздал основные механики и графический движок Counter-Strike 2 в собственном проекте cs2.c.",
+   "link": "https://www.ixbt.com/news/2026/12/13/counter-strike-2-razognali-do-945-tysiac-fps-no-est-niuans-eto-tysiaci-nezavisimyx-igrovyx-simuliacii-v-razresenii-64-64-pikselia.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753795/media-bcd206c0d81e6ed780136c3e0dd4e071dc09627b3fa2031f380a84d284e75430.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-12T23:15:00+00:00",
+   "category": "other"
+  },
   {
    "id": "9c47c3b7e56b",
    "title": "GPT-6.3 Astra за 12 часов создала футуристическую игру в духе Cyberpunk 2077",
@@ -4474,39 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-09T11:41:40+00:00",
    "category": "other"
-  },
-  {
-   "id": "8a8341f1f6c5",
-   "title": "Claude помог обнаружить крупный объект за Нептуном размером до 900 км",
-   "summary": "Независимо тот же объект обнаружила группа MIT, изучавшая архивные наблюдения спутника TESS 8 декабря 2026 года компания Anthropic рассказала, как модель Claude помогла обнаружить крупный объект за орбитой Нептуна в…",
-   "link": "https://www.ixbt.com/news/2026/12/09/claude-pomog-obnaruzit-krupnyi-obieekt-za-neptunom-razmerom-do-900-km.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752388/media-5d6733ae5f4e5a5eb58a08d941ac785175ec3dcadf4259f1479821baa9ca9f32.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T11:41:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "baff528e605d",
-   "title": "[Перевод] Qwen4-35B-A3B против Qwen3.6: тестирование на шести конфигурациях домашнего ПК",
-   "summary": "В день выхода Qwen4-35B-A3B исследователь Джан Лука Байло протестировал модель на трех домашних компьютерах, включая рабочие станции с процессорами Xeon 2013 и 2014 годов выпуска.",
-   "link": "https://habr.com/ru/articles/1117944/?utm_campaign=1117944&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/58/02/9a/58029a1db7aa708c290eacec715124dd.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T11:16:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "57a632b40210",
-   "title": "[Перевод] Kubernetes для ИИ-агентов: Agent Substrate сохраняет простаивающие сессии в снимок и освобождает worker-поды",
-   "summary": "ИИ-агенты большую часть времени простаивают: ждут промпта от человека, результата инструмента или ответа модели. Kubernetes для такого не создавался.",
-   "link": "https://habr.com/ru/companies/vktech/articles/1117926/?utm_campaign=1117926&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/be/f2/28/bef228e397d33779b97984a78b914219.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T11:08:57+00:00",
-   "category": "models"
   }
  ]
 }
