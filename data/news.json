@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:56:51.931104+00:00",
+ "updated": "2026-12-13T06:15:55.920881+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "33b7f8245b0a",
+   "title": "От умножения матриц до гипотезы Римана: что OpenAI выложила 12 декабря",
+   "summary": "Числа e и π трансцендентны. Но может ли между ними существовать полиномиальное соотношение? 12 декабря OpenAI выложила 12 работ, в том числе заявленные доказательства гипотез Шануэля, abc и расширенной гипотезы Римана.",
+   "link": "https://habr.com/ru/articles/1119382/?utm_campaign=1119382&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119382/06fde7ca4086610066befc24da673318/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T05:22:50+00:00",
+   "category": "other"
+  },
+  {
+   "id": "1f5315483991",
+   "title": "Китайцев выдала математика — в нейросетях DeepSeek и Kimi нашлись следы подсанкционных чипов Nvidia",
+   "summary": "Несмотря на экспортные ограничения со стороны США, некоторые китайские технологические компании, по всей видимости, получили доступ к графическим процессорам Nvidia Blackwell.",
+   "link": "https://3dnews.ru/1152567",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152567/nvidia-blackwell-architecture-og.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-13T04:45:57+00:00",
+   "category": "models"
+  },
   {
    "id": "ad5d693e77c0",
    "title": "Более 200 криптографов выступили против ограничений Anthropic на использование Claude",
@@ -4485,28 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-09T12:05:42+00:00",
    "category": "models"
-  },
-  {
-   "id": "8040a17154ac",
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.",
-   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T12:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6de4709edc95",
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-09T12:00:00+00:00",
-   "category": "hardware"
   }
  ]
 }
