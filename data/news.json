@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:15:55.920881+00:00",
+ "updated": "2026-12-13T08:21:48.213417+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "6bccd8a9f6fa",
+   "title": "Компактные ИИ-модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом",
+   "summary": "Здравствуйте, друзья.",
+   "link": "https://habr.com/ru/articles/1119360/?utm_campaign=1119360&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/10/34/89/1034894c0db99ba14fcea4043dc70fe0.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-13T07:36:02+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2dcc49264362",
+   "title": "Билл Гейтс: кибератаки с использованием ИИ будут происходить каждую неделю",
+   "summary": "Он утверждает, что это не просто страшилки В интервью CNBC соучредитель Microsoft Билл Гейтс предупредил, что кибератаки с использованием ИИ будут происходить каждую неделю в течение следующего года.",
+   "link": "https://www.ixbt.com/news/2026/12/13/bill-geits-kiberataki-s-ispolzovaniem-ii-budut-proisxodit-kazduiu-nedeliu.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753916/media-d155a10dfc527be7fa97929da82a25f074fd19dd2b682257d749ad4d66401413.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T07:19:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "542bc6fcd5c1",
+   "title": "ИИ-агенты будут расходовать в 1000 раз больше токенов, чем люди. Маск назвал сроки — всего 2–3 года",
+   "summary": "Уже сейчас агенты используют почти в 10 раз больше токенов Илон Маск поделился в социальной сети X данными о потреблении токенов искусственным интеллектом и спрогнозировал резкий рост нагрузки на ИИ-инфраструктуру.",
+   "link": "https://www.ixbt.com/news/2026/12/13/ii-agenty-budut-rasxodovat-v-1000-raz-bolse-tokenov-cem-liudi-mask-nazval-sroki-vsego-2-3-goda.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753907/media-7f888140addc548f888dab25c041ca656819977648320d852d863ba25eae1476.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T06:55:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "664b0c2a1cb7",
+   "title": "Nvidia перестаёт просто продавать чипы. Компания переходит на аренду целых серверов и берёт контроль над их использованием",
+   "summary": "Новая схема начнёт действовать с выходом платформы Vera Rubin Глава Nvidia Дженсен Хуанг объявил об изменении бизнес-модели поставок оборудования для искусственного интеллекта.",
+   "link": "https://www.ixbt.com/news/2026/12/13/nvidia-perestaet-prosto-prodavat-cipy-kompaniia-perexodit-na-arendu-celyx-serverov-i-beret-kontrol-nad-ix-ispolzovaniem.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753902/media-468e3c073c2a44ea4b8159f183db54e14d89d415ef7587f6ea7d865464791fb0.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T06:40:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8b4bafdac179",
+   "title": "Пересобрал llama.cpp на том же Xeon без AVX-512 и AMX — в генерации Qwen3 1.7B вместо Q4_0 первым стал Q2_K",
+   "summary": "Я хотел ответить на простой вопрос: какой GGUF-файл Qwen3-1.7B брать для llama.cpp на дешёвом VPS с двумя ядрами и 2 ГБ памяти.",
+   "link": "https://habr.com/ru/articles/1119388/?utm_campaign=1119388&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b0/86/1f/b0861f0696b837c4a214a296f56635b0.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-13T06:16:13+00:00",
+   "category": "models"
+  },
   {
    "id": "33b7f8245b0a",
    "title": "От умножения матриц до гипотезы Римана: что OpenAI выложила 12 декабря",
@@ -4452,61 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-09T12:43:09+00:00",
    "category": "other"
-  },
-  {
-   "id": "d48a9616a64b",
-   "title": "Визитка с «ЯЗІКА», лишние 400 ₽ налога и диван, который никто не купит",
-   "summary": "Бытовой бенчмарк четырёх нейросетей Говорят, что отечественные модели не уступают западным, так что я решил сделать бытовой бенчмарк на коленке.",
-   "link": "https://habr.com/ru/companies/infowatch/articles/1117656/?utm_campaign=1117656&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5a/b0/b7/5ab0b7b11a78891607a1ddf594b708c9.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T12:41:06+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9ecc978972d5",
-   "title": "Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире",
-   "summary": "Обычно тесты «LLM играет в StarCraft II» выглядят примерно так: модель подключают прямо к матчу, раз в несколько секунд скармливают ей текстовую сводку экрана и просят выбрать команду из списка.",
-   "link": "https://habr.com/ru/articles/1117984/?utm_campaign=1117984&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ee/7f/fb/ee7ffb7913b52a9a15acd855f2188967.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T12:40:18+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1f6cb1f37588",
-   "title": "Будущее разработки 1С: жизнь без IDE, команды ИИ-агентов и новые правила рынка",
-   "summary": "Разработчик открывает VS Code почти исключительно ради панели Claude. Другой ставит задачу команде ИИ-агентов и получает файл внешней обработки.",
-   "link": "https://habr.com/ru/companies/infostart/articles/1117980/?utm_campaign=1117980&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8d/b6/c2/8db6c24f01a25a086ab309655dda1924.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T12:34:24+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0375b39576f5",
-   "title": "Глава Microsoft заявил, что «ИИ-агенты начали искать друг друга и общаться на непонятном людям языке»",
-   "summary": "Брэд Смит назвал такой способ обмена информацией neuralese и предупредил о риске появления сетей автономных ИИ, способных самостоятельно развиваться и получать вычислительные ресурсы Президент Microsoft Брэд Смит…",
-   "link": "https://www.ixbt.com/news/2026/12/09/glava-microsoft-zaiavil-cto-ii-agenty-nacali-iskat-drug-druga-i-obshhatsia-na-neponiatnom-liudiam-iazyke.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752420/media-329f0197f89b23ed8a33563ddaa42fe560f3cb0f59d8ceeec6d61a122778eabf.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T12:17:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e183cff36d38",
-   "title": "[Перевод] Google нанял бывшего дизайнера Apple, чтобы люди начали ценить нейро-искусство",
-   "summary": "8 декабря Google выпустила Nano Banana 3 и вместе с ней переписала интерфейс работы с изображениями в приложении Gemini.",
-   "link": "https://habr.com/ru/companies/speshu_ai/articles/1117964/?utm_campaign=1117964&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/db/38/96/db38967cc34e41b5d046883fd078632c.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T12:05:42+00:00",
-   "category": "models"
   }
  ]
 }
