@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:34:03.014403+00:00",
+ "updated": "2026-12-13T13:39:02.745015+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "82f116f0579b",
+   "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+   "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis.",
+   "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-13T13:22:12+00:00",
+   "category": "other"
+  },
+  {
+   "id": "26b4699427ae",
+   "title": "Как найти в Метрике гостей из нейросетей, которые записались как «прямые заходы»",
+   "summary": "За 90 дней Метрика записала 704 визита из ChatGPT на сайт московского ресторана SAVVA как прямые заходы. По месяцам: август – 65, сентябрь – 183, октябрь – 233, первые 18 дней ноября – 223.",
+   "link": "https://habr.com/ru/articles/1119512/?utm_campaign=1119512&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1119512/255039f64e9dac3fa15e358e936d37a3/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-13T12:47:48+00:00",
+   "category": "other"
+  },
+  {
+   "id": "421c572c6ecb",
+   "title": "Власти США хотят создать «рубильник» для ИИ. Разработчики открытых моделей ждут запрета через KYC",
+   "summary": "10 декабря губернатор Вирджинии Эбигейл Спэнбергер представила пакет ИИ-законов на сессию 2027 года.",
+   "link": "https://habr.com/ru/articles/1119510/?utm_campaign=1119510&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/69/4d/67/694d673d494d5434ed65b3823ea7450f.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-13T12:46:59+00:00",
+   "category": "models"
+  },
+  {
+   "id": "74db9d286325",
+   "title": "Компьютер со 192 ГБ ОЗУ в очень компактном корпусе: представлен Minix ER949 на базе Ryzen AI Max+ Pro 495, и у него даже есть встроенный экран",
+   "summary": "В конфигурации также SSD объемом 2 ТБ Minix представила рабочую станцию ER949 в формате мини-ПК.",
+   "link": "https://www.ixbt.com/news/2026/12/13/kompiuter-so-192-gb-ozu-v-ocen-kompaktnom-korpuse-predstavlen-minix-er949-na-baze-ryzen-ai-max-pro-495-i-u-nego-daze-est-vstroennyi-ekran.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754044/media-2719ea00234a09f18e2f75a30052ca5484bbf736f422cbb2880b973e7a18eca1.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T12:40:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "c6eafb7523ad",
+   "title": "Какие времена, такая и киберзащита: ИИ-хакеры так увлеклись аркадными играми, что практически забыли о взломе AWS",
+   "summary": "Зачем ломать, если можно играть?",
+   "link": "https://www.ixbt.com/news/2026/12/13/kakie-vremena-takaia-i-kiberzashhita-ii-xakery-tak-uvleklis-arkadnymi-igrami-cto-prakticeski-zabyli-o-vzlome-aws.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754041/media-81d6215c55e50e050486722be34f131f6fb68fcd0b99b639f79e5d09338d8774.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T12:27:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5eba799490b0",
+   "title": "Ждать ли нам сингулярности от LLM",
+   "summary": "Ещё в середине прошлого века была сформулирована гипотеза технологической сингулярности.",
+   "link": "https://habr.com/ru/articles/1119498/?utm_campaign=1119498&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e1/52/32/e15232ff4c7854de36b91348f5bebc65.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T12:20:20+00:00",
+   "category": "models"
+  },
+  {
+   "id": "45ea7874b8cd",
+   "title": "Обойдемся без Nvidia: вице-президент Huawei заявил, что уже в 2027 году китайские компании начнут обучение огромных ИИ-моделей на 10 трлн параметров на ускорителях Huawei Ascend",
+   "summary": "В частности, DeepSeek строит вычислительный центр гигаваттного класса на 160 тыс.",
+   "link": "https://www.ixbt.com/news/2026/12/13/oboidemsia-bez-nvidia-vice-prezident-huawei-zaiavil-cto-uze-v-2027-godu-kitaiskie-kompanii-nacnut-obucenie-ogromnyx-ii-modeli-na-10-trln-parametrov-na-uskoriteliax-huawei-ascend.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754034/media-ef6b622aabcb59c97c292aa176c3360e35dc296a7475daf147f0990fc848a3e8.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T12:08:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5fcbc26de746",
+   "title": "OpenAI похвалилась, что ChatGPT почти не вредит экологии, — но оставила за скобками выбросы от обучения моделей",
+   "summary": "OpenAI измеряет своё воздействие на окружающую среду в кунжутных зёрнах и секундах просмотра телевизора, не упоминая о реальном ущербе, который наносят центры обработки данных.",
+   "link": "https://3dnews.ru/1152574",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/13/1152574/701.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-13T11:42:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "cece2a20a764",
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+   "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-13T11:30:00+00:00",
+   "category": "models"
+  },
   {
    "id": "0acfb753673e",
    "title": "OpenAI опубликовала 12 математических работ с заявлениями о доказательстве фундаментальных гипотез сразу по нескольким направлениям теории чисел",
@@ -4407,105 +4506,6 @@
    "source": "TechCrunch",
    "lang": "en",
    "date": "2026-12-09T17:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "3c6f4e392762",
-   "title": "We’re co-designing an AI research assistant for policymakers.",
-   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-12-09T17:00:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "40c7cdd49668",
-   "title": "Google добавила в офисные приложения мини-агентов — они создаются простыми словами и выполняют рутинную работу",
-   "summary": "В октябре компания Google Cloud анонсировала «агента Gemini» — универсального помощника для корпоративных задач.",
-   "link": "https://3dnews.ru/1152409",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152409/google-intro-gemini-techspot.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T17:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "99ae7987bb71",
-   "title": "HappyWan от Alibaba — видеомодель с клипами до 45 секунд",
-   "summary": "В ленте куча ИИ-видео про отношения, драмы с котами и мини-сериалы, а вы до сих пор не знаете, как собрать такой ролик?",
-   "link": "https://habr.com/ru/companies/selectel/articles/1118032/?utm_campaign=1118032&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/21/5e/c5/215ec52d13a5cc1617096a9dd20edc05.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T16:30:16+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8422e0c93fad",
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the…",
-   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T16:30:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "d37dca4c75ab",
-   "title": "Как правильно делегировать задачи ИИ‑агентам. Мои три правила",
-   "summary": "Перед новой функцией я могу час просидеть над кодом/изучая чужие решения, не попросив агента изменить ни строчки. Я открываю похожие реализации, читаю документации, смотрю, как ту же задачу решили другие.",
-   "link": "https://habr.com/ru/articles/1118088/?utm_campaign=1118088&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/57/58/3b/57583ba225274f8e32475872f1fcbc1a.webp",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T16:24:29+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "bf6137f7b53a",
-   "title": "Ryntar — Elasticsearch-совместимый поисковый сервер на Rust в 2,75 раза быстрее",
-   "summary": "Всё началось с простого эксперимента.",
-   "link": "https://habr.com/ru/articles/1118080/?utm_campaign=1118080&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f1/41/90/f1419061599dbe57be53e669f0966b07.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T16:07:47+00:00",
-   "category": "other"
-  },
-  {
-   "id": "09eb5057e096",
-   "title": "Вышла Nano Banana 3. Что известно про новый редактор изображений",
-   "summary": "Вы наверняка слышали про Nano Banana 2, нейросеть от Google, которая отлично справлялась с генерацией картинок. Раз она работает, тогда зачем менять (кроме качества)?",
-   "link": "https://habr.com/ru/companies/selectel/articles/1118024/?utm_campaign=1118024&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c9/d5/62/c9d5629580c442d590a23e0c680d1461.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-09T16:04:21+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "cb517d005a38",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-09T16:00:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "dce2acad49b2",
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T15:25:26+00:00",
    "category": "business"
   }
  ]
