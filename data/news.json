@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:22:54.048935+00:00",
+ "updated": "2026-12-13T17:21:42.176776+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,13 +43,13 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "source": "Hugging Face",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "source": "Хабр · ML",
@@ -109,6 +109,127 @@
  ],
  "items": [
   {
+   "id": "5b1a2a82a146",
+   "title": "Техдир Anthropic отдаст $2,4 млрд в акциях компании детям",
+   "summary": "Том Браун и его жена распределят по одной акции Anthropic среди детей, родившихся в США с 2022 по 2026 год Сооснователь и руководитель вычислительного направления Anthropic Том Браун вместе с женой Мишель Валентайн…",
+   "link": "https://www.ixbt.com/news/2026/12/13/texdir-anthropic-otdast-24-mlrd-v-akciiax-kompanii-detiam.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754108/media-542e765755dffa14483677ea0e56c5dc1dbc4ca5f577043bd3c080b95bd679ed.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T16:57:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "0b31a15bf8be",
+   "title": "ИИ перегрузили службы кибербезопасности по всему миру: компании экстренно нанимают специалистов и отказывают новым клиентам",
+   "summary": "Волна кибератак, усиленная возможностями ИИ, привела к резкому росту нагрузки на специалистов по информационной безопасности.",
+   "link": "https://3dnews.ru/1152581",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/13/1152581/6545.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-13T16:19:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "eed3f89a0cac",
+   "title": "Anthropic опросила 490 тысяч человек об ИИ: богатые страны требуют безопасности, бедные — доступности",
+   "summary": "В Северной Америке, Европе и Восточной Азии главным запросом стало повышение безопасности ИИ, а в Африке, Латинской Америке и большинстве других регионов — снижение стоимости и расширение доступа к технологиям Anthropic…",
+   "link": "https://www.ixbt.com/news/2026/12/13/anthropic-oprosila-490-tysiac-celovek-ob-ii-bogatye-strany-trebuiut-bezopasnosti-bednye-dostupnosti.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754088/media-6ad977e1064c780fca9ecd34604900e97971138b38d7badb224d0206e04a42d6.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T16:08:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "6161b134ead7",
+   "title": "Google Antigravity «убивает» SSD — ИИ-инструмент записывает на накопитель терабайты ненужных данных",
+   "summary": "И снова проблема с журналом Инструмент Google Antigravity для разработки программного обеспечения с помощью искусственного интеллекта может чрезмерно нагружать SSD-накопители.",
+   "link": "https://www.ixbt.com/news/2026/12/13/google-antigravity-ubivaet-ssd-ii-instrument-zapisyvaet-na-nakopitel-terabaity-nenuznyx-dannyx.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754087/media-fb9d7c20ac29b6b411416508ace57f074822c7074e15f0e31d7b427ae20cc3c4.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T16:02:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "118349f920fb",
+   "title": "Как отслеживать расходы LLM API по задачам и ключам",
+   "summary": "Использовать топовые модели, активно пользоваться ИИ-агентами, интегрировать LLM в свои сервисы — всё это, безусловно, круто. Но до тех пор, пока не увидишь счёт.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1119556/?utm_campaign=1119556&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/dd/14/2c/dd142c50a66b5477c04e77d478446cc9.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T16:00:01+00:00",
+   "category": "models"
+  },
+  {
+   "id": "392619e752cb",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-13T16:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "6e176360a8e1",
+   "title": "Epic Games выпустила Unreal Engine 5.9 с ИИ-инструментами и генерацией 3D-моделей",
+   "summary": "В редактор интегрировали внешних ИИ-агентов, генератор изображений и трёхмерных объектов, а также инструмент создания анимации на базе Nvidia Kimodo Epic Games выпустила Unreal Engine 5.9 — новую версию игрового движка…",
+   "link": "https://www.ixbt.com/news/2026/12/13/epic-games-vypustila-unreal-engine-59-s-ii-instrumentami-i-generaciei-3d-modelei.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754086/media-8941eca7aafb51a13ca1f916ea9169e32ec90337e467ae2b1f8def9d4824f232.gif",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T15:58:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e613717e7af3",
+   "title": "Китай строит ИИ-державу, но партия не терпит самостоятельности — под расследование попал экс-глава Шанхая",
+   "summary": "Китайские власти начали расследование в отношении бывшего секретаря горкома Шанхая Чэнь Цзинина (Chen Jining), чья политика поддержки местной ИИ-индустрии могла противоречить стратегии Пекина.",
+   "link": "https://3dnews.ru/1152580",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/13/1152580/657454.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-13T15:55:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "607cbfc93feb",
+   "title": "В Японии представили ПК с 86-ядерным процессором Intel, парой ускорителей Radeon AI Pro R9700 и 128 ГБ ОЗУ: 3 года гарантии и цена $37 200",
+   "summary": "Вариант подешевле за $22 600 — с 12-ядерным процессором Японская компания Mouse Computer представила две мощные рабочие станции Daiv с процессорами Intel Xeon и парой ускорителей AMD Radeon AI Pro R9700.",
+   "link": "https://www.ixbt.com/news/2026/12/13/v-iaponii-predstavili-pk-s-86-iadernym-processorom-intel-paroi-uskoritelei-radeon-ai-pro-r9700-i-128-gb-ozu-3-goda-garantii-i-cena-37-200.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754083/media-0f65edb5e3f038eff04fa1a56fd55f0802e598cfde9165da08dbe17ad069d356.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T15:43:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "f8857bea8e82",
+   "title": "ИИ целиком прошёл Cyberpunk 2077 без помощи человека менее чем за сутки — а ещё победил почти всех боссов в Black Myth: Wukong",
+   "summary": "Исследователи из ведущих университетов Сингапура представили ИИ-агента под названием Lumine 2, созданного на базе модели Qwen3.5-9B.",
+   "link": "https://3dnews.ru/1152579",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/13/1152579/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.1920x1080.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-13T15:41:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "40873c332bed",
+   "title": "Сервер под распознавание звонков без гадания: CDR, пиковый час и замеры скорости",
+   "summary": "Когда речь заходит о распознавании звонков на своём сервере, администраторы АТС первым делом спрашивают одно и то же: нужна ли видеокарта? А если нужна, то какая?",
+   "link": "https://habr.com/ru/articles/1119548/?utm_campaign=1119548&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/48/bf/5a/48bf5a51af19f2084b90cf94ad8dc51e.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-13T15:39:45+00:00",
+   "category": "other"
+  },
+  {
    "id": "50a2914aad2f",
    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
    "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality.",
@@ -118,6 +239,17 @@
    "lang": "en",
    "date": "2026-12-13T15:08:42+00:00",
    "category": "models"
+  },
+  {
+   "id": "4d64bf9561c2",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-13T15:00:00+00:00",
+   "category": "research"
   },
   {
    "id": "17d5598f5291",
@@ -4375,138 +4507,6 @@
    "lang": "en",
    "date": "2026-12-09T19:45:00+00:00",
    "category": "policy"
-  },
-  {
-   "id": "1f89f26c707e",
-   "title": "Для медицинского ИИ создали «чёрный ящик», который фиксирует каждое решение алгоритма",
-   "summary": "Протокол MedLog проверили в четырёх медицинских организациях трёх стран и обнаружили ошибки алгоритмов, которые проявлялись только при работе с реальными пациентами Открытый протокол MedLog записывает, как медицинские…",
-   "link": "https://www.ixbt.com/news/2026/12/09/dlia-medicinskogo-ii-sozdali-cernyi-iashhik-kotoryi-fiksiruet-kazdoe-resenie-algoritma.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752560/media-d7582463fced69aef689dc77a6dcf552d3849ee1007f16f8c0e900467fc56191.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T19:27:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "44aa1b86df35",
-   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-   "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort.",
-   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cia_ai_secrets.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-09T19:14:55+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "4fd2cc89ad01",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "summary": "",
-   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-09T19:14:53+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4f63dedfd7db",
-   "title": "Google подсчитала, сколько квантовых компьютеров потребуется для взлома биткоина — крипторынок успокоился и пошёл вверх",
-   "summary": "Криптовалютный рынок пошёл вверх после публикации исследования Google Quantum AI, посвящённого потенциальной угрозе квантовых компьютеров для биткоина (BTC).",
-   "link": "https://3dnews.ru/1152415",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152415/74554.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T19:03:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "a7c673d07ad7",
-   "title": "ИИ повысил точность диагностики редких заболеваний у врачей на 21,4 процентного пункта",
-   "summary": "Модель RaDaR с 32 млрд параметров обучили на 49 170 клинических случаях и проверили в рандомизированном испытании с участием врачей из 28 больниц В рандомизированном испытании врачи, использовавшие языковую модель…",
-   "link": "https://www.ixbt.com/news/2026/12/09/ii-povysil-tocnost-diagnostiki-redkix-zabolevanii-u-vracei-na-214-procentnogo-punkta.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752551/media-ce6c6cc9e5c6a0466d9736cb87bf600513db7152e0ec124b862a0829a9a895a7.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T19:03:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "827b8056b75b",
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T19:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2a06e2adc732",
-   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-   "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics.",
-   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-09T18:51:07+00:00",
-   "category": "models"
-  },
-  {
-   "id": "198597d00d90",
-   "title": "ИИ-бум разгоняет рынок оборудования для выпуска чипов — SEMI повысила прогноз более чем на 20 %",
-   "summary": "Мировые продажи оборудования для производства полупроводников могут достичь рекордных $279 млрд в 2028 году.",
-   "link": "https://3dnews.ru/1152414",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152414/ASML_01.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T18:49:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "f7dad23ebb3d",
-   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-   "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi.",
-   "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-09T18:20:18+00:00",
-   "category": "business"
-  },
-  {
-   "id": "550e879ddd76",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-09T18:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a370e01f287b",
-   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own.",
-   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-09T17:59:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "78515a54a9d5",
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T17:50:19+00:00",
-   "category": "tools"
   }
  ]
 }
