@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:26:01.412408+00:00",
+ "updated": "2026-12-13T21:12:38.908633+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 15
+   "count": 12
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "71d0d5b21d32",
+   "title": "«Уголь жжём тоннами, а холодно»: инженер против ИИ на двух реальных задачах по отоплению",
+   "summary": "На Хабре всё чаще появляются статьи о том, как люди без опыта в программировании с помощью нейросетей пишут калькуляторы, сервисы и прочие полезные штуки.",
+   "link": "https://habr.com/ru/articles/1119620/?utm_campaign=1119620&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/de/bf/ee/debfeeecd15245abbbee9b1a4b18ca01.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T21:01:08+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "8da74f59be51",
+   "title": "Пока Яндекс модерировал мою первую игру, я сделал ещё две",
+   "summary": "Под прошлой статьёй мне написали, что это нейрослоп. Справедливо. У меня по русскому тройка в аттестате, так что тексты я тоже отдаю AI. Коротко, что было. В конце августа я отправил свою первую игру в Яндекс Игры.",
+   "link": "https://habr.com/ru/articles/1119616/?utm_campaign=1119616&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f4/70/ce/f470ce2e8c5de4a02c9c16788f6f5f34.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T20:46:13+00:00",
+   "category": "other"
+  },
+  {
+   "id": "7d01e67de997",
+   "title": "Ответ на статью «Ролевая трансформация IT‑команд под влиянием ИИ»",
+   "summary": "Мой бывший коллега и один из очень немногих менеджеров, чье мнение мне по-настоящему важно, Сергей Гончарук, недавно написал статью “ Ролевая трансформация IT-команд под влиянием ИИ ”.",
+   "link": "https://habr.com/ru/companies/aenix/articles/1119614/?utm_campaign=1119614&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/fe/83/94/fe8394797ee9468e2dcc8b0b25725c5e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-13T20:32:01+00:00",
+   "category": "other"
+  },
+  {
+   "id": "313fc04ab8db",
+   "title": "Российские студенты победили на первой Международной студенческой олимпиаде по искусственному интеллекту (ICAIC) в Сингапуре",
+   "summary": "Первокурсники завоевали 2 золотые и 2 серебряные медали, опередив команды Оксфорда, MIT, Цинхуа и других ведущих университетов Студенты Центрального университета стали абсолютными лидерами общего зачёта первой…",
+   "link": "https://www.ixbt.com/news/2026/12/13/rossiiskie-studenty-pobedili-na-pervoi-mezdunarodnoi-studenceskoi-olimpiade-po-iskusstvennomu-intellektu-icaic-v-singapure.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754169/media-482342fb16cde3339af86417f7ec5093fef3e3548da3d94aad376eb23e326e87.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T19:43:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "602f3ea3b04b",
+   "title": "Claude users’ biggest request is AI safety",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-13T19:33:17+00:00",
+   "category": "models"
+  },
   {
    "id": "11419c66db89",
    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
@@ -4452,61 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-09T21:31:56+00:00",
    "category": "models"
-  },
-  {
-   "id": "317c41325a6a",
-   "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T21:17:22+00:00",
-   "category": "business"
-  },
-  {
-   "id": "950960376221",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T21:17:22+00:00",
-   "category": "business"
-  },
-  {
-   "id": "e5726087fcaa",
-   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "summary": "This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-09T21:15:28+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "55242a21b473",
-   "title": "Суперцикл памяти дал трещину — аналитики заговорили о скором развороте рынка",
-   "summary": "Питаемый ИИ «суперцикл» на рынке памяти, который, как ожидалось, продлится до следующего десятилетия, начинает расшатываться.",
-   "link": "https://3dnews.ru/1152428",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152428/698.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T21:08:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c29e0437a52c",
-   "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-   "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-   "image": "https://media.wired.com/photos/6b18168cfb467321a63eb98b/master/pass/120826-OpenAI%20Water%20Usage.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-09T21:00:00+00:00",
-   "category": "other"
   }
  ]
 }
