@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:21:42.176776+00:00",
+ "updated": "2026-12-13T19:26:01.412408+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,17 +39,17 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "source": "Hugging Face",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "11419c66db89",
+   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI.",
+   "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-13T19:15:52+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3acc7f249e28",
+   "title": "Калифорния готовит механизм экстренного отключения опасных ИИ-систем",
+   "summary": "Реальные полномочия для таких мер ещё предстоит закрепить законом Губернатор Калифорнии Гэвин Ньюсом 11 декабря подписал исполнительное распоряжение N-16-26, которое обязывает государственные ведомства подготовиться к…",
+   "link": "https://www.ixbt.com/news/2026/12/13/kaliforniia-gotovit-mexanizm-ekstrennogo-otkliuceniia-opasnyx-ii-sistem.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754164/media-47e5dc0603ee861660d679f913368cbd14985bc019eb17c812d919c8e2414120.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T19:13:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "31a67fd68f07",
+   "title": "Великобритания предлагает международные стандарты контроля сильнейших ИИ",
+   "summary": "Лондон добивается международного соглашения о безопасности перед председательством в G20 в 2027 году и рассчитывает закрепить общие принципы в «Манчестерском пакте» Великобритания намерена добиваться международных…",
+   "link": "https://www.ixbt.com/news/2026/12/13/velikobritaniia-predlagaet-mezdunarodnye-standarty-kontrolia-silneisix-ii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754151/media-f4b27588cec913d3e2aaf4f92fef3ca789348c45e8503e5943f5564264e48aca.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T19:03:00+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "892eab6de0e1",
+   "title": "На что способна расцензуренная AI ОПГ?",
+   "summary": "В прошлый раз я собирал умную штуку, которая умеет круглосуточно заниматься поиском и эксплуатацией извне уязвимостей чужих систем и после тех экспериментов я остался со слегка гнетущим внутри ощущением.",
+   "link": "https://habr.com/ru/articles/1119590/?utm_campaign=1119590&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ed/a3/99/eda39950407200b7cf843a8c57825adc.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-13T18:49:24+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a70120f511dc",
+   "title": "Шесть портов Ethernet, производительность 2070 TFLOPS и работа в -20 °C. Представлен необычный мини-ПК Boxer-8741AI на платформе Nvidia Jetson",
+   "summary": "Компьютер маленький, а вот цена — большая Компания Aaeon представила мини-ПК Boxer-8741AI для обработки данных и запуска ИИ непосредственно на производственных объектах.",
+   "link": "https://www.ixbt.com/news/2026/12/13/sest-portov-ethernet-proizvoditelnost-2070-tflops-i-rabota-v-20-c-predstavlen-neobycnyi-mini-pk-boxer-8741ai-na-platforme-nvidia-jetson.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754134/media-82ac46b6f80cda0ff21c376527ec9b686c7a13e3c02790b0b3c665a6d9cc0b67.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T18:37:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "039008f068c0",
+   "title": "Samsung наступает на пятки SK hynix — разрыв на рынке памяти HBM для ИИ сократился втрое за год",
+   "summary": "Samsung Electronics быстро наращивает присутствие на рынке высокоскоростной памяти HBM, используемой в ИИ-ускорителях.",
+   "link": "https://3dnews.ru/1152582",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/13/1152582/65454.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-13T17:26:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "3bb97940b5b3",
+   "title": "Математики запустили реестр обвинений OpenAI и Anthropic в присвоении научных результатов",
+   "summary": "Проект plAIgirism собирает публичные претензии к ИИ-компаниям, которые представляют математические достижения моделей как самостоятельные открытия Два аспиранта математического факультета Ягеллонского университета в…",
+   "link": "https://www.ixbt.com/news/2026/12/13/matematiki-zapustili-reestr-obvinenii-openai-i-anthropic-v-prisvoenii-naucnyx-rezultatov.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754116/media-1685239d8ccdd22dad15c7ecee680d43810c8efe14ffdb7bde76d77e643be064.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-13T17:23:00+00:00",
+   "category": "models"
+  },
   {
    "id": "5b1a2a82a146",
    "title": "Техдир Anthropic отдаст $2,4 млрд в акциях компании детям",
@@ -4430,83 +4507,6 @@
    "lang": "en",
    "date": "2026-12-09T21:00:00+00:00",
    "category": "other"
-  },
-  {
-   "id": "c8daf44ca4b7",
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T20:53:13+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "9a1b9f9a63eb",
-   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
-   "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent.",
-   "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-09T20:27:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "477b10674d9e",
-   "title": "qwen4-35b-a3b — пример работы в длинном контексте",
-   "summary": "Alibaba сделала что то необычное. Простейший тест квантованного qwen4-35b-a3b:udQ4kxl на длинных контекстах удивляет.",
-   "link": "https://habr.com/ru/articles/1118148/?utm_campaign=1118148&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1118148/858ec1efdb89c478872393f0cd39a92a/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T20:15:08+00:00",
-   "category": "models"
-  },
-  {
-   "id": "35de322c1006",
-   "title": "AI’s Jevons paradox may be losing steam",
-   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T20:04:30+00:00",
-   "category": "research"
-  },
-  {
-   "id": "b7751598d9c1",
-   "title": "OpenAI научит ИИ искать дыры в прошивках маршрутизаторов и другой электроники — даже без доступа к исходному коду",
-   "summary": "OpenAI готовит сервис бинарного сканирования, предназначенный для поиска уязвимостей в прошивках электронных устройств.",
-   "link": "https://3dnews.ru/1152425",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152425/6475.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T20:04:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "360c343e771c",
-   "title": "AMD перетряхнула руководство ради следующего этапа роста — у компании новый президент",
-   "summary": "AMD объявила о масштабной реорганизации высшего руководства, призванной помочь справиться с растущим спросом на вычислительные мощности и ускорить развитие бизнеса в сфере искусственного интеллекта.",
-   "link": "https://3dnews.ru/1152421",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/09/1152421/epyc_9006_01.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-09T19:54:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "f83fe81d2e40",
-   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-   "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-   "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-   "image": "https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-09T19:45:00+00:00",
-   "category": "policy"
   }
  ]
 }
