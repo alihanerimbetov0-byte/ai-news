@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:51:24.617601+00:00",
+ "updated": "2026-12-14T06:02:44.485130+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "095d9fb01d6c",
+   "title": "Home Assistant Assist по-русски: проверил 15 языковых моделей на командах умного дома",
+   "summary": "В моём тесте встроенный голосовой ассистент Home Assistant без дополнительных псевдонимов выполнил две русские команды из восемнадцати, а на «Включи свет на кухне» ответил «Нет зоны кухне».",
+   "link": "https://habr.com/ru/companies/bothub/articles/1119666/?utm_campaign=1119666&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/76/55/ba/7655baacbe3d7ff80d5bad9ecdc38079.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-14T05:45:59+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3563cf4ddb2a",
+   "title": "9-дюймовый сенсорный экран, Wi-Fi, Bluetooth и 702 литра объема: Samsung представила флагманский холодильник Bespoke AI KitchenFit",
+   "summary": "Samsung увеличила внутренний объем на 62 литра, не меняя внешние габариты Samsung анонсировала холодильник Bespoke AI KitchenFit образца 2027 года — самую вместительную модель в линейке KitchenFit.",
+   "link": "https://www.ixbt.com/news/2026/12/14/9-diuimovyi-sensornyi-ekran-wi-fi-bluetooth-i-702-litra-obieema-samsung-predstavila-flagmanskii-xolodilnik-bespoke-ai-kitchenfit.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754306/media-b2a9e6eea4f211aa543d69b2df7e6c3badce7978e5bbc6cdd10f0369fd2a1534.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-14T05:43:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c804dc4e91c7",
+   "title": "От экспериментов с ИИ до реальных решений: открытые уроки недели",
+   "summary": "Между работающим AI‑прототипом и его внедрением в реальный проект возникает немало инженерных вопросов.",
+   "link": "https://habr.com/ru/companies/otus/articles/1118970/?utm_campaign=1118970&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c3/6c/1a/c36c1acb28ad375d4ef3592e00c1de2a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-14T05:15:29+00:00",
+   "category": "other"
+  },
+  {
+   "id": "68cbeb08a61b",
+   "title": "Агенты ИИ не заменили разработчиков. Они создали новую роль уборщиков кода",
+   "summary": "Агенты ИИ не заменили разработчиков. Они создали новую роль уборщиков кода Ещё год назад компании массово сокращали джунов и ручной QA , делая ставку на ИИ-агентов.",
+   "link": "https://habr.com/ru/companies/codesrc_it/articles/1117924/?utm_campaign=1117924&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4d/1b/d8/4d1bd8fd1794191f0b5bcea0cb34006f.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-14T05:00:27+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "ddc7b0f9bc8e",
+   "title": "Luxonis представила камеру машинного зрения OAK-4 Lite с Linux и встроенными нейросетями",
+   "summary": "Luxonis представила OAK-4 Lite — компактную камеру машинного зрения, которая определяет расстояние до объектов и может локально запускать нейросети. Устройство предназначено для промышленной автоматизации и роботов.",
+   "link": "https://habr.com/ru/articles/1119658/?utm_campaign=1119658&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/dd/17/c4/dd17c4d1ceb2b0e8fb34fc6ae5d6639b.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-14T04:49:37+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fd7f5c0feb13",
+   "title": "Не умирают, а меняются: куда делись книги по программированию и что мы читаем вместо них",
+   "summary": "Есть три (сейчас четыре) основных способа учиться программированию самостоятельно: чтение книг, прохождение онлайн‑курсов и просмотр видеоуроков.",
+   "link": "https://habr.com/ru/articles/1119530/?utm_campaign=1119530&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/cd/af/3ccdaffe4accaa9dc7eafcaf0e97a0c9.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-14T04:01:24+00:00",
+   "category": "other"
+  },
+  {
+   "id": "eae090d427da",
+   "title": "Сознание, мозг, свобода воли, искусственный интеллект — как всё связано?",
+   "summary": "В этой статье мы ответим на вопросы: какую связь можно обнаружить между работой мозга и субъективным опытом? Например, Я, эмоции, образы — почему содержание сознания именно такое?",
+   "link": "https://habr.com/ru/articles/1116432/?utm_campaign=1116432&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8d/9c/61/8d9c61230272724114d7cc3a367e812f.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-14T03:43:36+00:00",
+   "category": "other"
+  },
   {
    "id": "826f198d2f63",
    "title": "От медицины до финансов: сравниваем качество поиска",
@@ -4430,83 +4507,6 @@
    "lang": "en",
    "date": "2026-12-10T00:00:00+00:00",
    "category": "other"
-  },
-  {
-   "id": "f213d469e569",
-   "title": "Accelerating Color’s beta development with open models",
-   "summary": "",
-   "link": "https://huggingface.co/blog/color-speech",
-   "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-10T00:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1c8f96beb94f",
-   "title": "[Перевод] Мой Один год с ИИ",
-   "summary": "Год назад статью The Era of AI я закончил списком того, что AI-агент может делать для разработчика: писать тесты, читать логи, объяснять легаси-код, генерировать конфиги.",
-   "link": "https://habr.com/ru/articles/1109998/?utm_campaign=1109998&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/db/f9/52/dbf9520726d8b76210de72c2dc443520.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-09T23:22:43+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "ec8b3cc9d965",
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-09T23:19:04+00:00",
-   "category": "other"
-  },
-  {
-   "id": "1f21968723fc",
-   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-   "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-09T22:45:59+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "2799c0aac51e",
-   "title": "Эксперимент с 400 учёными показал: ИИ увеличил число начатых исследований, но не публикаций",
-   "summary": "Через полгода после предоставления доступа к Claude Code участники начали на 14% больше эмпирических проектов, однако не стали чаще отправлять статьи в журналы или размещать их в открытом доступе Anthropic опубликовала…",
-   "link": "https://www.ixbt.com/news/2026/12/10/eksperiment-s-400-ucenymi-pokazal-ii-uvelicil-cislo-nacatyx-issledovanii-no-ne-publikacii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1752599/media-99619328632159368d7b61c56e371a26822a8f8f0b9c9d1dd7ab0dd1677bc49d.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-09T22:32:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ede7fc8631d5",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-12-09T22:30:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a0d5e8bba767",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T22:26:39+00:00",
-   "category": "business"
   }
  ]
 }
