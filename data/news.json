@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:56:25.862803+00:00",
+ "updated": "2026-12-14T03:51:24.617601+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google AI",
@@ -108,6 +108,28 @@
   }
  ],
  "items": [
+  {
+   "id": "826f198d2f63",
+   "title": "От медицины до финансов: сравниваем качество поиска",
+   "summary": "Мы взяли несколько совершенно разных по смыслу и размеру датасетов и попробовали оценить, как с ними справляются некоторые популярные поисковые движки.",
+   "link": "https://habr.com/ru/articles/1119650/?utm_campaign=1119650&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/43/df/42/43df4278fb84fc59c60f9fe7d7102711.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-14T02:44:39+00:00",
+   "category": "research"
+  },
+  {
+   "id": "435f727b8d71",
+   "title": "Unitree представила библиотеку навыков для роботов",
+   "summary": "Unitree представила RobotSkills — открытую библиотеку навыков, с помощью которых роботы компании могут осваивать новые задачи без дообучения модели. В репозитории доступно 18 навыков для 15 типов задач.",
+   "link": "https://habr.com/ru/articles/1119648/?utm_campaign=1119648&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b4/88/91/b488917347d78c6cd90b7b9997f3163d.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-14T02:12:12+00:00",
+   "category": "models"
+  },
   {
    "id": "8f5741f38e62",
    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -4485,28 +4507,6 @@
    "lang": "en",
    "date": "2026-12-09T22:26:39+00:00",
    "category": "business"
-  },
-  {
-   "id": "0a521836f987",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T22:19:32+00:00",
-   "category": "business"
-  },
-  {
-   "id": "151246065bbc",
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-09T21:48:56+00:00",
-   "category": "hardware"
   }
  ]
 }
