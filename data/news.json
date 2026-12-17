@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:05:13.312016+00:00",
+ "updated": "2026-12-17T05:52:55.118603+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,105 @@
   }
  ],
  "items": [
+  {
+   "id": "ec23d6282fc9",
+   "title": "Blacklight: более 1% научных публикаций могут выдавать сгенерированные данные за эмпирические",
+   "summary": "Использование синтетических данных для проверки гипотез не нарушает научную этику в том случае, если авторы сообщают об этом в публикуемом материале.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1121006/?utm_campaign=1121006&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/61/5d/43/615d43261d543f69de7110a39c2e596e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-17T05:50:57+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "43df9399d4e1",
+   "title": "Конец математики какой мы ее знаем",
+   "summary": "Этой осенью меня завалило новостями про то что математики вместе с нейросетями надоказывали кучу всякого важного и решили аж две проблемы тысячелетия.",
+   "link": "https://habr.com/ru/articles/1120816/?utm_campaign=1120816&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/59/34/76/59347691833fbb8b27dce4c5418da7fa.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-17T05:06:53+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ac391d3d7d29",
+   "title": "Ускоряем real-time streaming вместе с ИИ: эволюция go2rtc",
+   "summary": "В этой статье я расскажу о развитии проекта go2rtc — универсального приложения для стриминга видео и аудио в реальном времени с минимальной задержкой — и о том, как на него повлиял бум ИИ.",
+   "link": "https://habr.com/ru/articles/1120992/?utm_campaign=1120992&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b3/e6/0a/b3e60a63497cfee0ce3741e09ba98bac.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-17T05:02:28+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "8f3effcf2166",
+   "title": "Мои ИИ сетап: Antigravty + Codex + DSH Qwen4 36B on Basalt + Deepseek V4.1 Flash + Grok Bot",
+   "summary": "После прочтения заголовка у вас наверняка появился вопрос: ты вообще нормальный? Зачем тебе Qwen и Deepseek? И где клод, ты что, не трушный вайбкодер?",
+   "link": "https://habr.com/ru/articles/1119216/?utm_campaign=1119216&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e8/2a/ca/e82aca3eb46e94feb0de7dc233d90ce0.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-17T05:00:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7ca85bbdf754",
+   "title": "Будущие ИИ-агенты не такие, какие вам кажутся",
+   "summary": "Или как ИИ лишит нас работы … Давайте подумаем, какой ИИ мы хотели бы получить, что он должен делать. И к чему это нас приведёт.",
+   "link": "https://habr.com/ru/articles/1120990/?utm_campaign=1120990&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1120990/5d8b09c5997f5381092dabef59998951/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-17T04:55:52+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "1602d01abd2f",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-17T04:53:24+00:00",
+   "category": "business"
+  },
+  {
+   "id": "f3e2c9251f30",
+   "title": "Анти-AI ОПГ: почему нейросети обманываются и как жить в мире, где всё генерируется",
+   "summary": "В прошлой статье я собрал расцензуренную мультиагентную систему для исследования ее возможностей и ограничений — и по итогу оказалось, что в моих эмуляциях реальности многие, казалось бы, устоявшиеся практики…",
+   "link": "https://habr.com/ru/articles/1121020/?utm_campaign=1121020&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/40/e0/0f/40e00fbde8c81ba4a8bc580f0326bf2e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-17T03:47:47+00:00",
+   "category": "research"
+  },
+  {
+   "id": "624cc6e8f081",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-17T01:09:22+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "5d5f694a8826",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-17T00:21:58+00:00",
+   "category": "policy"
+  },
   {
    "id": "4e8018634f9f",
    "title": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт",
@@ -4408,105 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-12T20:11:00+00:00",
    "category": "policy"
-  },
-  {
-   "id": "f85e9602029e",
-   "title": "Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM-агенте и локальном CPU-only TTS",
-   "summary": "В статье приведен опыт изучения технической литературы через переработку в персональные аудиоуроки, сложность и содержание которых подстраиваются под уровень и потребности слушателя от урока к уроку.",
-   "link": "https://habr.com/ru/articles/1119336/?utm_campaign=1119336&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f4/a7/6f/f4a76f1088cb045accf213df85fa995d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-12T20:09:15+00:00",
-   "category": "models"
-  },
-  {
-   "id": "41ee45211088",
-   "title": "Глава Anthropic назвал объединение ИИ-компаний одним из вариантов контроля над развитием технологии",
-   "summary": "Дарио Амодеи допустил создание единой структуры для ведущих разработчиков ИИ в рамках государственного надзора за отраслью, но усомнился, что такая модель будет полезна рынку и потребителям Глава Anthropic Дарио Амодеи…",
-   "link": "https://www.ixbt.com/news/2026/12/12/glava-anthropic-nazval-obieedinenie-ii-kompanii-odnim-iz-variantov-kontrolia-nad-razvitiem-texnologii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1753766/media-7939264253234abcad4bb65725a9f6fb2ea117d3e733f0922e5a8eb08e9fff26.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-12T19:51:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f857b0e9826c",
-   "title": "«Пусть лошадь думает, у ней башка большая» — пока весь мир советуется с ИИ, глава Anthropic советуется с лошадью",
-   "summary": "Генеральный директор Anthropic Дарио Амодеи (Dario Amodei) признался, что обсуждает важные решения со своей лошадью по кличке Калипсо.",
-   "link": "https://3dnews.ru/1152561",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/12/1152561/1500x500.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-12T19:16:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "1221b6ac4231",
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-12T19:13:02+00:00",
-   "category": "research"
-  },
-  {
-   "id": "93c57acb8064",
-   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-   "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts.",
-   "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-12T18:41:18+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c716b8658c21",
-   "title": "Технологическая сингулярность. День двадцать второй: как у математики забилось сердце",
-   "summary": "20 ноября опубликовали формальное доказательство гипотезы Римана, полученное вместе с Claude и проверенное в Lean.",
-   "link": "https://habr.com/ru/articles/1119304/?utm_campaign=1119304&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cb/e3/4a/cbe34ad499d262e8f4a70cc0909cfab5.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-12T18:28:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2f46df91b6db",
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-12T18:00:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "77edadc1211c",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-12T17:27:55+00:00",
-   "category": "business"
-  },
-  {
-   "id": "be3cd8a1227f",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
-   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-12T17:24:57+00:00",
-   "category": "hardware"
   }
  ]
 }
