@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:38:23.735808+00:00",
+ "updated": "2026-12-18T05:24:08.647714+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 9
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,127 @@
   }
  ],
  "items": [
+  {
+   "id": "f270759c1966",
+   "title": "Я год платила программисту 1С, а потом сама сделала за месяц то, чего ждала от него",
+   "summary": "В конце 2024 года мне понадобилась своя 1С. У меня интернет-магазины, продажи идут в переписке, и типовые конфигурации под это не подходили.",
+   "link": "https://habr.com/ru/articles/1108378/?utm_campaign=1108378&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ef/18/39/ef1839f60d42f322b438e70299922ea9.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T05:13:40+00:00",
+   "category": "other"
+  },
+  {
+   "id": "e86c773126ef",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "summary": "",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-18T05:00:13+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "36696644d7fb",
+   "title": "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
+   "summary": "Apple опубликовала код и веса FLiTo — модели машинного обучения, которая генерирует трёхмерные объекты по одному изображению.",
+   "link": "https://habr.com/ru/articles/1121730/?utm_campaign=1121730&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/74/98/88/749888fb37923ef31188ebb9810ee856.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-18T04:59:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e587a1920828",
+   "title": "Найти, сравнить и купить: ИИ-ассистент «Ави» от «Авито» стал доступен 35 млн пользователей",
+   "summary": "ИИ-помощник помогает подбирать товары, сравнивать предложения и общаться с продавцами Команда «Авито» расширила доступ к ИИ-ассистенту «Ави»: теперь им могут пользоваться 35 млн человек, что соответствует половине…",
+   "link": "https://www.ixbt.com/news/2026/12/18/naiti-sravnit-i-kupit-ii-assistent-avi-ot-avito-stal-dostupen-35-mln-polzovatelei.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1757755/media-60c8ce8897054a1fd2b988b92fecef94295d186c900e4a0f4ba455feab0ba541.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T04:58:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "f03ddf1a14b3",
+   "title": "«Люмен» теперь знает, что вы смотрите, слушаете и читаете: ИИ-компаньон Яндекса стал универсальным",
+   "summary": "ИИ-помощник пересказывает сюжеты сериалов, рассказывает о песнях, помогает выбирать книги Яндекс расширил использование ИИ-компаньона «Люмен»: теперь он доступен в сервисах «Кинопоиск», «Яндекс Музыка» и «Яндекс Книги».",
+   "link": "https://www.ixbt.com/news/2026/12/18/liumen-teper-znaet-cto-vy-smotrite-slusaete-i-citaete-ii-kompanyon-iandeksa-stal-universalnym.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1757745/media-e627513333be7cf2269b913e2993883f58465e94eeb39c6bc297a59543b36257.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T04:46:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "bedffcdb917a",
+   "title": "Смеялся над волнами банов Claude. Пришлось писать патч для Antigravity CLI",
+   "summary": "Лет пятнадцать я писал код руками, и мне это нравилось. Петпроекты почти всегда не стреляли, но куда деваться. Чтобы не сгорать на работе и не застаиваться, я всё время что-то придумывал. До ИИ это было долго.",
+   "link": "https://habr.com/ru/articles/1121718/?utm_campaign=1121718&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1121718/e1aa994fcd36a3777c642167e82acfa2/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T03:26:38+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7d64f885691c",
+   "title": "Промпт вместо профессии? Эффективность программистов в вайбкодинге",
+   "summary": "На примере небольшого, но полноценного веб-сервиса попробую честно ответить на вопрос: нужны ли в вайбкодинге программистское образование и опыт, или хватит толкового человека с хорошей ИИ-моделью?",
+   "link": "https://habr.com/ru/articles/1121714/?utm_campaign=1121714&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/bb/8b/76/bb8b768aae754ef0e7521b575c27d3c4.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T02:33:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "51ece29d8d93",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-18T02:01:55+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "1fd9096066a5",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-18T01:32:25+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7496165dde4f",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-18T01:02:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "efa5a61d9d3c",
+   "title": "Экономика беговой дорожки: что будет, если ИИ оправдает ожидания",
+   "summary": "Две компании внедряют ИИ, обе становятся производительнее — и обе стоят меньше, чем до него. Обычно спрашивают, что будет, если искусственный интеллект не оправдает ожиданий.",
+   "link": "https://habr.com/ru/articles/1121698/?utm_campaign=1121698&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a1/80/4c/a1804c12a82e732c32963b12d6e9fb17.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T00:42:23+00:00",
+   "category": "other"
+  },
   {
    "id": "59f1bf3e6f68",
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -4385,127 +4506,6 @@
    "source": "The Decoder",
    "lang": "en",
    "date": "2026-12-14T15:19:57+00:00",
-   "category": "models"
-  },
-  {
-   "id": "764fda784ae2",
-   "title": "Stack Overflow’s boss insists it isn’t dying",
-   "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar.",
-   "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-14T15:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "0815a2fda898",
-   "title": "Дарио Амодеи стал «Человеком 2026 года» по версии TIME",
-   "summary": "Журнал TIME назвал главу Anthropic Дарио Амодеи «Человеком 2026 года».",
-   "link": "https://habr.com/ru/articles/1119960/?utm_campaign=1119960&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/28/ff/df/28ffdfaeb170ffb1da803640ce64a6a9.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-14T14:36:41+00:00",
-   "category": "other"
-  },
-  {
-   "id": "68d9593f32d9",
-   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-   "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT.",
-   "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-14T14:31:53+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "d3dfdd9901d7",
-   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-   "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks.",
-   "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/meta_logo-2.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-14T14:25:40+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "e39ed59dfab1",
-   "title": "Научные работы про ИИ, агентов и все такое. Октябрь-2026: память, модели и агенты",
-   "summary": "Привет, Хабр! Октябрьских работ об ИИ набралось столько, что в один дайджест они просто не вмещаются.",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1112342/?utm_campaign=1112342&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d4/44/2b/d4442bdc1dfe3e0f9c26db664e5b5701.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-14T13:12:14+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a5b332eed752",
-   "title": "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
-   "summary": "В Google DeepMind представили две новые модели машинного обучения — CANOS‑PST и CANOS‑Switch — которые помогут операторам энергосистем устранять перегрузки в сетях значительно быстрее, чем традиционные инструменты.",
-   "link": "https://habr.com/ru/articles/1119888/?utm_campaign=1119888&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2a/9e/a2/2a9ea22027cb70aeb8fdc55514033aa6.JPG",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-14T13:07:14+00:00",
-   "category": "models"
-  },
-  {
-   "id": "bc70d5d55f0f",
-   "title": "Вышел проект llm.asm — Qwen3.5-9B на обычной флешке ПК с RTX 3090 без Linux, Windows или CUDA",
-   "summary": "Разработчик Алексей Фатеев (aka alesha-pro ) показал возможность работы локальной нейросети при помощи загрузки ПК с USB-накопителя объёмом 16 ГБ.",
-   "link": "https://habr.com/ru/articles/1119886/?utm_campaign=1119886&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/be/33/7b/be337b8309308b478bd27a2d2dbad64e.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-14T12:57:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c1ef8c1715ff",
-   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-   "summary": "When Spirit Airlines went bankrupt, its employees probably didn't expect their workplace emails, messages, and personnel records to become a multimillion-dollar asset.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-14T12:00:59+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "763f7b94f118",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-14T12:00:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "77486fa447ce",
-   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-   "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-   "image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/pass/111226-magatard-forbidden-studios-memes.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-14T12:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "93991448b11a",
-   "title": "[Перевод] Разработка с помощью локальных LLM – наконец-то реальность?",
-   "summary": "Может ли локальная LLM заменить платную подписку на ИИ-ассистента без потери в качестве кода и скорости разработки?",
-   "link": "https://habr.com/ru/companies/otus/articles/1119056/?utm_campaign=1119056&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/32/13/de/3213de1ece4ef9712c72e4c2237c0775.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-14T11:51:07+00:00",
    "category": "models"
   }
  ]
