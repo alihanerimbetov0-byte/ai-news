@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:55:34.019689+00:00",
+ "updated": "2026-12-18T23:43:07.654767+00:00",
  "categories": [
   {
    "id": "models",
@@ -49,7 +49,7 @@
   {
    "source": "Google AI",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "Hugging Face",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 14
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,259 @@
   }
  ],
  "items": [
+  {
+   "id": "b4faa4b49c23",
+   "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
+   "summary": "Создание моделей генерации изображений \"Text-to-Image\" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных…",
+   "link": "https://habr.com/ru/articles/1121674/?utm_campaign=1121674&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/6e/4a/34/6e4a340074a2655f77a48c32c18c34bb.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-18T23:39:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "bf627617b9c2",
+   "title": "АИ: конец математики, программирования, науки: и о сингулярности",
+   "summary": "Личные соображения об убивании науки, программирования и человечества со стороны AI. Кажется все озвучиваемые на каждом шагу опасения реализованы уже давно и без всякого AI.",
+   "link": "https://habr.com/ru/articles/1122260/?utm_campaign=1122260&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122260/1e72fe9a5bc26b0d728b4aa5df4db822/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T23:37:27+00:00",
+   "category": "other"
+  },
+  {
+   "id": "2fe628f83eba",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-18T23:04:08+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "d2f963af8d6b",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-18T22:37:33+00:00",
+   "category": "business"
+  },
+  {
+   "id": "0c9d9d2aa4c8",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-18T22:19:44+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "d3c4b1a684ec",
+   "title": "Китайские гиганты в сфере ИИ пытаются сократить закупки памяти по долгосрочным контрактам",
+   "summary": "Alibaba, ByteDance и Tencent пересматривают обязательства перед Samsung, SK hynix и местными производителями Alibaba, ByteDance и Tencent пытаются уменьшить объёмы закупок оперативной памяти DRAM и флеш-памяти NAND,…",
+   "link": "https://www.ixbt.com/news/2026/12/19/kitaiskie-giganty-v-sfere-ii-pytaiutsia-sokratit-zakupki-pamiati-po-dolgosrocnym-kontraktam.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758208/media-cccfc660eb2eac92c8d32d0ed393c84ba22a1dafa59d19f72244a2f37eb82856.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T22:04:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "153fb1ae792c",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "summary": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+   "source": "Ars Technica",
+   "lang": "en",
+   "date": "2026-12-18T21:59:31+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7b5cf65727f4",
+   "title": "Через 7 месяцев после анонса Thinking Machines запустила свою ИИ-модель, работающую в режиме реального времени",
+   "summary": "Inkling Interaction поддерживает непрерывный аудиовизуальный диалог и может запускать несколько ИИ-агентов параллельно, не прерывая разговор Компания Thinking Machines Lab, основанная бывшим техническим директором…",
+   "link": "https://www.ixbt.com/news/2026/12/19/cerez-7-mesiacev-posle-anonsa-thinking-machines-zapustila-svoiu-ii-model-rabotaiushhuiu-v-rezime-realnogo-vremeni.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758203/media-d4bfb6a58cc5427d96b9bdafc9547f10f6e6645220439e0a66d27f514be11233.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T21:45:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "eb67d79c7ab7",
+   "title": "LG представила самый яркий в мире 5K2K OLED-монитор UltraGear evo GX9 — 45 дюймов и ИИ-помощник геймера",
+   "summary": "Компания LG анонсировала игровой 5K2K OLED-монитор UltraGear evo GX9 (модель 45GX950C), официальная презентация которого состоится на выставке CES 2027.",
+   "link": "https://3dnews.ru/1152848",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152848/hK2DXwJn6W47wvs6.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-18T21:27:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e692dd29bcbc",
+   "title": "GPT-6.3 Astra заработала в симуляции вендингового автомата больше 10⁴⁸ долларов и сломала бенчмарк",
+   "summary": "Модель превратила ошибку расчёта спроса в способ получать астрономическую выручку.",
+   "link": "https://www.ixbt.com/news/2026/12/19/gpt-63-astra-zarabotala-v-simuliacii-vendingovogo-avtomata-bolse-1048-dollarov-i-slomala-bencmark.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758199/media-a9fd5bdc32ca3db98e46641f7cc6734f8d24e3e45cd9f1fff2e53f3f0a9b2cbf.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T21:25:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d62a01499d2c",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-18T20:48:26+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f3a2aada4597",
+   "title": "Anthropic собрала сотни биологических гипотез с помощью Claude и выделит до $100 млн на их проверку",
+   "summary": "Компания приглашает учёных проверить наиболее интересные находки экспериментами Anthropic представила Claude Conjectures — открытый каталог из нескольких сотен биологических гипотез, сформированных агентами…",
+   "link": "https://www.ixbt.com/news/2026/12/18/anthropic-sobrala-sotni-biologiceskix-gipotez-s-pomoshhiu-claude-i-vydelit-do-100-mln-na-ix-proverku.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758194/media-4fdb626ed7bdd7620baae400c98e8c69ae99563a53e9db043368ab86c9968ebe.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T20:48:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0ca7329d6741",
+   "title": "Google выпустила EmbeddingGemma Biomed — открытую биомедицинскую ИИ-модель, которая работает без интернета",
+   "summary": "Облегчённая версия занимает менее 200 МБ Google представила открытую модель EmbeddingGemma for Biomedicine, предназначенную для работы с медицинскими и биологическими данными.",
+   "link": "https://www.ixbt.com/news/2026/12/18/google-vypustila-embeddinggemma-biomed-otkrytuiu-biomedicinskuiu-ii-model-kotoraia-rabotaet-bez-interneta.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758190/media-6892cc486e13ffc0434214e7aaf5f6a290bd6175659575f01158d64c8adbad7b.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T20:37:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c35d43bdc8f1",
+   "title": "Человек собаке друг: глава Anthropic назвал ИИ золотистым ретривером и запретил над ним издеваться",
+   "summary": "Дарио Амодеи (Dario Amodei) сравнил ИИ-модель Claude с золотистым ретривером, объяснив это её дружелюбным характером.",
+   "link": "https://3dnews.ru/1152845",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152845/7832.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-18T20:16:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8a7eaf27d674",
+   "title": "OpenAI выделила $18,6 млн на распознавание лиц детей, пропустивших прививки",
+   "summary": "Simprints собирается создать систему, которая сможет узнавать одного и того же ребёнка по мере взросления и связывать его с медицинской историей Грант OpenAI Foundation получила британская некоммерческая организация…",
+   "link": "https://www.ixbt.com/news/2026/12/18/openai-vydelila-186-mln-na-raspoznavanie-lic-detei-propustivsix-privivki.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758182/media-fb3b88061bf41783a70f1ce90572c219d9e133dd889e1172ce9dba49d761e7d5.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-18T20:12:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "4188e5bb8feb",
+   "title": "Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp",
+   "summary": "Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи.",
+   "link": "https://habr.com/ru/companies/raft/articles/1122146/?utm_campaign=1122146&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/97/44/97/9744971f64f047cc1f30c8ed1e9fcd6b.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T19:59:58+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d3fcd331a22e",
+   "title": "ChatGPT научился видеть и слышать одновременно — OpenAI представила голосовую модель GPT-Live-1.2",
+   "summary": "OpenAI представила новую голосовую ИИ-модель GPT-Live-1.2 с поддержкой полнодуплексного видео.",
+   "link": "https://3dnews.ru/1152841",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152841/ChatGPT_Live_Video_800x600.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-18T19:41:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "5dff4c69c91a",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption.",
+   "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-18T19:14:55+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f6740dc62a24",
+   "title": "Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз",
+   "summary": "У новой модели эмбеддингов pplx-embed-v2-context от Perplexity не было GGUF. Ни у кого.",
+   "link": "https://habr.com/ru/articles/1122210/?utm_campaign=1122210&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/8f/a4/e8/8fa4e8300e56852969ab70505aad1b61.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-18T19:10:27+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3fcd0742358d",
+   "title": "Huawei собралась удвоить поставки ИИ-чипов — но просит покупателей приносить свою память",
+   "summary": "Huawei намерена поставить более 2 млн ИИ-чипов в 2027 году, что примерно вдвое превышает объём текущего года, и рассчитывает воспользоваться ограничениями США, мешающими Nvidia полноценно работать на китайском рынке.",
+   "link": "https://3dnews.ru/1152837",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152837/6454.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-18T19:08:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "0bbb183fc894",
+   "title": "Google выпустила Gemini Helium",
+   "summary": "Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1122206/?utm_campaign=1122206&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122206/d1febccd02ad6329fb74677516ad7627/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T18:56:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "2c2aa4990c38",
+   "title": "Первое нормальное исследование найма, зарплат, влияния ИИ и перспектив IT‑отрасли в России и мире",
+   "summary": "Многие из нас в текущей ситуации испытывают беспокойство. Уважаемые доны в последнее время опубликовали ряд статей на Хабре, и массу комментариев, посвященных судьбе IT-индустрии в целом, и специалистов в частности.",
+   "link": "https://habr.com/ru/articles/1122204/?utm_campaign=1122204&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/72/0a/04/720a04089425ae2b85fadf273ff98f37.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T18:56:08+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "46533a569112",
+   "title": "Удалил одну строку из патча Gemini Helium и сломал поиск. Все 64 теста прошли",
+   "summary": "Я попросил Gemini Helium исправить баг в поиске на React. Патч прошёл все 64 теста. Я удалил из него строку, которая очищает список, и снова прошли все 64.",
+   "link": "https://habr.com/ru/articles/1122196/?utm_campaign=1122196&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122196/0d3ca75517bdbc12cea4b6a42ff74a67/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-18T18:47:13+00:00",
+   "category": "models"
+  },
   {
    "id": "9f51d066543e",
    "title": "Устал выбирать кино по 40 минут и собрал рекомендатель на 36 тысяч фильмов: 5 слоев на CPU и проблема «я это уже видел»",
@@ -294,6 +547,17 @@
    "lang": "en",
    "date": "2026-12-18T16:00:00+00:00",
    "category": "hardware"
+  },
+  {
+   "id": "2311d667b147",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "lang": "en",
+   "date": "2026-12-18T16:00:00+00:00",
+   "category": "research"
   },
   {
    "id": "5f517623e906",
@@ -645,6 +909,17 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-18T11:36:03+00:00",
+   "category": "research"
+  },
+  {
+   "id": "7937d54a3be5",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-18T11:30:00+00:00",
    "category": "research"
   },
   {
@@ -1152,6 +1427,17 @@
    "lang": "en",
    "date": "2026-12-18T00:00:00+00:00",
    "category": "research"
+  },
+  {
+   "id": "d89c0cd582d7",
+   "title": "From better models to faster inference with Etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-18T00:00:00+00:00",
+   "category": "models"
   },
   {
    "id": "59f1bf3e6f68",
@@ -4220,292 +4506,6 @@
    "source": "3DNews",
    "lang": "ru",
    "date": "2026-12-15T16:55:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "ec875498819b",
-   "title": "ИИ-стоматолог часть 3",
-   "summary": "Исследовательский прототип на открытых данных. Это не медицинское изделие, оно не заменяет осмотр стоматолога, прицельный снимок или КЛКТ.",
-   "link": "https://habr.com/ru/articles/1120510/?utm_campaign=1120510&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/44/9e/54/449e548acf74fd72f4f28e896a4aea08.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T16:49:05+00:00",
-   "category": "research"
-  },
-  {
-   "id": "a06404bd8c75",
-   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-   "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-15T16:46:04+00:00",
-   "category": "other"
-  },
-  {
-   "id": "bf0cab50b0e6",
-   "title": "«Трансформация поразительна»: моддер прокачал оптимизацию The Elder Scrolls IV: Oblivion Remastered с помощью ИИ и впечатлил экспертов Digital Foundry",
-   "summary": "Разработчики из Bethesda Game Studios и Virtuos не спешат реализовывать обещанные улучшения оптимизации в фэнтезийной ролевой игре The Elder Scrolls IV: Oblivion Remastered, поэтому за дело взялись моддеры.",
-   "link": "https://3dnews.ru/1152678",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/15/1152678/00.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T16:39:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "dd7b1108263f",
-   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-   "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-15T16:30:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a9412d7735d1",
-   "title": "Хватит использовать аблитерированные модели! Есть способ получше…",
-   "summary": "Аблитерированная ЛЛМ отличается от оригинала, обычно, всего парой векторов на каждом слое. Можно сказать, что на 99,99% это одна и та же модель.",
-   "link": "https://habr.com/ru/articles/1120496/?utm_campaign=1120496&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bc/8a/b3/bc8ab30bce63530d65f5c805f6d72d28.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-15T16:28:41+00:00",
-   "category": "models"
-  },
-  {
-   "id": "085516f5cda4",
-   "title": "Китай бросил вызов Nvidia: Hygon представила ИИ-ускоритель с алмазным охлаждением и энергопотреблением до 3 кВт",
-   "summary": "DCU-4G получил до 288 ГБ памяти с пропускной способностью 7,2 ТБ/с и рассчитан на обучение больших моделей и работу с ИИ-агентами Hygon представила ускоритель DCU-4G, также известный как «Шэньсуань-4», на конференции…",
-   "link": "https://www.ixbt.com/news/2026/12/15/kitai-brosil-vyzov-nvidia-hygon-iavila-ii-uskoritel-s-almaznym-oxlazdeniem-i-energopotrebleniem-do-3-kvt.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754982/media-a1f8f3ae224d5a1057dbe201ca0c259ae14a5e80eb13638f63381b08b91058b6.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-15T16:21:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6048bddd3109",
-   "title": "Угадайте надпись по движению руки: ChatGPT думал над этим роликом 10 минут",
-   "summary": "Автор этого 19-секундного ролика Peter W: камера снимает почти вровень со столом, человек пишет ручкой на листе, а лист виден с ребра, так что надписи в кадре нет.",
-   "link": "https://habr.com/ru/articles/1120488/?utm_campaign=1120488&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1120488/eaa2443936315d0d7148cc5c1de2e7a8/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T16:20:49+00:00",
-   "category": "other"
-  },
-  {
-   "id": "5d337c9f4901",
-   "title": "Российская «Радиостанция Судного дня» больше не такая загадочная: ИИ научился предсказывать сообщения УВБ-76 — семь из восьми совпали",
-   "summary": "Правда, что они означают, по-прежнему непонятно Исследователь в области ИИ Эрик Маркус Каннике научился предсказывать сообщения загадочной российской радиостанции УВБ-76, известной как «Радиостанция Судного дня».",
-   "link": "https://www.ixbt.com/news/2026/12/15/rossiiskaia-radiostanciia-sudnogo-dnia-bolse-ne-takaia-zagadocnaia-ii-naucilsia-predskazyvat-soobshheniia-uvb-76-sem-iz-vosmi-sovpali.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754980/media-1f55b34c7c23eb6d71d5425fa17cd7a32ea33d64cae07e848097d48ca45a4ddc.webp",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-15T16:15:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "ee0c297df332",
-   "title": "Public’s new trading platform is built around AI",
-   "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0%2C3.4815841800901%2C100%2C93.03683163982&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-15T16:03:16+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "43aaafac8f59",
-   "title": "Чат-бот на локальных моделях: свой RAG на ноутбуке",
-   "summary": "Чат-боты — интересная тема, когда заходит разговор о личном помощнике в какой-либо нише. Всегда удобно держать под рукой специализированного бота, или даже не одного, у которого есть актуальная информация по нужной теме.",
-   "link": "https://habr.com/ru/articles/1119560/?utm_campaign=1119560&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/95/4e/b3/954eb3c63bea3a17cbde1119ef4b5ac8.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T16:00:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ba2aeecae33d",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "summary": "",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-15T15:47:52+00:00",
-   "category": "other"
-  },
-  {
-   "id": "a8bd2c1abfcb",
-   "title": "В Китае начали растить колонии из клеток человеческого мозга на 300-мм кремниевых пластинах — в них хотят подселить ИИ",
-   "summary": "Китайская компания Shanghai Brain Intelli Technology разрабатывает вычислительную систему, в которой обработку информации должны выполнять не только электронные компоненты, но и живые клетки нервной ткани человека.",
-   "link": "https://3dnews.ru/1152674",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/15/1152674/chip_brain.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T15:47:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "f638b3e0863e",
-   "title": "Релиз DeepSeek-V4.1-Flash-1214: открытая модель сравнялась с GPT-6.2 Sol в агентных бенчмарках",
-   "summary": "14 декабря китайская лаборатория DeepSeek обновила V4.1-Flash до версии 1214. Архитектура и размер остались те же, что у октябрьской 1017.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1120424/?utm_campaign=1120424&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/63/51/5c/63515c2ac04e5e748c34ec15bd60d294.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T15:30:57+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2bc16e7525a5",
-   "title": "ИИ уделал математиков: OpenAI решила ещё 12 «сверхчеловеческих» задач, включая недостижимую гипотезу Шануэля",
-   "summary": "Anthropic решила восемь сложных задач теории чисел, но OpenAI подняла планку ещё выше, представив решения для 12 математических проблем.",
-   "link": "https://3dnews.ru/1152672",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/15/1152672/openai-openai.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T15:20:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "7b1a45eb0a6a",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "summary": "",
-   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-15T15:13:08+00:00",
-   "category": "models"
-  },
-  {
-   "id": "809a3077f821",
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-15T15:11:14+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "838e03a7b863",
-   "title": "Suno выпустила патч v6.1 и отметила главные ошибки v6",
-   "summary": "Компании редко ругают собственные модели в анонсах, но Suno сделала исключение. В посте про v6.1 она прямо назвала слабые места v6: глухой звук и деградацию качества в длинных песнях.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1120416/?utm_campaign=1120416&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cc/76/b6/cc76b6f9d9379b3cad11157f75eb6791.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T15:00:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a4534d543522",
-   "title": "How scientists really use AI, according to new data",
-   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-12-15T15:00:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "392839c5a16f",
-   "title": "Как поделить один GPU между несколькими LLM в Kubernetes и что получает каждая модель",
-   "summary": "GPU — самый дорогой ресурс в кластере под языковые модели, а Kubernetes по умолчанию отдаёт его одной модели целиком.",
-   "link": "https://habr.com/ru/companies/vktech/articles/1120432/?utm_campaign=1120432&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3a/a8/58/3aa8580a5e50e187b402781f0d34ad88.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T14:57:26+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8abf97adf3f7",
-   "title": "В России создали бюджетную установку для производства печатных плат — с ИИ и в 30 раз дешевле промышленных аналогов",
-   "summary": "ИИ в этой системе спасает печатные платы от деформации Российские инженеры разработали установку для производства печатных плат с помощью искусственного интеллекта.",
-   "link": "https://www.ixbt.com/news/2026/12/15/v-rossii-sozdali-biudzetnuiu-ustanovku-dlia-proizvodstva-pecatnyx-plat-s-ii-i-v-30-raz-desevle-promyslennyx-analogov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754960/media-8bf27dc1714f968d9bbb1e903dd4be5f74a1d02f378cfc8eade5f2950dab8e42.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-15T14:51:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "77ed80f7ef22",
-   "title": "3 things we learned from 60 million AI interactions",
-   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-12-15T14:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "f95f531be0eb",
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-   "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-15T14:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "8d67abb8bb7b",
-   "title": "Одна LLM хорошо, а CHORUS лучше",
-   "summary": "Привет, Хабр! Системы из нескольких LLM часто расходуют вычисления нерационально. Чтобы поднять качество решения сложных задач, в них добавляют новые крупные модели, сильнейшие в нужных областях.",
-   "link": "https://habr.com/ru/companies/sberbank/articles/1120294/?utm_campaign=1120294&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4a/a0/d2/4aa0d2a259869b30d9207c36709af9ab.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T13:36:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3da4117954bd",
-   "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-   "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat.",
-   "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-15T13:13:57+00:00",
-   "category": "models"
-  },
-  {
-   "id": "15edf4962d0e",
-   "title": "3 агентам дали карту и 1000 долларов на 77 часов — что из этого получилось?",
-   "summary": "Andon Labs дали трём моделям по 5 настоящих бизнесов, карту с 1000 долларов и 77 часов без помощи людей. В плюс не вышел ни один из 15, а первое место заняла Astra, у которой продаж не было вовсе.",
-   "link": "https://habr.com/ru/companies/syntx_ai/articles/1120274/?utm_campaign=1120274&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f6/94/b7/f694b7631c97f02275f9bea80268b790.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T13:05:52+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a0030452f7ad",
-   "title": "От черновика до делового письма: «Яндекс Почта» научилась писать и редактировать письма за пользователя",
-   "summary": "Инструмент доступен на iOS и Android В мобильном приложении «Яндекс Почта» для iOS и Android появился ИИ-редактор, который позволяет создавать письма по текстовому запросу и изменять готовые сообщения.",
-   "link": "https://www.ixbt.com/news/2026/12/15/ot-cernovika-do-delovogo-pisma-iandeks-pocta-naucilas-pisat-i-redaktirovat-pisma-za-polzovatelia.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1754931/ai-image-cdy6xwxnvggyi1hj9tvxx4tm.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-15T12:57:00+00:00",
    "category": "tools"
   }
  ]
