@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:05:50.183378+00:00",
+ "updated": "2026-12-19T21:19:04.336187+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 10
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,160 @@
   }
  ],
  "items": [
+  {
+   "id": "91f13ab19f20",
+   "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
+   "summary": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom.",
+   "link": "https://habr.com/ru/articles/1122494/?utm_campaign=1122494&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/0f/dd/a5/0fdda57b02b0578073e8fd41f2185150.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-19T20:57:26+00:00",
+   "category": "other"
+  },
+  {
+   "id": "7fb9eacc5ff4",
+   "title": "Работа в эру ИИ? Please…",
+   "summary": "Навеяно статьей https://habr.com/ru/articles/1122204/ - пунктом про ответственность В статье хочется порассуждать о стратегиях и ощущениях об отрасли. Как правило, статистика подхватывает тренды чуть позже.",
+   "link": "https://habr.com/ru/articles/1122380/?utm_campaign=1122380&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/9c/de/3c9cde02b4ed68a85376ed36ebc47ea5.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T20:49:54+00:00",
+   "category": "other"
+  },
+  {
+   "id": "ec58ed4a7e9c",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-19T20:43:28+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "951c5e31a441",
+   "title": "США хотят поручить ИИ управление самолётами на больших высотах",
+   "summary": "Американские авиационные власти обсуждают переход от ИИ-подсказок диспетчерам к автоматическому управлению воздушным движением, при котором люди будут вмешиваться только в нестандартных ситуациях Федеральное авиационное…",
+   "link": "https://www.ixbt.com/news/2026/12/19/ssa-xocet-porucit-ii-upravlenie-samoletami-na-bolsix-vysotax.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758540/media-8c7ac942c2773cd5b88993b2d992303d1883fb12b22390a5cab3252271343592.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-19T20:34:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a064e7997338",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-19T20:05:57+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "3944662c9509",
+   "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
+   "summary": "Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom.",
+   "link": "https://habr.com/ru/articles/1122478/?utm_campaign=1122478&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/61/55/42/6155426b4ca42df993fd6b940d7f2b54.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T19:18:13+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "aa986b4f75c6",
+   "title": "Решение сложных задач доступными локальными моделями (возможно?)",
+   "summary": "AI для многих из нас стал повседневным инструментом, важным помощником, который всегда под рукой. Он упрощает жизнь и в чём-то даже даёт нам тот самый «режим Бога».",
+   "link": "https://habr.com/ru/articles/1122472/?utm_campaign=1122472&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a2/1f/da/a21fda01d8a7b593247270915cdb6ae9.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T19:09:57+00:00",
+   "category": "models"
+  },
+  {
+   "id": "24f442b312c0",
+   "title": "mitnc — лицензия против Anthropic&Co",
+   "summary": "Сегодня 19 декабря 2026, несколько часов назад была опубликована лицензия. Я сам ходил с подобными мыслями ещё несколько месяцев. Обсуждал тогда с коллегами, проблему open source и т.н. \"ai\"— бума кодогенерации.",
+   "link": "https://habr.com/ru/articles/1122464/?utm_campaign=1122464&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122464/8d99aab3f655b4bc6c9e69f0630e3984/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T18:55:06+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4417cffe3107",
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions.",
+   "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-19T18:46:58+00:00",
+   "category": "research"
+  },
+  {
+   "id": "3267d149cc25",
+   "title": "Справка llama.cpp: параметры сэмплирования (sampling params)",
+   "summary": "Внимание: это не мануал и не подробное руководство по всем возможностям и способам работы с llama.cpp.",
+   "link": "https://habr.com/ru/articles/1114766/?utm_campaign=1114766&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/85/9f/2e/859f2ef24e1fac1395d5950eb72f40b9.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T18:23:36+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e0ddf25fc4b2",
+   "title": "[Перевод] Редакторы задолбались: манифест против ИИ в научных публикациях",
+   "summary": "Перевод редакционной статьи журнала Learning, Media and Technology, где описываются проблемы, с которыми сталкивается гуманитарный журнал, заваленный \"научными\" ИИ-рукописями, и разные проблемы, вызванные массовым…",
+   "link": "https://habr.com/ru/articles/1122458/?utm_campaign=1122458&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/43/e5/c6/43e5c6445546defd8279c49b877f7824.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T18:03:16+00:00",
+   "category": "research"
+  },
+  {
+   "id": "f0a0a10bbf34",
+   "title": "Как проверить, поможет ли GPT-6.3 Astra найти момент ошибки по звуку",
+   "summary": "В записи экрана из баг-репорта слышен сигнал ошибки, но форма выглядит как обычно. Предлагаю проверить, поможет ли звуковая дорожка точнее определить, когда произошёл сбой.",
+   "link": "https://habr.com/ru/articles/1122434/?utm_campaign=1122434&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122434/c09b8a117804854c48d76bf93738d6e1/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T17:56:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3009c41020b9",
+   "title": "Почему бенчмарки LLM обманчивы, но смотреть в них всё равно надо",
+   "summary": "Одни чуть ли не молятся на бенчмарки, другие считают их чуть ли не бесполезными. Лично я в них регулярно заглядываю.",
+   "link": "https://habr.com/ru/articles/1122454/?utm_campaign=1122454&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/06/20/8c/06208ca7e31fe414c1c80a51ca3de1d6.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T17:53:09+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7baa20f6594e",
+   "title": "Paradox Interactive принуждает сотрудников использовать ИИ в разработке, угрожая «последствиями» за отказ",
+   "summary": "Издательство игр Paradox Interactive, несмотря на прошлые нейросетевые скандалы, продолжает усердно внедрять искусственный интеллект в процессы разработки игр.",
+   "link": "https://3dnews.ru/1152865",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/19/1152865/HeaderArt.jpeg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-19T17:31:00+00:00",
+   "category": "other"
+  },
   {
    "id": "ddab26a0661d",
    "title": "Локальный ИИ-сервер на V100. Собирание шишек",
@@ -4353,160 +4507,6 @@
    "lang": "en",
    "date": "2026-12-16T12:15:53+00:00",
    "category": "other"
-  },
-  {
-   "id": "f46a56efbf2e",
-   "title": "Nvidia представила открытую ИИ-модель принятия решений Nemotron 3.5 Decision",
-   "summary": "Nvidia присоединилась к числу технологических компаний, которые выпускают ИИ-модели принятия решений, — компания представила Nemotron 3.5 Decision. Открытая настраиваемая модель имеет размер 8 млрд параметров.",
-   "link": "https://3dnews.ru/1152716",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152716/nemotron.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T12:05:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "91d0dd82b0c3",
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee.",
-   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-16T12:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "07895c5580e4",
-   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-   "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
-   "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-   "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-16T11:45:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "704bfb02910a",
-   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-   "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases.",
-   "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/chatbot-eraser-memory-nano-banana-3.webp",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-16T11:42:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b9f83824661d",
-   "title": "В Токио появился первый в мире отдел из ИИ‑сотрудников",
-   "summary": "В декабре 2026 года компания NEC открыла в Японии новый операционный центр, в котором под управлением людей работают около 200 «сотрудников» на базе искусственного интеллекта.",
-   "link": "https://habr.com/ru/articles/1120766/?utm_campaign=1120766&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/fa/63/eb/fa63eb51efa424e900fa5e80b67f1283.JPG",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T11:37:43+00:00",
-   "category": "other"
-  },
-  {
-   "id": "466c26b8dc63",
-   "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-   "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-   "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-   "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-16T11:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "45fedc00a4ca",
-   "title": "Появился компьютерный червь, который охотится на ИИ-агентов — AI-Hulud заражает инструкции для нейросетей",
-   "summary": "Эксперты в области кибербезопасности из компании Air Security описали новый самовоспроизводящийся компьютерный вирус, который называется AI-Hulud — его целью являются пишущие компьютерный код ИИ-агенты.",
-   "link": "https://3dnews.ru/1152715",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152715/worm.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T10:26:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "c6816b738b70",
-   "title": "Мы предсказуемы или одинаковы? Что показывают ИИ-клоны из Stanford, Pew, Toubia и NN/g",
-   "summary": "Если вы заказываете опросы, тестируете интерфейсы или собираете обратную связь от клиентов, скоро вам предложат «цифровых двойников» вместо живых людей. Вместе с ними придёт фраза «клон совпадает с человеком на 87%».",
-   "link": "https://habr.com/ru/companies/syntx_ai/articles/1120706/?utm_campaign=1120706&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b2/1a/89/b21a89d7b49c0f854487ce520977d655.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T10:12:33+00:00",
-   "category": "other"
-  },
-  {
-   "id": "b941e00fdc6e",
-   "title": "Синтез речи в браузере без сервера: семь голосов за два дня, от speechSynthesis до клонирования",
-   "summary": "Я сделал на своём сайте комнату практики, где интервьюер спрашивает голосом и слушает ответ. Сервера за этим нет: модель, распознавание и синтез речи работают в браузере.",
-   "link": "https://habr.com/ru/articles/1120712/?utm_campaign=1120712&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1120712/8e8e8e45aaf80002bb36c4429daf117f/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T09:49:56+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1be180f4e74e",
-   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track.",
-   "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-16T09:08:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "be2d21a8abe2",
-   "title": "ОПГ по всему миру открыли охоту на GPU-серверы и ИИ-чипы — грузы крадут прямо во время доставки",
-   "summary": "Организованные преступные группировки по всему миру реализуют сложные схемы, проводят налёты и совершают кражи дорогого технологического оборудования.",
-   "link": "https://3dnews.ru/1152710",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152710/truck.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T09:05:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "13ef7d61c42b",
-   "title": "От планов до звонков: Яндекс разрешил всем бесплатно пользоваться ИИ-агентом «Алисы AI» под Новый год",
-   "summary": "Для работы агента начислят бесплатные кванты С 16 декабря 2026 года Яндекс на месяц предоставит всем жителям России бесплатный доступ к персональному ИИ-агенту «Действуй!» на базе «Алисы AI».",
-   "link": "https://www.ixbt.com/news/2026/12/16/ot-planov-do-zvonkov-iandeks-razresil-vsem-besplatno-polzovatsia-ii-agentom-alisy-ai-pod-novyi-god.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755143/ai-image-wxub514xnkq01ymhx5b2jxgs.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T09:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "852af77a441b",
-   "title": "«ГигаЧат» проведёт экскурсию по фото: ИИ-гид Сбера дебютировал в Третьяковской галерее",
-   "summary": "ИИ-гид распознаёт произведения искусства по фото, объясняет замысел художников и обращает внимание на скрытые детали В «ГигаЧате» появился режим ИИ-гида, который помогает знакомиться с произведениями искусства.",
-   "link": "https://www.ixbt.com/news/2026/12/16/gigacat-provedet-ekskursiiu-po-foto-ii-gid-sbera-debiutiroval-v-tretiakovskoi-galeree.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755294/media-0f2de7929d83f6f847ec570bcac185b917d156595a44dcc937d5798f1a45db6d.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T08:56:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "1c9f27d9bf0a",
-   "title": "От мультиков до соцсетей: ИИ-защита МТС растёт вместе с ребёнком",
-   "summary": "Система сама подбирает ограничения для детей от 1 года до 17 лет, постепенно открывая доступ к новым типам ресурсов Оператор МТС запустил в сервисе «Безопасный интернет» умную фильтрацию сайтов с учётом возраста…",
-   "link": "https://www.ixbt.com/news/2026/12/16/ot-multikov-do-socsetei-ii-zashhita-mts-rastet-vmeste-s-rebenkom.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755289/media-717eccf651a46bbc7b4251cb299850c3aaab5667660c34651643c251d12fa862.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T08:39:00+00:00",
-   "category": "tools"
   }
  ]
 }
