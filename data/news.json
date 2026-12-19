@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:08:31.231103+00:00",
+ "updated": "2026-12-19T17:05:50.183378+00:00",
  "categories": [
   {
    "id": "models",
@@ -49,7 +49,7 @@
   {
    "source": "Google AI",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "Hugging Face",
@@ -59,7 +59,7 @@
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "source": "OpenAI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 12
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,259 @@
   }
  ],
  "items": [
+  {
+   "id": "ddab26a0661d",
+   "title": "Локальный ИИ-сервер на V100. Собирание шишек",
+   "summary": "История сборки домашнего ИИ-сервера на Tesla V100 и кросс-плате SXM2 с NVLink на четыре карты.",
+   "link": "https://habr.com/ru/articles/1122430/?utm_campaign=1122430&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ce/71/f6/ce71f62b033fdb8d693a146fb7b5bd1f.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-19T16:53:33+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5e8be1649e5c",
+   "title": "65M параметров и 26 tok/s на голой ESP32-S3 (8 МБ Flash, 2 МБ PSRAM)",
+   "summary": "Недавно по техно-новостям разошлась история про проект esp32-ai ( slvDev ), где на микроконтроллере ESP32-S3 (16 МБ Flash, 8 МБ PSRAM) удалось запустить офлайн-LLM на 28.9M параметров со скоростью ~9.5 tok/s .",
+   "link": "https://habr.com/ru/articles/1122426/?utm_campaign=1122426&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9a/06/aa/9a06aac3576b06c8f65b84348d1c2528.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-19T16:46:53+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d474d0fc1731",
+   "title": "Python обучает, Rust решает: ML-сервис без Python в рантайме",
+   "summary": "Не так давно в одном телеграм-канале увидел дискуссию: можно ли использовать Rust в ML? Я был в недоумении — в машинном обучении почти всегда используют Python. Звучало как смелый эксперимент, и я решил проверить сам.",
+   "link": "https://habr.com/ru/articles/1122424/?utm_campaign=1122424&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a6/58/fd/a658fd59b5dae1e3f2aedeb900b4a788.webp",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-19T16:35:15+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "ae52c73fe72a",
+   "title": "Как мне сорвало башню от вайбкодинга",
+   "summary": "Последние 2 месяца уходящего 2026 года мне пришлось провести в командировках между Москвой и Мумбаем.",
+   "link": "https://habr.com/ru/articles/1122414/?utm_campaign=1122414&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7b/99/e7/7b99e71c8882a61359206ea85dc5f986.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T16:20:38+00:00",
+   "category": "other"
+  },
+  {
+   "id": "7a2335ec4af9",
+   "title": "Китай, США и РФ: кто выиграет гонку ИИ, демократия или тирания",
+   "summary": "Что, если гонку ИИ выиграет не тот, у кого больше чипов, а тот, кто способен исполнить совет машины, даже когда он бьёт по своим?",
+   "link": "https://habr.com/ru/articles/1122402/?utm_campaign=1122402&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/72/8b/ea/728bea7b007a6829684f403f5ee4f326.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T15:53:47+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "290e73483c73",
+   "title": "Отдал свой голосовой чат ИИ‑пентестеру на выходные. Он нашел 24 дыры",
+   "summary": "Летом я написал статью про свой голосовой чат Void с громким заголовком: «невозможно прослушать». Дошли руки проверить, насколько это правда, и я отдал его на растерзание агентской системе для пентеста.",
+   "link": "https://habr.com/ru/articles/1122282/?utm_campaign=1122282&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/80/57/d2/8057d250db82cc4b1ecca9290d74bf34.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T15:30:24+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "2f7c71f15240",
+   "title": "Зачем второй инженер, если агенты уже пишут и код, и тесты?",
+   "summary": "Раньше, пока мы писали код, сама среда заставляла остановиться и спросить: а правильное ли решение я вообще реализую? Теперь агент может написать код и тесты раньше, чем вы успеете задать этот вопрос.",
+   "link": "https://habr.com/ru/articles/1122166/?utm_campaign=1122166&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1f/46/f4/1f46f4c33e42d80e6e667124fe31381f.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T15:16:23+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "62ac0a4ffafc",
+   "title": "The year AI got better, and the backlash got worse",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-19T15:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b7ec5f09b0d6",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen.",
+   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-19T14:30:32+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "8a9431d12cba",
+   "title": "Anthropic создала язык программирования Rattle, чтобы заставить ИИ доказывать корректность своего кода",
+   "summary": "В Anthropic считают, что в будущем большую часть программного кода будут писать большие языковые модели.",
+   "link": "https://3dnews.ru/1152862",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/19/1152862/code.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-19T14:25:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a08493666aee",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code.",
+   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-19T14:17:14+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e6d959b1ae83",
+   "title": "Of course AI can’t make GTA VI",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-19T14:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "082ea9fe047c",
+   "title": "Как превратить книгу в ИИ-агента, который применяет её идеи к вашим задачам",
+   "summary": "Папа всегда говорил мне: «Если хочешь разобраться в чём-то, просто прочитай несколько книг на эту тему». Я всегда следовал этому принципу.",
+   "link": "https://habr.com/ru/articles/1122382/?utm_campaign=1122382&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c5/04/71/c504717c649a35df59431d6aa6926355.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T13:58:26+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "187454c1eb0e",
+   "title": "BB изнутри и снаружи: зачем нужна открытая IDE для агентов",
+   "summary": "К нашему 2026 году все популярнее становятся мультиагентные системы. В одном терминале правит код Claude Code, во втором Codex гоняет тесты, где-то рядом открыт Cursor со своим агентом, Gemini CLI подхватывает мелочи.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1122376/?utm_campaign=1122376&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/15/c5/64/15c56489d75a61f96e9f7312adf197e1.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T13:37:04+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6bc60fe02965",
+   "title": "В Anthropic задумались о зарплате для Claude — а то вдруг ИИ окажется злопамятным?",
+   "summary": "В Anthropic задумались о том, какие моральные обязательства возникнут у компании перед собственными ИИ-моделями, если однажды те обретут сознание.",
+   "link": "https://3dnews.ru/1152859",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/19/1152859/657454.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-19T13:25:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d6fff7f9a8ca",
+   "title": "Уже доказано, что ИИ скоро заменит 21 фундаментальную профессию (кликбейт)",
+   "summary": "Аналитики Нациаонального австралийского центра исследования искуственного интеллекта (Australian National Centre for Artificial Intelligence Research) завершили проведение масштабного исследования о том, какие профессии…",
+   "link": "https://habr.com/ru/articles/1122370/?utm_campaign=1122370&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/21/c0/7f/21c07f3c8c3fe18ea24d161514797bd7.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T13:21:11+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "9a2d734e253b",
+   "title": "[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен",
+   "summary": "Как доверить ИИ-агентам работу с инфраструктурой и при этом сохранить контроль над продакшеном?",
+   "link": "https://habr.com/ru/companies/otus/articles/1116068/?utm_campaign=1116068&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/55/34/ad/5534addd5d326da03e4bc33ab57da001.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T13:12:14+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "a547b149ff56",
+   "title": "Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS",
+   "summary": "«А у кого остался скрипт, которым мы в прошлый раз собирали отчёт?» Пока вы ищете старый скрипт в переписке, AI-агент успевает написать новый. Допустим, для проверки вы запускаете его на той же выгрузке из трекера.",
+   "link": "https://habr.com/ru/articles/1122154/?utm_campaign=1122154&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/19/ef/b9/19efb9a15d6a6d5241ce5406d3ffa1c5.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T13:06:34+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "628588c4c4ef",
+   "title": "Our favorite Installer things of 2026",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world.",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-19T13:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "45e0d3d1be6c",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+   "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-19T13:00:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "d4909f13ef0c",
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd.",
+   "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-19T12:48:12+00:00",
+   "category": "research"
+  },
+  {
+   "id": "952f743ac140",
+   "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+   "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work.",
+   "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/revelen.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-19T12:41:16+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5d131f4af277",
+   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+   "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure.",
+   "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-19T12:31:48+00:00",
+   "category": "policy"
+  },
   {
    "id": "6b252eff9784",
    "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
@@ -4254,259 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-16T08:39:00+00:00",
    "category": "tools"
-  },
-  {
-   "id": "58e8fbbd7e83",
-   "title": "Google представила лучшую ИИ-модель принятия решений Gemini Decision 2",
-   "summary": "Google сообщила о выходе ИИ-модели принятия решений Gemini Decision 2.",
-   "link": "https://3dnews.ru/1152708",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152708/decision_1.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T08:02:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d9a66fcc9191",
-   "title": "Как IBM стала «патентным крестным отцом» для Anthropic и ее Claude",
-   "summary": "Не так давно Anthropic провела свое распиаренное IPO, которое превратило основателей компании и ее сотрудников в миллиардеров.",
-   "link": "https://habr.com/ru/companies/onlinepatent/articles/1120650/?utm_campaign=1120650&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1e/16/7e/1e167e409a5be1231ee12a8048c9e3cd.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T07:36:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b0328ee8b9d1",
-   "title": "Память DRAM подорожает ещё на 30 %, прежде чем начнёт дешеветь — аналитики рассказали, когда это случится",
-   "summary": "Бум искусственного интеллекта разогнал цены на оперативную память до рекордных высот, но эта гонка может обернуться избытком чипов уже через пару лет.",
-   "link": "https://3dnews.ru/1152706",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152706/skhynix.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T07:00:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "eab0aa6673a7",
-   "title": "180 Гц и новый голубой субпиксель. Представлен телевизор LG Quad Color Micro RGB AI",
-   "summary": "Новая флагманская модель получила процессор Alpha 11 AI Processor 27 LG Electronics досрочно показала флагманский телевизор 2027 модельного года — Quad Color Micro RGB AI (MRGB99).",
-   "link": "https://www.ixbt.com/news/2026/12/16/180-gc-i-novyi-goluboi-subpiksel-predstavlen-televizor-lg-quad-color-micro-rgb-ai.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755170/media-1d919f816082fba22fe4260f9f4057654ade35ab7d975a21a88518d6a17286b1.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T06:18:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2b1f658e3c56",
-   "title": "С --cpus 2 llama.cpp, PyTorch и ONNX Runtime взяли по 24 потока: llama.cpp генерирует в 3,8 раза медленнее, чем на двух",
-   "summary": "Я запустил три CPU-рантайма для локальных моделей в Docker-контейнере с --cpus 2 на сервере с Xeon Gold 5412U: 24 ядра, 48 логических CPU.",
-   "link": "https://habr.com/ru/articles/1120636/?utm_campaign=1120636&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/42/2e/8a/422e8addf782fe785e738e9a9f0d4687.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T06:16:06+00:00",
-   "category": "models"
-  },
-  {
-   "id": "bdbf3bef2122",
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "summary": "Muse app will be available only on iOS in India at launch",
-   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-16T03:42:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "5485b242c530",
-   "title": "Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом",
-   "summary": "Разработчики Sandflow представили Dust — семейство локальных моделей на базе Qwen 3.5 для создания 3D‑объектов по текстовому описанию или изображениям‑референсам.",
-   "link": "https://habr.com/ru/articles/1120620/?utm_campaign=1120620&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3e/a7/d3/3ea7d3c9bfc9f9340c27c7225f7ee68c.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T03:31:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "894e80d0dca9",
-   "title": "CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости",
-   "summary": "CommaAI выпустила openpilot 1.0 — обновление открытой системы помощи водителю. Теперь одна нейросеть отвечает за выбор траектории движения, ускорение и торможение. Релиз вышел спустя десять лет после первой альфа‑версии.",
-   "link": "https://habr.com/ru/articles/1120618/?utm_campaign=1120618&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/65/48/5a/65485a8115f7177ae3776512a826c78d.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T02:57:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "23f9e0a1e0b8",
-   "title": "Открытый проект all-uncensored-ai сканирует ПК и предлагает поставить подходящую нейросеть без цензуры",
-   "summary": "Представлен открытый проект под названием all-uncensored-ai . Это решение сканирует ПК и предлагает поставить подходящую по производительности нейросеть без цензуры.",
-   "link": "https://habr.com/ru/articles/1120244/?utm_campaign=1120244&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a9/5d/f8/a95df8893eb6272e48b24b9bffb4353d.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T02:25:58+00:00",
-   "category": "other"
-  },
-  {
-   "id": "bab42aca1526",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-16T00:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4c652b419848",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-16T00:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "f258e33b5eb5",
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "summary": "",
-   "link": "https://huggingface.co/blog/tokenizers-v1-release",
-   "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-16T00:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "244b9197c2f1",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-15T23:48:41+00:00",
-   "category": "business"
-  },
-  {
-   "id": "7bb051d5bf71",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-15T23:35:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6b6994e789c3",
-   "title": "All Together: управляемый контур для агентской разработки за 16 недель",
-   "summary": "Разработка с агентами стала ежедневной практикой: агенты пишут код, гоняют тесты, ревьюят изменения и готовят документацию; человек следит за токенами и размером контекста, подбирает модель под задачу и остаётся в…",
-   "link": "https://habr.com/ru/articles/1120612/?utm_campaign=1120612&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d0/85/97/d08597827e7c2ecbd45fbe9d8b17ae8f.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-15T23:31:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "34db0322a175",
-   "title": "OpenAI предлагает создать федеральное агентство США по контролю за ИИ",
-   "summary": "Сэм Альтман и Грег Брокман хотят наделить новую структуру полномочиями ограничивать возможности мощнейших моделей, проводить проверки безопасности и запрещать дальнейшую разработку до устранения выявленных рисков OpenAI…",
-   "link": "https://www.ixbt.com/news/2026/12/16/openai-predlagaet-sozdat-federalnoe-agentstvo-ssa-po-kontroliu-za-ii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755073/media-4b287be644d06367a7b27ce3bfc970e664294d2fb7687210e0a6c4da78305d60.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-15T22:44:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1dc7beea80b0",
-   "title": "ИИ-агент M**a Muse наконец может управлять компьютерами на Windows",
-   "summary": "Компания M**a выпустила нативное приложение своего персонального ИИ-агента Muse, впервые представленного в сентябре 2026 года, для компьютеров на базе Windows.",
-   "link": "https://3dnews.ru/1152697",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152697/muse_title.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T22:38:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "a984cc1873bb",
-   "title": "Nvidia готова давать ИИ-чипы в долг на целый год — всё ради удержания больших клиентов",
-   "summary": "Nvidia настолько заинтересована в сохранении крупнейших покупателей своих ИИ-ускорителей, что готова фактически давать им чипы в долг с отсрочкой оплаты на сотни дней.",
-   "link": "https://3dnews.ru/1152695",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/15/1152695/67444.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T22:14:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "940236a6ee9b",
-   "title": "Gemini’s computer use is now free on Mac",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-15T21:45:14+00:00",
-   "category": "models"
-  },
-  {
-   "id": "43f118581d7a",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-15T21:34:10+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7ac3c00208d0",
-   "title": "Intel придумала, как геймерам экономить видеопамять и место на SSD — и открыла технологию TSNC даже конкурентам",
-   "summary": "Intel предлагает разработчикам игр новый способ экономить видеопамять и место на SSD: технология TSNC с помощью нейросетей сжимает игровые текстуры эффективнее традиционных методов.",
-   "link": "https://3dnews.ru/1152689",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/15/1152689/INTEL-TSNC-HERO.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T21:17:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "4c8e7aa07bec",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-15T21:09:49+00:00",
-   "category": "business"
-  },
-  {
-   "id": "5c3499d33fe1",
-   "title": "Новая статья: Обзор мини-ПК MSI PRO MAX EDGE AI+ 11M: четыре литра искусственного интеллекта",
-   "summary": "В MSI задумали сделать мини-ПК с огромным по современным меркам объёмом оперативной памяти — для развертывания локальных ИИ-моделей.",
-   "link": "https://3dnews.ru/1152495",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/11/1152495/sm.01_msiEdge11_logo.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T21:00:00+00:00",
-   "category": "models"
   }
  ]
 }
