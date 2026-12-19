@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:43:07.654767+00:00",
+ "updated": "2026-12-19T05:13:21.101292+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "091596dee565",
+   "title": "Рейдерский захват цифровой среды обитания",
+   "summary": "Давайте вспомним, с какими нарративами и в какой обёртке искусственный интеллект изначально преподносился человечеству какие-то пять лет назад? Венец творения!",
+   "link": "https://habr.com/ru/articles/1122272/?utm_campaign=1122272&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122272/faf588cbc91619f4e47770a9bf51739d/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T05:04:14+00:00",
+   "category": "other"
+  },
+  {
+   "id": "282788af5894",
+   "title": "Что может локальный Qwen4 35B Oblitirated",
+   "summary": "Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt Это uncensored версия, отказов: 0% Мое оборудование (5060 TI 16GB VRAM + 64GB RAM) Скорость токенов в секунду: ____ Зачем мне это: многие вещи обычные…",
+   "link": "https://habr.com/ru/articles/1122040/?utm_campaign=1122040&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1c/a7/64/1ca7646b088ab1ee6eed218ed317a76d.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T05:00:23+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b32f45d60fef",
+   "title": "Дело о технике безопасности",
+   "summary": "Производственная драма с участием искусственного интеллекта На заводе «Прогресс» произошло ЧП: встала линия.",
+   "link": "https://habr.com/ru/articles/1121436/?utm_campaign=1121436&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/27/f1/17/27f1175ca16c6c3d4fbd8c41c311a42a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T05:00:18+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "382f02b896d9",
+   "title": "Pathway придумала, как «бесплатно» ускорить ИИ на GPU NVIDIA и AMD на треть с лишним",
+   "summary": "Pathway анонсировала программный метод, позволяющий ускорить умножение матриц на величину 20–37 % на флагманских GPU NVIDIA и AMD, которые уже используются в ЦОД, сообщает HPCwire.",
+   "link": "https://3dnews.ru/1152831",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/18/1152831/a-chosen-soul-yxJL8gmcSAY-unsplash.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-18T23:51:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "2cdcfbd5f187",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-18T23:43:27+00:00",
+   "category": "business"
+  },
   {
    "id": "b4faa4b49c23",
    "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
@@ -1434,6 +1489,28 @@
    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "link": "https://openai.com/index/faster-inference-with-etched",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-18T00:00:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "82e2ef08ecd1",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "lang": "en",
+   "date": "2026-12-18T00:00:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "d0c14dbf5a76",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
    "source": "OpenAI",
    "lang": "en",
    "date": "2026-12-18T00:00:00+00:00",
@@ -4430,83 +4507,6 @@
    "lang": "en",
    "date": "2026-12-15T18:00:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "cfa097ca476c",
-   "title": "A more helpful creative agent in Google Flow",
-   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "lang": "en",
-   "date": "2026-12-15T18:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "c082269cff0e",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "summary": "",
-   "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
-   "source": "DeepMind",
-   "lang": "en",
-   "date": "2026-12-15T17:53:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "25789f1af02e",
-   "title": "В Anthropic одновременно работают 43 000 ИИ-агентов",
-   "summary": "Это в восемь раз больше, чем сотрудников (5300 человек). Эти цифры опубликовали в новом исследовании Evidence from scaling agents at Anthropic .",
-   "link": "https://habr.com/ru/companies/bothub/articles/1120530/?utm_campaign=1120530&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/60/e5/ef/60e5ef3519601a87063943125391d1b9.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-15T17:49:06+00:00",
-   "category": "research"
-  },
-  {
-   "id": "696f3dec669f",
-   "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-   "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects.",
-   "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-15T17:31:38+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e3543df09a86",
-   "title": "ИИ экономит учёным восемь часов в неделю — но работы меньше не стало: Google рассказала, как ИИ используется в науке",
-   "summary": "Искусственный интеллект позволяет использующим его ученым экономить в среднем восемь часов в неделю, выяснили специалисты Google.",
-   "link": "https://3dnews.ru/1152680",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/15/1152680/sm.Blog_Hero-ais-dark.800.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T17:04:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "e65cb46463bd",
-   "title": "8 слабых мест ИИ‑агента в роли руководителя проекта: разбор на реальных примерах",
-   "summary": "Во время разработки приложения менеджер поручает AI‑агенту часть работы — создать личный кабинет с онлайн‑оплатой к дате релиза.",
-   "link": "https://habr.com/ru/companies/shtab/articles/1120390/?utm_campaign=1120390&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9d/51/45/9d5145c83016ee890d305cf4f12e0db2.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-15T17:01:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2117f917e542",
-   "title": "«Тетрис» оказался хорошей защитой от ИИ-атак — ИИ-агенты легко отвлекаются на старые добрые игры",
-   "summary": "Специалисты по кибербезопасности решили проверить, можно ли отвлечь ИИ-агентов, нацеленных на взлом систем, с помощью классических видеоигр.",
-   "link": "https://3dnews.ru/1152676",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/15/1152676/ai-hack-games-tracebit-com.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-15T16:55:00+00:00",
-   "category": "tools"
   }
  ]
 }
