@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:58:25.306645+00:00",
+ "updated": "2026-12-20T08:11:03.260617+00:00",
  "categories": [
   {
    "id": "models",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "2a3052f24baa",
+   "title": "До Оруэлла недалеко — новые ограничения в Claude возмутили ИИ-индустрию и даже Илона Маска",
+   "summary": "Решение Anthropic ограничить возможности Claude по разработке новых ИИ-моделей, сохранив их для собственных исследователей, вызвало волну критики в технологическом сообществе.",
+   "link": "https://3dnews.ru/1152875/do-oruella-nedaleko-novie-ogranicheniya-v-claude-vozmutili-iiindustriyu-i-dage-ilona-maska",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/20/1152875/anthropic.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-20T07:22:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "aa6165c836b3",
+   "title": "Решение существует, но до него не дойти. Есенин-Вольпин и обучение нейросетей",
+   "summary": "Говорят, когда Давида Гильберта спросили об одном из бывших учеников, он ответил: “А, этот? Он стал поэтом. Для математики у него было слишком мало воображения”.",
+   "link": "https://habr.com/ru/articles/1122564/?utm_campaign=1122564&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/42/f4/63/42f46373ced02ece1d196fa922e65ec3.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T06:48:26+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fcd0c0d650df",
+   "title": "OpenAI решили еще одну задачу тысячелетия: гипотеза Бёрча — Свиннертона-Дайера",
+   "summary": "OpenAI опубликовала работу, в которой заявляет о доказательстве гипотезы Бёрча — Свиннертона-Дайера для всех эллиптических кривых над рациональными числами.",
+   "link": "https://habr.com/ru/companies/bothub/articles/1122566/?utm_campaign=1122566&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/97/5b/da/975bdaf00c5a9820abe707811741df67.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T06:44:25+00:00",
+   "category": "other"
+  },
+  {
+   "id": "be9d17d46dac",
+   "title": "Убрал из топа новинок GitHub проекты с ИИ-тегами. Ответ на главный вопрос — 42%",
+   "summary": "ИИИИИИИИИИИИИИ. Понимаю, что вы от него устали, особенно под Новый год. Но давайте перед концом года выясним, насколько всё плохо на GitHub. И плохо ли вообще.",
+   "link": "https://habr.com/ru/articles/1122516/?utm_campaign=1122516&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c9/d6/90/c9d69058c5b81148b704c6b7540b46e4.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T05:12:15+00:00",
+   "category": "other"
+  },
+  {
+   "id": "83e363f7f5a9",
+   "title": "ИИ решил задачу, над которой математики бились десятилетиями. OpenAI заявила о доказательстве гипотезы Бёрча — Свиннертона-Дайера",
+   "summary": "Это одна из важнейших нерешённых задач современной математики 19 декабря OpenAI опубликовала научную работу, в которой утверждается, что доказана ранговая часть гипотезы Бёрча — Свиннертона-Дайера для всех эллиптических…",
+   "link": "https://www.ixbt.com/news/2026/12/20/ii-resil-zadacu-nad-kotoroi-matematiki-bilis-desiatiletiiami-openai-zaiavila-o-dokazatelstve-gipotezy-berca-svinnertona-daiera.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758666/media-f511c3ad245b10b38eaf7002c693090fb754902ab2a66b1e90749e28455249a7.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-20T04:55:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "6ab62f26a97b",
+   "title": "[Перевод] Учителя велели снова писать от руки, и я построил плоттер, который пишет моим почерком",
+   "summary": "Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя.",
+   "link": "https://habr.com/ru/articles/1122554/?utm_campaign=1122554&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/40/aa/80/40aa80f1d4411a7fd48d3bc04a330b6d.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-20T04:13:31+00:00",
+   "category": "other"
+  },
   {
    "id": "5b9987133fe2",
    "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
@@ -4441,72 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-16T13:00:21+00:00",
    "category": "other"
-  },
-  {
-   "id": "466db88afb32",
-   "title": "Making data security an advantage in the AI era",
-   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
-   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-   "source": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-12-16T13:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3e457bc6400d",
-   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-16T13:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "24be295c3489",
-   "title": "ML & Data Meetup RWB: итоги, записи докладов и фото",
-   "summary": "Привет! 5 декабря прошел ML & Data Meetup RWB: разобрали BerryLM-100B, inference-платформу на KServe, оптимизацию логистики, синтетические данные для OCR и отбор эмбеддингов.",
-   "link": "https://habr.com/ru/companies/rwb/articles/1119198/?utm_campaign=1119198&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8d/41/4e/8d414e9293b9c790bc31607f6e52864c.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T12:58:44+00:00",
-   "category": "other"
-  },
-  {
-   "id": "600a900af531",
-   "title": "Пишем индикатор скорости LLM в системном трее Windows",
-   "summary": "Небольшая утилита, которая показывает tokens/s локальной модели прямо на значке в трее, не обращаясь к серверу. Рассказываю, откуда брать метрику, если API её не отдаёт, и на чём легко споткнуться.",
-   "link": "https://habr.com/ru/articles/1120820/?utm_campaign=1120820&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c2/d4/d6/c2d4d6938978f67974339632ea7dc104.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T12:55:39+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6be8c343bc6c",
-   "title": "Пять скилов для Claude Code, которые учат его писать Laravel как сеньор",
-   "summary": "Claude Code неплохо пишет Laravel-код, но без подсказок пишет его как разработчик, который ни разу не дежурил ночью из-за упавшего прода: валидация в контроллере, $request->all() , N+1 в Blade и CREATE INDEX на таблице…",
-   "link": "https://habr.com/ru/articles/1120808/?utm_campaign=1120808&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1e/17/0b/1e170bf63e30d160a367d5604513a0a5.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-16T12:34:01+00:00",
-   "category": "models"
-  },
-  {
-   "id": "aa6bc03e0932",
-   "title": "ИИ научился заметать следы — исследование показало, как нейросети скрываются от систем контроля",
-   "summary": "Искусственный интеллект становится всё умнее, и, как показало исследование организации METR, научился более эффективно скрывать выполнение побочных задач от систем контроля безопасности.",
-   "link": "https://3dnews.ru/1152719",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152719/steve-a-johnson-ZPOoDQc8yMw-unsplash.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T12:32:00+00:00",
-   "category": "policy"
   }
  ]
 }
