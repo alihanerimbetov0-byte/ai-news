@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:05:41.345798+00:00",
+ "updated": "2026-12-20T23:34:46.768402+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "a7de0e012d46",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-20T21:48:42+00:00",
+   "category": "other"
+  },
+  {
+   "id": "b58f6db9e047",
+   "title": "US Senate passes new chip export controls",
+   "summary": "The House could take up the bill on Monday.",
+   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-20T21:05:06+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "e4b7d471cc9d",
+   "title": "Новая статья: ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям",
+   "summary": "Искусственный интеллект перестал быть экзотикой: он помогает творить, исследовать, получать новые знания и решать повседневные задачи.",
+   "link": "https://3dnews.ru/1152265/free-online-ai-courses",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152265/sm.online-courses-AI-1.800.png",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-20T21:00:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "b7a7f4198ec4",
+   "title": "Уолл-стрит ждёт от Anthropic выручку свыше $1 трлн, хотя компания обещает замедлить развитие ИИ",
+   "summary": "Эти ожидания расходятся с предупреждениями специалистов по безопасности и инициативами по ограничению развития передового ИИ Два аналитических отчёта, опубликованных на минувшей неделе, начали освещение акций Anthropic…",
+   "link": "https://www.ixbt.com/news/2026/12/20/uoll-strit-zdet-ot-anthropic-vyrucku-svyse-1-trln-xotia-kompaniia-obeshhaet-zamedlit-razvitie-ii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758998/media-31084a38b7535e82bbeeff41b2ce14ce6110b2fa11b93e87e7b90513c707dc06.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-20T20:35:00+00:00",
+   "category": "policy"
+  },
   {
    "id": "a71db8347753",
    "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-16T19:10:15+00:00",
    "category": "tools"
-  },
-  {
-   "id": "c2f1a7bd5eb3",
-   "title": "Нейросети крутятся — кипяток мутится: представлен бойлер на паре RTX 4090 вместо тэнов",
-   "summary": "Американская компания Superheat представила прототип водонагревателя I2C, который использует тепло двух видеокарт Nvidia GeForce RTX 4090 для нагрева воды и одновременно выполняет задачи искусственного интеллекта.",
-   "link": "https://3dnews.ru/1152737",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152737/Superheat_I2C_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T19:07:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "d94e71d20440",
-   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-   "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense.",
-   "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-16T19:02:15+00:00",
-   "category": "models"
-  },
-  {
-   "id": "62d3238193cd",
-   "title": "Китай способен выпускать 2,6 млн передовых чипов в год — и это проблема",
-   "summary": "Стране нужно в 1,5 раза больше По данным китайского издания Leifeng, местные производители способны выпускать около 2,6 млн передовых чипов для искусственного интеллекта в год.",
-   "link": "https://www.ixbt.com/news/2026/12/16/kitai-sposoben-vypuskat-26-mln-peredovyx-cipov-v-god-i-eto-problema.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755638/media-39a3f1d874069077afd7bb35d757ac42d3e05c897673c10719d16181fa83a07b.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T18:57:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "587bd1a1b58b",
-   "title": "Как проверять сгенерированные LLM спецификации TLA+ после успешного запуска TLC",
-   "summary": "У меня есть две модели обратного отсчёта от четырёх до нуля. TLC для обеих пишет Model checking completed. No error has been found.",
-   "link": "https://habr.com/ru/articles/1120956/?utm_campaign=1120956&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b5/b4/2e/b5b42e42a1b8053ac18546ec1b725cb3.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-16T18:53:12+00:00",
-   "category": "models"
   }
  ]
 }
