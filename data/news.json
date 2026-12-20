@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:19:04.336187+00:00",
+ "updated": "2026-12-20T00:58:25.306645+00:00",
  "categories": [
   {
    "id": "models",
@@ -49,7 +49,7 @@
   {
    "source": "Google AI",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "Hugging Face",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 4
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "5b9987133fe2",
+   "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
+   "summary": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному.",
+   "link": "https://habr.com/ru/articles/1122532/?utm_campaign=1122532&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/2a/29/16/2a29167b824c247efa699ae73c61defb.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T23:30:09+00:00",
+   "category": "models"
+  },
+  {
+   "id": "095d79d89a4d",
+   "title": "Как я поручил ИИ искать копии своих изображений на Wildberries",
+   "summary": "В галерее другого продавца агент нашёл четыре слайда с теми же схемами и подписями, что и у нас. Один из них в нашей карточке стоял третьим, в найденной — четвёртым.",
+   "link": "https://habr.com/ru/articles/1122528/?utm_campaign=1122528&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/10/3b/14/103b146e5ac33f11104fc88c4a1899d3.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-19T23:04:53+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "ba6cb56bd99c",
+   "title": "OpenAI выяснила, что её сотрудники не всегда понимают решения, которые принимает Codex",
+   "summary": "Внутреннее исследование показало, что ИИ-агент всё чаще самостоятельно определяет ход научных экспериментов, но почти половину таких решений не сообщает людям OpenAI опубликовала результаты внутреннего исследования,…",
+   "link": "https://www.ixbt.com/news/2026/12/20/openai-vyiasnila-cto-ee-sotrudniki-ne-vsegda-ponimaiut-reseniia-kotorye-prinimaet-codex.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758573/media-4c04802057fa61b0989a3d4cd70a7280d85d234b200ad2cfaaa6d1058aca9c7e.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-19T22:25:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "37578aa8f304",
+   "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
+   "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX…",
+   "link": "https://habr.com/ru/articles/1122508/?utm_campaign=1122508&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/97/52/b1/9752b1757baa0f039e7557df058b9c3f.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-19T21:45:37+00:00",
+   "category": "models"
+  },
   {
    "id": "91f13ab19f20",
    "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-16T12:32:00+00:00",
    "category": "policy"
-  },
-  {
-   "id": "61b2e470705b",
-   "title": "Prompt Engineering vs QLoRA: учим LLM писать в стиле Т‑Банка на RTX 3060",
-   "summary": "Я провел сравнение эффективности дообучения LLM (QLoRA) с Prompt Engineering техниками на примере задачи переноса стиля (Tone of Voice) публикаций Т‑Банка в telegram, чтобы ответить на главный вопрос: Можно ли…",
-   "link": "https://habr.com/ru/articles/1120804/?utm_campaign=1120804&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/99/32/ff/9932ff9518a45ea3296c81a5c9000d88.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T12:32:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3e081b6958e8",
-   "title": "Магистратура в 2027 году: что это, как устроена, сколько длится и как поступить",
-   "summary": "Привет, это команда Яндекс Практикума. В статье разберёмся, что такое магистратура, чем она отличается от других уровней образования, как проходит учёба, сколько она длится и что нужно для поступления.",
-   "link": "https://habr.com/ru/companies/yandex_praktikum/articles/1120344/?utm_campaign=1120344&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ca/4f/49/ca4f4940745bdeb1193510699f4a6906.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T12:30:47+00:00",
-   "category": "other"
-  },
-  {
-   "id": "19e31c1d63ba",
-   "title": "Hugging Face Memo Series",
-   "summary": "",
-   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
-   "source": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-16T12:20:44+00:00",
-   "category": "other"
-  },
-  {
-   "id": "cae0bbd1e356",
-   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "summary": "A federal judge is considering precisely what it means to share legal documents with an AI system, under what conditions such sharing might violate judicial orders, and whether a pro se litigant should pay Airbnb for…",
-   "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-16T12:15:53+00:00",
-   "category": "other"
   }
  ]
 }
