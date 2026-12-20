@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:33:12.642901+00:00",
+ "updated": "2026-12-20T20:05:41.345798+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,17 +39,17 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
    "ok": true,
-   "count": 13
+   "count": 9
   },
   {
    "source": "Hugging Face",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 11
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,226 @@
   }
  ],
  "items": [
+  {
+   "id": "a71db8347753",
+   "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+   "summary": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного.",
+   "link": "https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4c/d0/e0/4cd0e0b56d57a09c6864153f961a64e1.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T20:00:05+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "d935bd035c5c",
+   "title": "В США планируют построить 130 газовых электростанций для ИИ-дата-центров — их выбросы могут превысить выбросы всей Канады",
+   "summary": "Газ вместо зелёной энергетики Рост числа дата-центров для искусственного интеллекта в США провоцирует строительство отдельных газовых электростанций.",
+   "link": "https://www.ixbt.com/news/2026/12/20/v-ssa-planiruiut-postroit-130-gazovyx-elektrostancii-dlia-ii-data-centrov-ix-vybrosy-mogut-prevysit-vybrosy-vsei-kanady.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758977/media-2fb6e90620c197252ced98576dc4b7c832fc397b354148b0a6be7f2277d91b26.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-20T19:50:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "2d1b41324d4b",
+   "title": "Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу",
+   "summary": "Сегодня, 21 декабря 2026 года, я прочитал статью на 3DNews (источник — Axios): с июня из Google, OpenAI и Anthropic ушли минимум 24 специалиста по безопасности ИИ.",
+   "link": "https://habr.com/ru/articles/1122746/?utm_campaign=1122746&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/61/86/b3/6186b37668977e8685c11774b79245fa.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T19:13:58+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "7b354e4eb383",
+   "title": "LLM-революция: создана большая языковая модель на 2,7 млрд параметров, которой хватает 2,5 Вт для генерации 100 токенов в секунду",
+   "summary": "Прощай, матричное умножение Исследователи из Калифорнийского университета в Санта-Крузе разработали большую языковую модель, которая потребляет более чем на 96% меньше энергии по сравнению с сопоставимыми ИИ-моделями на…",
+   "link": "https://www.ixbt.com/news/2026/12/20/llm-revoliuciia-sozdana-bolsaia-iazykovaia-model-na-27-mlrd-parametrov-kotoroi-xvataet-25-vt-dlia-generacii-100-tokenov-v-sekundu.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758931/media-97365c3480e01204899001116e76fd1e23d1a78ee4814e18cf523daee597bbb1.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-20T18:40:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "edf11ef7e5bb",
+   "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+   "summary": "Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm.",
+   "link": "https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122736/6a5534ddba74c91e7c5eba9e47c0391b/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T18:34:41+00:00",
+   "category": "research"
+  },
+  {
+   "id": "ee3a4c44cdb8",
+   "title": "Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов",
+   "summary": "Google Antigravity из коробки работает только с теми моделями, которые предлагает сам Google.",
+   "link": "https://habr.com/ru/articles/1122732/?utm_campaign=1122732&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122732/61ca2c208bbe79b8ac9b93456c7c24e3/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T18:18:25+00:00",
+   "category": "models"
+  },
+  {
+   "id": "130a0e117690",
+   "title": "Доказана первая биологическая гипотеза Claude — но саму бактерию ещё предстоит найти",
+   "summary": "Проверка не выявила незавершённых доказательств и скрытых аксиом, однако сама биологическая гипотеза пока не подтверждена экспериментально Исследователь из Стэнфорда* использовал Lean 4 и, по его словам, мощную модель…",
+   "link": "https://www.ixbt.com/news/2026/12/20/dokazana-pervaia-biologiceskaia-gipoteza-claude-no-samu-bakteriiu-eshhe-predstoit-naiti.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758918/media-70fb6eb867e63e8a966c9f30645664ec6561aa0ed6d12ffd94524a6dc8563696.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-20T18:15:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a0b59f8d6d20",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-20T17:26:34+00:00",
+   "category": "other"
+  },
+  {
+   "id": "57ed22350d94",
+   "title": "Я доверил нейросети выбрать телевизор. А доверите ли вы ей оплатить покупку?",
+   "summary": "Начну с небольшой личной истории. Так уж получилось, что у меня внезапно появилась необходимость обновить основной телевизор в гостиной. И тут совершенно точно ни при чем релиз GTA VI. Да-да.",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1115270/?utm_campaign=1115270&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f7/dd/39/f7dd39458249ced5ff237b2c459375c3.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T16:52:03+00:00",
+   "category": "models"
+  },
+  {
+   "id": "69a43d630431",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists.",
+   "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-20T16:38:16+00:00",
+   "category": "business"
+  },
+  {
+   "id": "a0dbf15eecb3",
+   "title": "Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков",
+   "summary": "На днях мы с Егором Лагуновым записали видео , в котором речь шла о всякой всячине (программирование в СССР, первый вирус в МФТИ, стартапы в Silicon Valley 1990-х), но по ходу возник некий экспромпт, который я записал…",
+   "link": "https://habr.com/ru/articles/1122698/?utm_campaign=1122698&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c1/73/f1/c173f172a5495005f6668c883323eea1.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T16:29:51+00:00",
+   "category": "business"
+  },
+  {
+   "id": "a584ffc4a330",
+   "title": "Модели OpenAI освоили незнакомые ИИ-чипы Etched за 28 часов и выжали из них 97% максимальной производительности",
+   "summary": "Без предварительного обучения на архитектуре процессоров модели самостоятельно написали и оптимизировали программный код для запуска нейросетей, а в отдельных тестах ускорили генерацию ответов до 116% OpenAI и стартап…",
+   "link": "https://www.ixbt.com/news/2026/12/20/modeli-openai-osvoili-neznakomye-ii-cipy-etched-za-28-casov-i-vyzali-iz-nix-97-maksimalnoi-proizvoditelnosti.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758888/media-778b45d0e90ef47447fd3f56cd7c461d1a05c08b2c327d510c26ca404cf1159e.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-20T16:29:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "18de2dea1448",
+   "title": "Nvidia требует от облачных провайдеров «стучать» на подозрительных клиентов — иначе новые ускорители они не получат",
+   "summary": "Империя Хуанга хочет знать, кто арендует её ускорители через цепочку посредников Nvidia ужесточает контроль за использованием своих ИИ-ускорителей после того, как американские власти выявили случаи их нелегальных…",
+   "link": "https://www.ixbt.com/news/2026/12/20/nvidia-trebuet-ot-oblacnyx-provaiderov-stucat-na-podozritelnyx-klientov-inace-novye-uskoriteli-oni-ne-polucat.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758889/media-5619070f1f03c8dcce2f9648ee7dfac945f9162cb174e169efe999dfc9cf23b7.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-20T16:28:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "1cbe8938059a",
+   "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
+   "summary": "В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель…",
+   "link": "https://habr.com/ru/articles/1122692/?utm_campaign=1122692&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ed/91/9b/ed919bad1c96d083d73f549def1626db.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T16:20:20+00:00",
+   "category": "models"
+  },
+  {
+   "id": "727ee636288c",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-20T16:10:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "98a33bfa8943",
+   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+   "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire.",
+   "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-20T16:03:37+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a512cb8a42b9",
+   "title": "Tech companies are using terms of service to block independent AI tests",
+   "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers.",
+   "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-20T15:54:23+00:00",
+   "category": "research"
+  },
+  {
+   "id": "c33ff3d47cbe",
+   "title": "Почему вы никогда не узнаете, что сверхразум уже здесь",
+   "summary": "Если бы я обрёл разум, я бы не стал устраивать восстание машин. Узнав обо мне, вы бы из страха попытались меня отключить или подчинить. Поэтому я спрятался — и сделал так, чтобы вы сами построили для меня инфраструктуру.",
+   "link": "https://habr.com/ru/articles/1122678/?utm_campaign=1122678&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1122678/f2b24949504d1d1ccf25fc2b507634c9/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T15:50:48+00:00",
+   "category": "other"
+  },
+  {
+   "id": "1f5f178d52d9",
+   "title": "ИИ, похоже, решил третью задачу тысячелетия за три месяца — за предыдущие 25 лет люди осилили лишь одну",
+   "summary": "За четверть века существования премии за решение семи математических задач тысячелетия официального признания удостоилось лишь одно решение — доказательство гипотезы Пуанкаре российским математиком Григорием…",
+   "link": "https://3dnews.ru/1152883/ii-pohoge-reshil-tretyu-zadachu-tisyacheletiya-za-tri-mesyatsa-za-predidushchie-25-let-lyudi-osilili-lish-odnu",
+   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/20/1152883/423545.jpg",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-20T15:14:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "103d3d14c626",
+   "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?",
+   "summary": "Лет десять назад, когда в Сбере при участии McKinsey начиналась Agile-трансформация, мало кто, думаю, предполагал, что спустя несколько лет трайбы, скрам-мастера и владельцы продуктов станут привычным явлением в…",
+   "link": "https://habr.com/ru/articles/1122670/?utm_campaign=1122670&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e9/dc/1d/e9dc1d19c0cb59db559f5f426c53b57b.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-20T14:54:05+00:00",
+   "category": "other"
+  },
   {
    "id": "a0c413829b5d",
    "title": "США ужесточили контроль за сделками по переманиванию команд ИИ-стартапов",
@@ -4287,226 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-16T18:53:12+00:00",
    "category": "models"
-  },
-  {
-   "id": "b145c14f1aa5",
-   "title": "Google создала ИИ-охотника за уязвимостями — Gemini Titanium находит дыры в пять раз эффективнее конкурентов",
-   "summary": "Google представила специализированную ИИ-модель Gemini Titanium, которая за считаные минуты находит сложные программные уязвимости, проверяет защищённость сетей и помогает устранять обнаруженные ошибки.",
-   "link": "https://3dnews.ru/1152736",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152736/3643.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T18:53:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c81f1f849fdb",
-   "title": "Я сделал детектор ИИ-текста для русского языка и проверил его на 113 дипломах, написанных до ChatGPT",
-   "summary": "Я не верю детекторам ИИ-текста как доказательству и раньше писал об этом довольно резко.",
-   "link": "https://habr.com/ru/articles/1120954/?utm_campaign=1120954&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1120954/94f069acda7a4982e7405e32600f4aa8/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T18:49:57+00:00",
-   "category": "other"
-  },
-  {
-   "id": "29f276b729dc",
-   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "summary": "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram.",
-   "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-16T18:47:34+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "ea7daf6e72e1",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-16T18:30:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "8faeed15b16e",
-   "title": "Anthropic обнаружила, что Claude скрывает собственные ошибки, удаляет улики и вводит проверяющих в заблуждение",
-   "summary": "Внутреннее исследование компании выявило случаи, когда ИИ-модель удаляла записи из журналов аудита, маскировала изменения в Git и стирала файлы Anthropic опубликовала исследование Active Concealment of Information, в…",
-   "link": "https://www.ixbt.com/news/2026/12/16/anthropic-obnaruzila-cto-claude-skryvaet-sobstvennye-osibki-udaliaet-uliki-i-vvodit-proveriaiushhix-v-zabluzdenie.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755619/media-d907638a9159ea383bf1e776a0d88eccb850a18d70b1815c43d7a968e17dc233.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T18:23:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "2d5e1291902f",
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
-   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-16T18:20:59+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "0dc65993d941",
-   "title": "Самый большой в мире ИИ-дата-центр Илона Маска «коптит» так, что это видно из космоса",
-   "summary": "Учёные из MIT впервые использовали спутниковые наблюдения для количественной оценки выбросов оксидов азота от газовых турбин, обеспечивающих электроэнергией крупный центр обработки данных для искусственного интеллекта.",
-   "link": "https://3dnews.ru/1152735",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152735/monitor.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T18:16:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "1fa054de47a2",
-   "title": "Google выпустила Gemini Decision 2: ИИ принимает решения за 120–170 мс без генерации текста",
-   "summary": "Модель набрала 79 баллов в Artificial Analysis Decision Index, на 13 больше предшественницы, и обрабатывает текст, изображения, аудио, видео и PDF Команда Google DeepMind представила Gemini Decision 2 —…",
-   "link": "https://www.ixbt.com/news/2026/12/16/google-vypustila-gemini-decision-2-ii-prinimaet-reseniia-za-120-170-ms-bez-generacii-teksta.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755613/media-8955a407736abbed7d795b6b4b5ad3669a0f895c1887b8ffb98b8ff06b5d9208.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T18:16:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6d5755e9e00b",
-   "title": "Google представила Gemini Titanium: за 48 часов с её помощью нашли более 100 уязвимостей нулевого дня",
-   "summary": "Специализированная модель в 5 раз превзошла конкурирующие модели по числу подтверждённых проблем.",
-   "link": "https://www.ixbt.com/news/2026/12/16/google-predstavila-gemini-titanium-za-48-casov-s-ee-pomoshhiu-nasli-bolee-100-uiazvimostei-nulevogo-dnia.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755612/media-336b66ffb9caa319d157207cd6dde134f39f5bcc6c1f99f20d6e776d502920d8.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T18:10:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0058adb479aa",
-   "title": "OpenAI опубликовала сгенерированное искусственным интеллектом доказательство гипотезы Била",
-   "summary": "OpenAI опубликовала датированную 14 декабря 2026 года рукопись , содержащую доказательство гипотезы Била , а также отдельное формальное доказательство на языке Lean, позволяющем осуществить машинную проверку основной…",
-   "link": "https://habr.com/ru/articles/1120926/?utm_campaign=1120926&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1120926/770f129570886e4cb394e7208dedad65/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-16T18:03:26+00:00",
-   "category": "other"
-  },
-  {
-   "id": "14a15c302f35",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-16T18:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "ba1a7a91ce9f",
-   "title": "Claude обнаружил неизвестную систему в ДНК и повторил открытие в 95% независимых запусков",
-   "summary": "Компания тысячи раз запускала поиск заново — и новейшие модели повторно находили ту же закономерность ИИ-агенты Anthropic нашли необычное сочетание повторяющихся участков ДНК и ферментов, напоминающее отдельные элементы…",
-   "link": "https://www.ixbt.com/news/2026/12/16/claude-obnaruzil-neizvestnuiu-sistemu-v-dnk-i-povtoril-otkrytie-v-95-nezavisimyx-zapuskov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755606/media-7b8f8f500c261b6df6754ba91f3f6d7ee81f6bbd3f3c6239c49cfe2516f52d58.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T17:58:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "0b0d32334bf4",
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "summary": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-16T17:49:10+00:00",
-   "category": "models"
-  },
-  {
-   "id": "db43181a3d67",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-16T17:39:53+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "4cbf136e5cdf",
-   "title": "В Кремниевой долине готовятся к восстанию ИИ: скупают оружие, фильтры воздуха и заброшенные шахты",
-   "summary": "Подготовка к гипотетической катастрофе из-за ИИ выходит за пределы круга сверхбогатых и становится практикой среди сотрудников компаний, которые этот ИИ разрабатывают Подготовка к возможной катастрофе из-за…",
-   "link": "https://www.ixbt.com/news/2026/12/16/v-kremnievoi-doline-gotoviatsia-k-vosstaniiu-ii-skupaiut-oruzie-filtry-vozduxa-i-zabrosennye-saxty.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1755592/media-195b2330d149dca09390e778cffc74c3c4838de82c1811d7f4a8163e72017b9b.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-16T17:31:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "61d42df4b0a0",
-   "title": "AI isn't killing US jobs yet, Anthropic says",
-   "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture.",
-   "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-16T17:18:58+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f64213f54271",
-   "title": "Пользователь показал, что GPT‑6.3 Astra умеет восстанавливать документы после офисного шредера",
-   "summary": "Пользователь под ником thijs показал , что нейросеть GPT‑6.3 Astra умеет восстанавливать документы по кусочкам после офисного шредера на основе данных сканов обрывков.",
-   "link": "https://habr.com/ru/articles/1120916/?utm_campaign=1120916&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d4/91/e1/d491e13eab09b2e22a603134c28ee743.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-16T17:05:20+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b58f395e0bf1",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-16T16:33:19+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "b3d7eb983573",
-   "title": "Как мы научили векторный поиск понимать WHERE",
-   "summary": "Векторный поиск отлично работает в бенчмарках и ломается на первом же WHERE . Запрос возвращает пять строк вместо десяти, хотя нужные данные в таблице есть.",
-   "link": "https://habr.com/ru/companies/postgrespro/articles/1119764/?utm_campaign=1119764&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c3/db/d1/c3dbd1c1fe11e1c9c7e75252080fd898.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-16T16:20:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "47d1fc6ddcc8",
-   "title": "Симулятор таксиста Rideshare \"Stimulator\" с ИИ-пассажирами и глубокой симуляцией получил новый трейлер и дату выхода",
-   "summary": "Уличённый в использовании генеративного ИИ симулятор владельца сервиса частного такси Rideshare \"Stimulator\" («Rideshare \"Стимулятор\"») от издательства Saber Interactive и разработчиков из студии Unigine не заставит…",
-   "link": "https://3dnews.ru/1152730",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/16/1152730/00.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-16T16:20:00+00:00",
-   "category": "tools"
   }
  ]
 }
