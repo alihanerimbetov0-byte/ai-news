@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:28:47.807071+00:00",
+ "updated": "2026-12-23T02:21:02.632664+00:00",
  "categories": [
   {
    "id": "models",
@@ -73,8 +73,8 @@
   },
   {
    "source": "The Decoder",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 10
   },
   {
    "source": "The Verge",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "a9bcbaac38b7",
+   "title": "Подписки на зарубежные нейросети и стриминги теперь можно оплачивать через «Сбербанк Онлайн». Также Сбер запустил пополнение игровых аккаунтов и покупку eSIM",
+   "summary": "Через «Сбербанк Онлайн» можно пополнять счета мобильных операторов в 38 странах Сбербанк добавил в приложение «Сбербанк Онлайн» возможность оплачивать подписки на 62 зарубежных цифровых сервиса.",
+   "link": "https://www.ixbt.com/news/2026/12/23/podpiski-na-zarubeznye-neiroseti-i-strimingi-teper-mozno-oplacivat-cerez-sberbank-onlain-takze-sber-zapustil-popolnenie-igrovyx-akkauntov-i-pokupku-esim.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1847065/media-53f6a844bda00d9073151ae695cf3bebe228e842c83452d0a19e4f48b96d645e.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-23T02:20:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "ddc8b719fada",
+   "title": "Что теряет детектор морского мусора, когда мы убираем одиночные пиксели",
+   "summary": "На снимках Sentinel‑2 мы убрали одиночные срабатывания детектора морского мусора. Число отметок сократилось с 2 690 до 1 400, а F1 немного выросла.",
+   "link": "https://habr.com/ru/articles/1123878/?utm_campaign=1123878&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f2/3d/6d/f23d6de05a854d1e572ac72bd4238528.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-22T23:27:09+00:00",
+   "category": "other"
+  },
+  {
+   "id": "21babb00ff7f",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-22T22:54:35+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "7bee8def014e",
+   "title": "Чем читать старинные документы: декабрьские модели",
+   "summary": "Месяц назад я опубликовал статью , в которой сравнил, как разные модели читают старинные документы на русском языке.",
+   "link": "https://habr.com/ru/articles/1123860/?utm_campaign=1123860&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c2/4c/dc/c24cdcca7b24ff0fb1f46013de725d3f.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-22T22:04:13+00:00",
+   "category": "models"
+  },
+  {
+   "id": "acd9f81fc449",
+   "title": "Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки",
+   "summary": "Законы Мерфи принято считать фольклором пессимистов. Но у многих из них есть точная математическая форма: накопление малых вероятностей, корреляция ошибок, смещённая выборка, подгонка под метрику.",
+   "link": "https://habr.com/ru/articles/1123858/?utm_campaign=1123858&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1123858/779eef86156506fe26c804ed3176f1b2/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-22T21:37:04+00:00",
+   "category": "policy"
+  },
   {
    "id": "7174c1308167",
    "title": "ИИ пришел, увидел, победил, а что дальше?",
@@ -263,6 +318,28 @@
    "category": "other"
   },
   {
+   "id": "f082f5bf6735",
+   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+   "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far.",
+   "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-22T19:33:21+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "42d754cb3e0b",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold.",
+   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-22T19:28:55+00:00",
+   "category": "research"
+  },
+  {
    "id": "fa3422f02ebe",
    "title": "Исследователи нашли больше 8 тысяч вредоносных скиллов",
    "summary": "Исследователи из JFrog обнаружили на skills.sh больше 8 тысяч вредоносных скиллов для Claude Code, Cursor, Codex и других ИИ-агентов.",
@@ -271,6 +348,17 @@
    "source": "Хабр · ML",
    "lang": "ru",
    "date": "2026-12-22T19:27:16+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8e2d20d4f908",
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code.",
+   "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-22T19:11:10+00:00",
    "category": "models"
   },
   {
@@ -4419,94 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-18T20:48:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "0ca7329d6741",
-   "title": "Google выпустила EmbeddingGemma Biomed — открытую биомедицинскую ИИ-модель, которая работает без интернета",
-   "summary": "Облегчённая версия занимает менее 200 МБ Google представила открытую модель EmbeddingGemma for Biomedicine, предназначенную для работы с медицинскими и биологическими данными.",
-   "link": "https://www.ixbt.com/news/2026/12/18/google-vypustila-embeddinggemma-biomed-otkrytuiu-biomedicinskuiu-ii-model-kotoraia-rabotaet-bez-interneta.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758190/media-6892cc486e13ffc0434214e7aaf5f6a290bd6175659575f01158d64c8adbad7b.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-18T20:37:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c35d43bdc8f1",
-   "title": "Человек собаке друг: глава Anthropic назвал ИИ золотистым ретривером и запретил над ним издеваться",
-   "summary": "Дарио Амодеи (Dario Amodei) сравнил ИИ-модель Claude с золотистым ретривером, объяснив это её дружелюбным характером.",
-   "link": "https://3dnews.ru/1152845",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152845/7832.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-18T20:16:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8a7eaf27d674",
-   "title": "OpenAI выделила $18,6 млн на распознавание лиц детей, пропустивших прививки",
-   "summary": "Simprints собирается создать систему, которая сможет узнавать одного и того же ребёнка по мере взросления и связывать его с медицинской историей Грант OpenAI Foundation получила британская некоммерческая организация…",
-   "link": "https://www.ixbt.com/news/2026/12/18/openai-vydelila-186-mln-na-raspoznavanie-lic-detei-propustivsix-privivki.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1758182/media-fb3b88061bf41783a70f1ce90572c219d9e133dd889e1172ce9dba49d761e7d5.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-18T20:12:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "4188e5bb8feb",
-   "title": "Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp",
-   "summary": "Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи.",
-   "link": "https://habr.com/ru/companies/raft/articles/1122146/?utm_campaign=1122146&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/97/44/97/9744971f64f047cc1f30c8ed1e9fcd6b.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-18T19:59:58+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d3fcd331a22e",
-   "title": "ChatGPT научился видеть и слышать одновременно — OpenAI представила голосовую модель GPT-Live-1.2",
-   "summary": "OpenAI представила новую голосовую ИИ-модель GPT-Live-1.2 с поддержкой полнодуплексного видео.",
-   "link": "https://3dnews.ru/1152841",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152841/ChatGPT_Live_Video_800x600.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-18T19:41:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5dff4c69c91a",
-   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-   "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption.",
-   "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-18T19:14:55+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f6740dc62a24",
-   "title": "Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз",
-   "summary": "У новой модели эмбеддингов pplx-embed-v2-context от Perplexity не было GGUF. Ни у кого.",
-   "link": "https://habr.com/ru/articles/1122210/?utm_campaign=1122210&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8f/a4/e8/8fa4e8300e56852969ab70505aad1b61.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-18T19:10:27+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3fcd0742358d",
-   "title": "Huawei собралась удвоить поставки ИИ-чипов — но просит покупателей приносить свою память",
-   "summary": "Huawei намерена поставить более 2 млн ИИ-чипов в 2027 году, что примерно вдвое превышает объём текущего года, и рассчитывает воспользоваться ограничениями США, мешающими Nvidia полноценно работать на китайском рынке.",
-   "link": "https://3dnews.ru/1152837",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152837/6454.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-18T19:08:00+00:00",
-   "category": "hardware"
   }
  ]
 }
