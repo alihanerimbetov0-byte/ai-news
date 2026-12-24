@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:16:19.331554+00:00",
+ "updated": "2026-12-24T22:55:31.439250+00:00",
  "categories": [
   {
    "id": "models",
@@ -108,6 +108,160 @@
   }
  ],
  "items": [
+  {
+   "id": "c556a47a1de8",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-24T22:32:42+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "f6416aa28975",
+   "title": "Илон Маск обещал выпустить «отличную игру, созданную ИИ» в этом году — у него осталась неделя",
+   "summary": "В прошлом году Илон Маск (Elon Musk) заявил, что его новая игровая студия xAI до конца 2026 года выпустит «отличную игру, созданную ИИ».",
+   "link": "https://3dnews.ru/1153094/ilon-mask-obeshchal-vipustit-otlichnuyu-igru-sozdannuyu-ii-v-etom-godu-u-nego-ostalas-nedelya",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153094/6545.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-24T20:16:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "7c2632e798ca",
+   "title": "MacBook Pro вместо датацентра — локальные модели теперь отстают от флагманских менее чем на год",
+   "summary": "Развитие нейросетей с открытыми весами позволяет запускать на ноутбуках ИИ-модели, сопоставимые по возможностям с недавними флагманскими облачными решениями.",
+   "link": "https://3dnews.ru/1153092/macbook-pro-vmesto-datatsentra-lokalnie-modeli-teper-otstayut-ot-flagmanskih-menee-chem-na-god",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153092/AI_laptop_1500x1000.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-24T20:12:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "b14fb62d8f9f",
+   "title": "ИИ вскрыл «заговор» учёных — в сотнях научных статей нашлись данные из генераторов случайных чисел",
+   "summary": "В научном сообществе возник скандал: ИИ-анализ миллионов опубликованных научных статей вскрыл многочисленные случаи махинаций учёных — как безобидных, чисто для синтеза иллюстративного материала, так и более…",
+   "link": "https://3dnews.ru/1153093/ii-vskril-zagovor-uchyonih-v-sotnyah-nauchnih-statey-nashlis-dannie-iz-generatorov-sluchaynih-chisel",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153093/dise.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-24T20:07:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "21563f10c1e8",
+   "title": "ИИ лишает людей работы, а создатели ChatGPT зовут их на зарплаты до 423 тысяч долларов в обычный офлайн",
+   "summary": "OpenAI открыла вакансии для развития фирменной розницы под запуск загадочного гаджета от бывшего дизайнера Apple Джони Айва.",
+   "link": "https://www.ixbt.com/news/2026/12/24/ii-lisaet-liudei-raboty-a-sozdateli-chatgpt-zovut-ix-na-zarplaty-do-423-tysiac-dollarov-v-obycnyi-oflain.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1847890/media-22fc90f3ae747959de67989e04aff112e83bd35b5eb3e2fce7db7b6cd25f95ca.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-24T19:52:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "2ac370172d90",
+   "title": "Нам предлагают токены Claude со скидкой 90%. На чём зарабатывают китайские фермы?",
+   "summary": "По одной только модели у нас за месяц могут набегать десятки миллиардов токенов. Так что за скидку в 5% я готов торговаться долго. А потом открываю Telegram, и мне предлагают Клода за десятую часть прайса Anthropic.",
+   "link": "https://habr.com/ru/companies/gptunnel/articles/1124896/?utm_campaign=1124896&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c6/87/e7/c687e7d1a387fc0dc7b4b62d79f3d881.jpeg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-24T19:49:58+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0621944ba668",
+   "title": "Забудьте про Android и iOS: представлен смартфон за $99, для которого придётся самостоятельно вайбкодить приложения",
+   "summary": "Компания Immortal Protocols представила смартфон Violet Phone, ключевой особенностью которого стала возможность самостоятельной доработки практически всего программного обеспечения с помощью ИИ, включая саму…",
+   "link": "https://3dnews.ru/1153086/zabudte-pro-android-i-ios-predstavlen-smartfon-za-99-dlya-kotorogo-pridyotsya-samostoyatelno-vaybkodit-prilogeniya",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153086/5436434.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-24T19:30:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "858b0070e215",
+   "title": "GPS, фонарик, защищенный корпус, датчики ЧСС и SpO2, 15 дней на одной зарядке и синхронизация со Strava, Apple Health и Google Fit — всего $80. Представлены умные часы Rollme G9 Pro",
+   "summary": "Это улучшенная версия Rollme G9 с более крупным экраном и увеличенной батареей Компания Rollme представила G9 Pro — улучшенную версию умных часов G9, вышедших в апреле.",
+   "link": "https://www.ixbt.com/news/2026/12/24/gps-fonarik-zashhishhennyi-korpus-datciki-css-i-spo2-15-dne-na-odnoi-zariadke-i-sinxronizaciia-so-strava-apple-health-i-google-fit-vsego-80-predstavleny-umnye-casy-rollme-g9-pro.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1847880/media-0099f7d539cf963925d9cfdca7622df7bee4d96936f6f219f80d656764096dcb.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-24T19:21:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "fa95d2ae61bd",
+   "title": "[Перевод] ИИ ускорил разработку, но обострил её главную проблему",
+   "summary": "ИИ позволяет писать код с такой скоростью, что разработчики уже не успевают осмысливать собственную кодовую базу. При этом технический долг никуда не исчезает — напротив, он может расти быстрее, чем когда-либо.",
+   "link": "https://habr.com/ru/companies/otus/articles/1124514/?utm_campaign=1124514&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f6/ab/db/f6abdb54f1edcb296e56436a450021dd.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-24T19:05:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "663e8d9782cb",
+   "title": "ChatGPT теперь может управлять бытовой техникой Samsung",
+   "summary": "Все работает через сервер SmartThings на базе протокола MCP Samsung выпустила официальный плагин SmartThings для ChatGPT, который позволяет управлять устройствами умного дома с помощью обычных текстовых команд.",
+   "link": "https://www.ixbt.com/news/2026/12/24/chatgpt-teper-mozet-upravliat-bytovoi-texnikoi-samsung.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1847876/media-3ef19551bea9c37519480bf6fa85e91c17d37cd33e9acdce096e68470c74a057.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-24T19:04:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "5fc860c03e16",
+   "title": "«ИИ уже умнее людей в важных областях»: Сэм Альтман потребовал государственного контроля над нейросетями",
+   "summary": "Генеральный директор OpenAI Сэм Альтман (Sam Altman) заявил, что модели искусственного интеллекта уже превосходят человека в некоторых важных областях.",
+   "link": "https://3dnews.ru/1153085/ii-uge-umnee-lyudey-v-vagnih-oblastyah-sem-altman-potreboval-gosudarstvennogo-kontrolya-nad-neyrosetyami",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153085/sam-altman.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-24T18:49:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e0d0718363b0",
+   "title": "Закон Стайна",
+   "summary": "Герберт Стайн, был известным экономистом и возглавлял Совет экономических советников при президенте Никсоне. Из закона Стайна можно вывести два практических следствия для всего, что не может продолжаться вечно.",
+   "link": "https://habr.com/ru/articles/1098816/?utm_campaign=1098816&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/73/e7/bd/73e7bd743320848fb05c75b0fe450a26.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-24T18:23:57+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "007856535022",
+   "title": "OpenAI захотела свои Apple Store — компания собирается открыть магазины и продавать там ИИ-гаджеты",
+   "summary": "OpenAI начала подготовку к розничным продажам своего первого устройства, дизайн которого разработал бывший главный дизайнер Apple Джони Айв (Jony Ive).",
+   "link": "https://3dnews.ru/1153083/openai-zahotela-svoi-apple-store-kompaniya-sobiraetsya-otkrit-magazini-i-prodavat-tam-iigadgeti",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153083/openai_01.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-24T18:08:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "dd87d41dc2fa",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-24T18:00:00+00:00",
+   "category": "tools"
+  },
   {
    "id": "e41c34940262",
    "title": "Разработчики представили смартфон Violet Phone, приложения для которого надо навайбкодить самостоятельно",
@@ -4353,160 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-21T11:03:54+00:00",
    "category": "models"
-  },
-  {
-   "id": "60ea716b43db",
-   "title": "Why People Hate Data Centers This Time Around",
-   "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-   "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-   "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-21T11:00:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "2733a76b4546",
-   "title": "2026 Was the Year of ‘Too Big to Fire’",
-   "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-   "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-   "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-21T11:00:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "0675f996b63d",
-   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
-   "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content…",
-   "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-21T10:52:47+00:00",
-   "category": "business"
-  },
-  {
-   "id": "8b23142fb230",
-   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-   "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-   "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-   "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-21T10:45:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4d7c2e61b462",
-   "title": "Пять раз, когда мой Laravel-монолит на нейросетях спасли не промпты, а база из 90-х",
-   "summary": "Как не-программист держит в проде Laravel-монолит, собранный с нейросетями: 5 реальных сбоев с биллингом, базой, правами Unix и очередями, которые вылечила база из 90-х.",
-   "link": "https://habr.com/ru/articles/1122988/?utm_campaign=1122988&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b2/c1/d3/b2c1d3b04822726ba9966510345f92b0.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T10:40:49+00:00",
-   "category": "other"
-  },
-  {
-   "id": "650bb505120a",
-   "title": "Google платит $1 млрд по иску FTC из-за Gemini для детей и даст школам выключить ИИ в поиске",
-   "summary": "У школ и родителей появится выключатель ИИ в поиске Google, а сам поиск останется. Обещаний сразу два: одно в соглашении с FTC, другое в блоге самой Google, и они заметно расходятся.",
-   "link": "https://habr.com/ru/companies/syntx_ai/articles/1122770/?utm_campaign=1122770&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ae/95/bd/ae95bd8cb8cad9012afa0584c3822818.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T10:08:53+00:00",
-   "category": "models"
-  },
-  {
-   "id": "812f57b4e704",
-   "title": "Как я выбираю видеокарту под локальную модель: RTX 3090, 4090, 5090 и мои RTX 5060 Ti и RTX 5070",
-   "summary": "Языковая модель нашего сайта объявлений работает на двух видеокартах, RTX 5060 Ti 16 ГБ и RTX 5070 12 ГБ, и целиком не помещается ни в одну из них.",
-   "link": "https://habr.com/ru/articles/1122968/?utm_campaign=1122968&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/23/80/5e/23805e6afe43fbb9761705b90ba02afd.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T10:06:59+00:00",
-   "category": "models"
-  },
-  {
-   "id": "6bbbff9d8088",
-   "title": "[Перевод] Почему робота легче научить танцевать, чем брать мягкие предметы?",
-   "summary": "Чтобы научить языковую модель продолжать фразу, можно взять готовый текст и спрятать его конец. А как научить робота наливать воду из кувшина в стакан? Сколько раз придётся показать ему, как это делается?",
-   "link": "https://habr.com/ru/companies/sibur_official/articles/1122902/?utm_campaign=1122902&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/65/8e/e6/658ee6293a87d66924b2143286db7a18.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T09:58:36+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ea3cb5a5b036",
-   "title": "Деньги на ИИ больше не дают без разбора — кредиторы всё жёстче оценивают риски OpenAI",
-   "summary": "По данным источников, кредиторы OpenAI стали предъявлять компании всё более жёсткие требования при обсуждении дальнейшего финансирования.",
-   "link": "https://3dnews.ru/1152905/dengi-na-ii-bolshe-ne-dayut-bez-razbora-kreditori-vsyo-gyostche-otsenivayut-riski-openai",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/21/1152905/ai_gold.png",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-21T09:54:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "869f82d467a6",
-   "title": "ИИ запустили на эмуляторе компьютера Apollo Guidance Computer, который использовался в лунных миссиях NASA",
-   "summary": "Модель из 81 415 параметров работает на эмуляторе бортового компьютера NASA, доставившего астронавтов на Луну.",
-   "link": "https://www.ixbt.com/news/2026/12/21/ii-zapustili-na-emuliatore-kompiutera-apollo-guidance-computer-kotoryi-ispolzovalsia-v-lunnyx-missiiax-nasa.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759209/media-4497cff34ca47ef3fbd748acece14cbe7f107ac36487a060bfc112b168bf44c0.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-21T08:37:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a971964c3973",
-   "title": "Дообучили модель от Сбера GigaAM-v4 и уже используем на проде: что стало лучше, а что хуже",
-   "summary": "Если почитать предыдущую статью «Сеня девелопер уходит → CNER Developer приходит» , то после нашего обучения v3 фраза звучала так:",
-   "link": "https://habr.com/ru/articles/1122676/?utm_campaign=1122676&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/c8/70/6c/c8706c25c6fd80e779477adce1e4910f.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T08:34:26+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4a9467ea96a8",
-   "title": "RTX 5070 против RTX 5060 Ti под локальную модель: Magnitude со своими правками на Windows 11 с нуля, андервольт и разгон",
-   "summary": "Языковая модель нашего сайта объявлений работает на двух видеокартах: RTX 5060 Ti 16 ГБ и RTX 5070 12 ГБ с более быстрой памятью.",
-   "link": "https://habr.com/ru/articles/1122882/?utm_campaign=1122882&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/46/ba/1c/46ba1cc6c722577fa75eaf83f0e5b1f1.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T08:15:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9c9ef697349f",
-   "title": "Дорабатываю движок Magnitude для пула сайта: logprobs, TLS и токены картинки",
-   "summary": "С Qwen4 на нашей RTX 5060 Ti движок Magnitude генерирует вдвое быстрее llama.cpp, но пулу сайта в нём не хватало возможностей, которые есть в llama.cpp.",
-   "link": "https://habr.com/ru/articles/1122880/?utm_campaign=1122880&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/7a/02/27/7a022768eabc779d2affcc44ab9d7fae.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T08:13:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "575141ad0cf1",
-   "title": "Microsoft: ИИ уже позволяет запускать кибератаки государственного уровня одним сообщением — защита от них будет дорожать",
-   "summary": "Сатья Наделла призвал дать специалистам по кибербезопасности доступ к самым мощным ИИ-инструментам Глава Microsoft Сатья Наделла заявил, что искусственный интеллект резко упростил проведение кибератак.",
-   "link": "https://www.ixbt.com/news/2026/12/21/microsoft-ii-uze-pozvoliaet-zapuskat-kiberataki-gosudarstvennogo-urovnia-odnim-soobshheniem-zashhita-ot-nix-budet-dorozat.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759185/media-7fa50b1c251930e77553928b26db6ecd2d655bae5980ca1eff4050c08fe224f4.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-21T08:08:00+00:00",
-   "category": "tools"
   }
  ]
 }
