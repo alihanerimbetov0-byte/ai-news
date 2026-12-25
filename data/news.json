@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:50:53.940225+00:00",
+ "updated": "2026-12-25T23:59:38.405740+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "a8120882957d",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-25T23:25:29+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "b1d65a373f88",
+   "title": "20 дней вместо 6 месяцев: SpaceX в 9 раз ускорила обучение мощной ИИ-модели Grok на 3,6 трлн параметров",
+   "summary": "Для этого используются 220 000 мощнейших ускорителей Nvidia GB300 SpaceX обучает ИИ-модель Grok с 3,6 трлн параметров примерно за 20 дней, используя кластер из 220 000 ускорителей Nvidia GB300.",
+   "link": "https://www.ixbt.com/news/2026/12/26/20-dnei-vmesto-6-mesiacev-spacex-v-9-raz-uskorila-obucenie-moshhnoi-ii-modeli-grok-na-36-trln-parametrov.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848363/media-f5447668c6f5189584cfe97a8e67759ef518b3e32b651953699e41117fccdc60.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-25T23:20:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "4464d7361c13",
+   "title": "Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
+   "summary": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке.",
+   "link": "https://habr.com/ru/articles/1125384/?utm_campaign=1125384&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/7b/94/bd/7b94bde2376fbfccd3a96b41f1c447a7.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-25T22:24:44+00:00",
+   "category": "models"
+  },
+  {
+   "id": "62bcd26cc78b",
+   "title": "Еще больше обязательного софта: Минцифры хочет обязать производителей смартфонов предустанавливать российские ИИ-помощники",
+   "summary": "Речь о двух наиболее популярных российских нейросетях Минцифры предложило включить российских ИИ-помощников в список обязательных для предустановки приложений на смартфоны.",
+   "link": "https://www.ixbt.com/news/2026/12/26/eshhe-bolse-obiazatelnogo-softa-mincifry-xocet-obiazat-proizvoditelei-smartfonov-predustanavlivat-rossiiskie-ii-pomoshhniki.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848335/media-ed4ea23542f9c1fb0940493dd73ee9bbaade6d53f07510c036fb5880b1cc4893.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-25T21:11:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "6e7796806eda",
+   "title": "Список MCP серверов для подключения к Claude / ChatGPT",
+   "summary": "На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе.",
+   "link": "https://habr.com/ru/articles/1125366/?utm_campaign=1125366&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/97/6e/5e/976e5ee7169e8cd3ddf088e2060bec96.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-25T20:19:56+00:00",
+   "category": "models"
+  },
+  {
+   "id": "dcd660caad5d",
+   "title": "Зарубежный ИИ отодвигают в сторону: Минцифры хочет сделать российские нейросети обязательными для чиновников, врачей и учителей",
+   "summary": "«Алиса» в школе, поликлинике, в энергетике и банках Минцифры предложило обязать государственные учреждения и организации из ряда чувствительных отраслей отдавать приоритет российским моделям искусственного интеллекта.",
+   "link": "https://www.ixbt.com/news/2026/12/25/zarubeznyi-ii-otodvigaiut-v-storonu-mincifry-xocet-sdelat-rossiiskie-neiroseti-obiazatelnymi-dlia-cinovnikov-vracei-i-ucitelei.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848301/media-ea2a2b99ef9eb8bf18030d5ab0c377197f75ff9f3b22c157c68cfdc26d785244.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-25T20:13:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8994cc6497f8",
+   "title": "ИИ отыскал на снимках «Аполлона-8» вспышку китайского ядерного взрыва, которая почти 60 лет оставалась незамеченной",
+   "summary": "Возможно, это единственная фотография ядерного взрыва из космоса Искусственный интеллект нашел на архивных снимках экспедиции «Аполлон-8» вспышку от китайского термоядерного взрыва, произошедшего почти 60 лет назад.",
+   "link": "https://www.ixbt.com/news/2026/12/25/ii-otyskal-na-snimkax-apollona-8-vspysku-kitaiskogo-iadernogo-vzryva-kotoraia-pocti-60-let-ostavalas-nezamecennoi.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848290/media-d980b8acd056d8cb745284b3acb6eec037d45e226f5b4edb8c613859ef3973fc.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-25T20:00:00+00:00",
+   "category": "other"
+  },
   {
    "id": "8544511bf901",
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
@@ -4429,83 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-21T21:19:25+00:00",
-   "category": "other"
-  },
-  {
-   "id": "9dc6c01753d5",
-   "title": "When AI can outthink us, what still makes humans special?",
-   "summary": "Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish \"Play Like a Champion Today.\" But…",
-   "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-21T21:08:03+00:00",
-   "category": "other"
-  },
-  {
-   "id": "153f06de80f0",
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users.",
-   "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-21T21:06:47+00:00",
-   "category": "models"
-  },
-  {
-   "id": "cfe6a5473e53",
-   "title": "Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта",
-   "summary": "27.11.2026 Минцифры РФ обнародовало несколько проектов нормативных актов о больших фундаментальных моделях искусственного интеллекта (БФМ).",
-   "link": "https://habr.com/ru/articles/1123310/?utm_campaign=1123310&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1123310/c8ae857d11d42c7e32da63b86a505e65/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-21T20:52:12+00:00",
-   "category": "models"
-  },
-  {
-   "id": "05f3524234a6",
-   "title": "Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику ‑, 0, + в физику и ИИ",
-   "summary": "Автор: Валентин Александрович Кретов ( ORCID: 0009-0008-8133-6169 ) Замороженный релиз с автотестами: GitHub https://github.com/Valentin-Kretov/Kretov-Matrix-3.0 Научный архив: Zenodo DOI: 10.5281/zenodo.24959836 В…",
-   "link": "https://habr.com/ru/articles/1123306/?utm_campaign=1123306&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/6e/ed/30/6eed307a70b8e4c9161c1232778a270e.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T20:32:33+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e2064b9c76cf",
-   "title": "Robots build solar farms as US solar power growth faces labor shortage",
-   "summary": "Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms along the way.",
-   "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-21T20:29:59+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f072385f9010",
-   "title": "Как я создавал Телеграм бота по закону",
-   "summary": "Хотел сделать простого бота: кидаешь голосовое - получаешь текст, а между этим запись в реестре РКН, уведомления о трансграничной передаче ПД, договор поручения с агрегатором, переписку с Cloudflare и Telegram и команду…",
-   "link": "https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1a/90/3e/1a903e28a73a81011cedd1db3cc8272d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-21T20:27:56+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "b0e7b232a28f",
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-21T20:14:47+00:00",
    "category": "other"
   }
  ]
