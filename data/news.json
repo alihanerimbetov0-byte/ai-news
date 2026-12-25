@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:55:31.439250+00:00",
+ "updated": "2026-12-25T06:00:05.143719+00:00",
  "categories": [
   {
    "id": "models",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 13
+   "count": 11
   },
   {
    "source": "MIT Tech Review",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,61 @@
   }
  ],
  "items": [
+  {
+   "id": "01858d8fec32",
+   "title": "Игровой мини-ПК без дискретной графики: GMKtec Neo X3 получит 8-ядерный Ryzen AI Max+ 388 и Radeon 8060S с производительностью на уровне GeForce RTX 5060 Laptop",
+   "summary": "И до 128 ГБ оперативной памяти GMKtec анонсировала две новые игровые мини-ПК — Neo X3 и Neo X6. Компания покажет их на выставке CES 2027, которая пройдет в начале января в Лас-Вегасе.",
+   "link": "https://www.ixbt.com/news/2026/12/25/igrovoi-mini-pk-bez-diskretnoi-grafiki-gmktec-neo-x3-polucat-8-iadernyi-ryzen-ai-max-388-i-radeon-8060s-s-proizvoditelnostiu-na-urovne-geforce-rtx-5060-laptop.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848007/media-3e3e661f37ba0757c5f484709cded6d1c77ecbdc739aa09c258474929d4c2129.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-25T05:48:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "3fd19194edae",
+   "title": "Состоялся релиз Swift SDK 1.0 для MCP",
+   "summary": "Apple и сообщество разработчиков MCP представили стабильную версию Swift SDK 1.0. Это готовая библиотека, с помощью которой можно подключать AI‑ассистентов к функциям и данным приложений.",
+   "link": "https://habr.com/ru/articles/1124952/?utm_campaign=1124952&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/25/9e/78/259e784161bbc36ab05e8878ddd11067.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-25T05:41:19+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a8af5ae67a48",
+   "title": "Battle: Muse Glimmer 1.5 vs Qwen4 35B. Basalt 0.11.0 vs llama.cpp vs stort0 на 5060 TI 16GB VRAM 64GB RAM",
+   "summary": "Моя предыдущая попытка сделать что-то вменяемое на Muse Glimmer провалилась полностью: вместо трехмерного сайта ничего, кроме как 2D лендинга с редким вкраплением трехмерки не получилось — в отличие от Qwen, который…",
+   "link": "https://habr.com/ru/articles/1124732/?utm_campaign=1124732&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f5/98/78/f5987888cd4f709a6c9e3f84d553402d.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-25T05:00:37+00:00",
+   "category": "models"
+  },
+  {
+   "id": "04a6638ccc6a",
+   "title": "Когда исчезнет профессия переводчика? Нейросети уже могут заменить переводчика, но пока делают серьезные ошибки",
+   "summary": "Всем привет! Я кандидат технических наук, занимаюсь научно-техническим переводом уже 20 лет. Развитие искусственного интеллекта сильно поменяло рынок переводов.",
+   "link": "https://habr.com/ru/articles/1124868/?utm_campaign=1124868&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e9/15/49/e9154942f7a3f557f13c86ca0d9fa47a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-25T04:30:35+00:00",
+   "category": "research"
+  },
+  {
+   "id": "0287ad444af8",
+   "title": "Как в ChatGPT Pro от $100 генерировать изображения без расхода основного лимита и активировать бесплатные API‑кредиты",
+   "summary": "У меня ChatGPT Pro за $200 в месяц. Столько же за полный месяц можно получить на вызовы API. Покажу, где включить бонус и как в моем редакторе получить до четырех картинок по одному описанию.",
+   "link": "https://habr.com/ru/articles/1124890/?utm_campaign=1124890&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/93/42/78/934278e9b0ab11be9e3ea2bb5a700af7.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-24T23:23:16+00:00",
+   "category": "tools"
+  },
   {
    "id": "c556a47a1de8",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -943,17 +998,6 @@
    "lang": "ru",
    "date": "2026-12-24T06:00:00+00:00",
    "category": "tools"
-  },
-  {
-   "id": "94791de5e0c1",
-   "title": "Когда исчезнет профессия переводчика? Нейросети уже могут заменить переводчика, но пока делают серьезные ошибки",
-   "summary": "Всем привет! Я кандидат технических наук, занимаюсь научно-техническим переводом уже 20 лет. Развитие искусственного интеллекта сильно поменяло рынок переводов.",
-   "link": "https://habr.com/ru/articles/1124414/?utm_campaign=1124414&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/60/cf/56/60cf56e181057da5fd98e61e5f2742b4.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-24T05:57:52+00:00",
-   "category": "research"
   },
   {
    "id": "eb955c92fc36",
@@ -4463,50 +4507,6 @@
    "lang": "en",
    "date": "2026-12-21T12:00:00+00:00",
    "category": "business"
-  },
-  {
-   "id": "ee91225c04c2",
-   "title": "Шесть настроек, которыми LLM в Kubernetes отличается от веб-сервиса, на примере Ollama",
-   "summary": "Helm-чарт Ollama можно поставить одной командой, и кластер быстро покажет «готово». Но модель к этому моменту ещё лежит на диске, а не в памяти GPU, поэтому первые запросы упираются в тайм-ауты.",
-   "link": "https://habr.com/ru/companies/vk/articles/1121806/?utm_campaign=1121806&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b0/ad/85/b0ad850a511a918244ab2e7677e4840b.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T11:33:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1d941fb613d8",
-   "title": "В iOS появились невидимые водяные знаки Google на изображениях, отредактированных с помощью ИИ",
-   "summary": "Apple начала отмечать невидимыми водяными знаками Google изображения, отредактированные в iOS при помощи инструментов искусственного интеллекта. Водяной знак SynthID появился в iOS 27.2.",
-   "link": "https://habr.com/ru/articles/1123024/?utm_campaign=1123024&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ee/b4/ae/eeb4ae704ba0bdaaa603939d81fe7495.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T11:09:54+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "ef009e3ecba5",
-   "title": "Казахстан готовит первый телескоп на орбите Луны и ИИ-диагностику 4 видов рака",
-   "summary": "Правительство утвердило 66 научно-технических заданий на 2027–2029 годы Казахстан включил разработку первого национального телескопа на орбите Луны и системы медицинской диагностики с помощью искусственного интеллекта в…",
-   "link": "https://www.ixbt.com/news/2026/12/21/kazaxstan-gotovit-pervyi-teleskop-na-orbite-luny-i-ii-diagnostiku-4-vidov-raka.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759265/media-d030eb8cbfce8c1711f0dae3f52323775d154b7fb78d116747e080d5c5fc6e9c.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-21T11:09:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "9f21d738b623",
-   "title": "Вышел Gemini Helium",
-   "summary": "В одной из демонстраций Google 25 агентов Gemini Helium одновременно тестируют трёхмерную игру на WebGL2. Отчёты собирает другая модель, Gemini Neon.",
-   "link": "https://habr.com/ru/articles/1122942/?utm_campaign=1122942&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/73/55/ab/7355aba74bbbc9947b3003245bd2ee96.webp",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-21T11:03:54+00:00",
-   "category": "models"
   }
  ]
 }
