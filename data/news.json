@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:53:42.884143+00:00",
+ "updated": "2026-12-26T13:03:37.845293+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -54,12 +54,12 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "OpenAI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,325 @@
   }
  ],
  "items": [
+  {
+   "id": "6507433b9c14",
+   "title": "QuantConnect на TypeScript: LEAN без Docker, Python и платного аккаунта",
+   "summary": "⚡ QuantConnect на TypeScript: LEAN без Docker, Python, платного аккаунта QuantConnect LEAN это де-факто стандарт написания торговых алгоритмов.",
+   "link": "https://habr.com/ru/articles/1125462/?utm_campaign=1125462&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e5/c1/ba/e5c1baa0b14a62332b6a171150b17e5a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T12:44:56+00:00",
+   "category": "research"
+  },
+  {
+   "id": "5209afd0bef9",
+   "title": "Почему при обучении нейросеть тысячи шагов топчется на месте",
+   "summary": "При обучении практически любой нейросети каждый наблюдал картину, когда быстрый рост точности сменялся долгим плато, и лишь в конце скачок к требуемому результату.",
+   "link": "https://habr.com/ru/articles/1125460/?utm_campaign=1125460&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/70/86/46/708646b535f5bfb826b3f9c805d10ce0.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T12:44:36+00:00",
+   "category": "other"
+  },
+  {
+   "id": "bf398a3aa6dc",
+   "title": "90 % в первой шестёрке: Claude Opus проверил мой RAG, и половину пришлось выключить",
+   "summary": "В первой части я собрал GGUF для pplx-embed-v2-context, эмбеддера от Perplexity, и расхвалил его за то, что он кодирует кусок текста, видя соседей.",
+   "link": "https://habr.com/ru/articles/1125458/?utm_campaign=1125458&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a5/04/c0/a504c02cfb84639cecc2c184450c9914.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-26T12:43:03+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f076fc13e10e",
+   "title": "ИИ-агенты атаковали 25 финансовых организаций за пять дней, потратив на работу всего $30: Microsoft обнаружила сотни открытых серверов, которыми пользовались злоумышленники, и изучила их переписки с ИИ",
+   "summary": "В одном случае агенты обработали почти 1,6 млрд токенов, помогая атаковать финансовые цели по всему миру ИИ-агенты помогли злоумышленнику организовать кампанию против 25 сетевых адресов финансовых организаций по всему…",
+   "link": "https://www.ixbt.com/news/2026/12/26/ii-agenty-atakovali-25-finansovyx-organizacii-za-piat-dnei-potrativ-na-rabotu-vsego-30-microsoft-obnaruzila-sotni-otkrytyx-serverov-kotorymi-polzovalis-zloumyslenniki-i-izucila-ix-perepiski-s-ii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848580/ai-image-an6h8qtzckiknurzpebxuc5c.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T12:33:00+00:00",
+   "category": "business"
+  },
+  {
+   "id": "8d8837f72595",
+   "title": "Китайские LLM с открытыми весами: почему бизнесу важна не только цена токена",
+   "summary": "Компания встроила ИИ во внутренние процессы. Пилот сработал, нагрузка возросла, и теперь рой агентов делает десятки запросов вместо одного от «кожаного мешка».",
+   "link": "https://habr.com/ru/companies/bothub/articles/1125450/?utm_campaign=1125450&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/0c/56/74/0c5674d4756d23ee8aa56864669c97ea.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T11:53:24+00:00",
+   "category": "models"
+  },
+  {
+   "id": "0f54409c4058",
+   "title": "10 000 нит, 35 мм, звук Bang & Olufsen и экран до 98 дюймов по цене от $1160. Представлены флагманские ТВ TCL Q10N и Q10N Pro",
+   "summary": "Тонкие безрамочные модели получили подсветку SQD-Mini LED, охват 100% BT.2020 и нейрочип TSR AI для апскейла из 2K в 4K Компания TCL открыла продажи телевизоров Q10N и Q10N Pro на базе подсветки SQD-Mini LED со…",
+   "link": "https://www.ixbt.com/news/2026/12/26/10-000-nit-35-mm-zvuk-bang-olufsen-i-ekran-do-98-diuimov-po-cene-ot-1160-predstavleny-flagmanskie-tv-tcl-q10n-i-q10n-pro.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848560/media-790e7953abf19d1208685d634205ef44f83c43dde79574317144d40126426c50.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T11:51:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "ca68fee5cfc7",
+   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+   "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says.",
+   "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T11:32:50+00:00",
+   "category": "models"
+  },
+  {
+   "id": "65f98173beef",
+   "title": "OpenAI развенчала историю о свадьбе ИИ-агентов и их «дочери»: сотрудник компании участвовал в эксперименте",
+   "summary": "Компания опубликовала подробный разбор поведения экспериментальной модели EIM-1: человек поощрял их активность и помог организовать виртуальную свадьбу OpenAI опубликовала подробный отчёт о поведении экспериментальной…",
+   "link": "https://www.ixbt.com/news/2026/12/26/openai-razvencala-istoriiu-o-svadbe-ii-agentov-i-ix-doceri-sotrudnik-kompanii-ucastvoval-v-eksperimente.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848543/media-220b9e8d7f8fc0fa4afdf7c2c23c60bebff0aeba837a49bd805829fb32b2789d.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T11:07:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "d3378fb8a04e",
+   "title": "Вайб-кодинг как нечаянный копипаст",
+   "summary": "Когда большая языковая модель, генерирующая приложение по вашему промпту, выдаёт исходный код, то для непосвящённого результат выглядит так, будто нейросеть писала код собственного сочинительства, подобно настоящему…",
+   "link": "https://habr.com/ru/articles/1125444/?utm_campaign=1125444&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/1e/23/4f/1e234fee7829ec39f6d6b0ca5edd701a.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T11:03:21+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c2ac9fa1e6e7",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-26T10:30:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "742f98de5ce7",
+   "title": "Одна работа, один бот: выкладываю инструкции и скиллы своих ботов",
+   "summary": "Сегодня я хотел рассказать в X, как у меня устроены боты. Получился пост в три строки: один бот ведёт X, второй занимается VPN, третий пишет отклики на Profi.ru. Сам посмотрел и понял, что толку от такого поста мало.",
+   "link": "https://habr.com/ru/articles/1125434/?utm_campaign=1125434&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1125434/3f25c86a3e0f13bdaf10fcf90dc51e67/",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-26T10:26:23+00:00",
+   "category": "other"
+  },
+  {
+   "id": "f3b0f44b8aff",
+   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long.",
+   "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T10:19:36+00:00",
+   "category": "models"
+  },
+  {
+   "id": "385c155c671c",
+   "title": "Даже Paint и «Блокнот» по подписке: Microsoft сделала платными некоторые ИИ-функции",
+   "summary": "В стандартных приложениях Paint и «Блокнот» в составе Windows 11 есть кнопки для доступа к функциям ИИ.",
+   "link": "https://3dnews.ru/1153140/dage-paint-i-bloknot-po-podpiskemicrosoft-sdelala-platnimi-nekotorie-iifunktsii",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/26/1153140/windows_1.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-26T10:09:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "cca13ec83181",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+   "source": "Wired",
+   "lang": "en",
+   "date": "2026-12-26T10:00:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "53f9a842be80",
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+   "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T09:48:43+00:00",
+   "category": "models"
+  },
+  {
+   "id": "36d91921c3ef",
+   "title": "Я попробовал Claude на Process Forge. Но не распробовал",
+   "summary": "Основная цель была получить грамотное ТЗ на драйвер для Клода от самого Клода (я так делал с Kimi K3, а так же просил людей помочь с Antigravity).",
+   "link": "https://habr.com/ru/articles/1125426/?utm_campaign=1125426&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/03/34/9b/03349bcce41cad71ef74a508b0fbb5eb.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T09:35:02+00:00",
+   "category": "models"
+  },
+  {
+   "id": "462e34af6ada",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules.",
+   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T09:34:32+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a51ec884f9df",
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.",
+   "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T09:34:13+00:00",
+   "category": "models"
+  },
+  {
+   "id": "51fc8e046e05",
+   "title": "Кино на выходные: «Искусственный интеллект» Луки Гуаданьино с Юрой Борисовым",
+   "summary": "Что делать, если вы, гениальный инженер, начитались Стругацких и Лема, верите в то, что ИИ должен нести свет в массы, не врать (быть паинькой) и вообще соблюдать три закона робототехники, но ваш гендир и друг оказался…",
+   "link": "https://habr.com/ru/companies/onlinepatent/articles/1125420/?utm_campaign=1125420&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/af/ef/2d/afef2d617c50b10156b8255ff2fdd738.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T09:02:03+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "59a76181be9a",
+   "title": "chillffi в DevOps для LLM: или как меня игнорирует Яндекс",
+   "summary": "24 сентября я сообщил в «Охоту за ошибками» Яндекса об обходе песочницы в ИИ-агенте Алисы: запущенный бинарный файл получал все capabilities, а ещё я увидел часть внутреннего кода.",
+   "link": "https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d8/0c/d0/d80cd0c547c5c163d3251a6ff2c19cd1.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T09:00:38+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f42cf98ffacc",
+   "title": "Кодовые агенты: зачем мы их используем и как не сделать из них проблему",
+   "summary": "Для чего мы вообще используем кодовых агентов? Здесь можно разделить всё на два блока. Первый — мы автоматизируем часть своей работы.",
+   "link": "https://habr.com/ru/articles/1125418/?utm_campaign=1125418&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1125418/d06d621b5f94c37eb88814f3bb1984d0/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T08:55:10+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "5b0a7fe2c471",
+   "title": "ChatGPT может перестать работать уже после Нового года. 5 шагов, чтобы не потерять годы своей работы",
+   "summary": "Представьте, что завтра вы открываете ChatGPT, а доступа к аккаунту больше нет. Что вы потеряете помимо оплаченной подписки?",
+   "link": "https://habr.com/ru/articles/1125412/?utm_campaign=1125412&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/75/a2/d8/75a2d8d2cfcfbad27043e303028beaf8.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T08:22:29+00:00",
+   "category": "other"
+  },
+  {
+   "id": "92d409ae1e35",
+   "title": "Я клубника, ты клубника, а почему у нас сын — нейрослоп?",
+   "summary": "Представьте, что вы проснулись, сварили кофе и открыли соцсети. Первый пост встречает вас фразой «Это не просто технология. Это революция». Автор второго предлагает переосмыслить привычное. Выйти за рамки. Открыть.",
+   "link": "https://habr.com/ru/companies/sibur_official/articles/1124018/?utm_campaign=1124018&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/41/c5/02/41c502b036447d3ab78141cb0b47bdb0.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-26T08:20:35+00:00",
+   "category": "other"
+  },
+  {
+   "id": "92c6fb9e355c",
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app.",
+   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T08:12:33+00:00",
+   "category": "models"
+  },
+  {
+   "id": "fb38b74d0105",
+   "title": "Сказка о КИПСИ",
+   "summary": "или Особенности национального внедрения искусственного интеллекта Осторожно: при обнаружении сходства с действительностью просьба сохранять спокойствие. Это всего лишь сказка, правда?",
+   "link": "https://habr.com/ru/articles/1125318/?utm_campaign=1125318&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/05/7e/3c057e42aec5667caac56a468187a46d.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T08:11:36+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a602584d0a15",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it.",
+   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T08:00:06+00:00",
+   "category": "models"
+  },
+  {
+   "id": "470c69b695da",
+   "title": "Сотни миллионов долларов на «раздевающие» нейросети и ботов 18+ потратил инвестор xAI и Grok Илона Маска",
+   "summary": "Andreessen Horowitz (a16z) раскритиковали за финансирование генераторов откровенных дипфейков и ботов для взрослого общения Один из крупнейших венчурных фондов в мире Andreessen Horowitz (a16z) оказался под огнем…",
+   "link": "https://www.ixbt.com/news/2026/12/26/sotni-millionov-dollarov-na-razdevaiushhie-neiroseti-i-botov-18-potratil-investor-xai-i-grok-ilona-maska.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848462/media-f8a7f1766e9b1298e93200839b497ff6f27a47475bf157297026a44bfdc13415.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T07:05:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3014dc9ce00a",
+   "title": "Программисты стали не нужны? Отлично. Давайте уберем еще и менеджеров",
+   "summary": "Помните песенку про прекрасное далеко? Надеюсь, кому-то я сейчас разблокировала воспоминание об этом прекрасном сериале.",
+   "link": "https://habr.com/ru/articles/1124934/?utm_campaign=1124934&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/44/d4/52/44d452827a9695b2bd6d5b0f3c208d92.jpeg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T07:00:29+00:00",
+   "category": "other"
+  },
+  {
+   "id": "528d95312fa9",
+   "title": "Не надо навязывать российский ИИ вместо зарубежных нейросетей. Идею Минцифры раскритиковал «Яндекс»",
+   "summary": "«Яндекс» оценил проект Минцифры об обязательном применении российского ИИ Обновлено : «Яндекс» связался с редакцией iXBT.com и уточнил, что предложение Минцифры от 25 декабря не комментировал, а приведенный комментарий…",
+   "link": "https://www.ixbt.com/news/2026/12/26/ne-nado-naviazyvat-rossiiskii-ii-vmesto-zarubeznyx-neirosetei-ideiu-mincifry-raskritikoval-iandeks.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848427/media-148389cc2e5f6e747658821cfc99867f22e4c224a5109cc54adf30ea2ce3afc0.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T06:01:00+00:00",
+   "category": "other"
+  },
   {
    "id": "60685cef3146",
    "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
@@ -4188,325 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-22T06:18:00+00:00",
    "category": "policy"
-  },
-  {
-   "id": "6baed1ebba2f",
-   "title": "В Индии приложения для астрологии обошли сервисы для знакомств",
-   "summary": "В Индии приложения, связанные с астрологией, впервые обошли приложения для знакомств по количеству скачиваний. При этом важную роль в их продвижении сыграл искусственный интеллект.",
-   "link": "https://habr.com/ru/articles/1123372/?utm_campaign=1123372&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/53/59/42/53594275c666b800db37bf487ad5571d.JPG",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T06:17:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "699ebb1e43c6",
-   "title": "Как я учил Telegram-бота чистить стикерпаки от мата и непристойных картинок",
-   "summary": "Хочется отправить смешной стикер в школьный чат, семейную группу или сообщество, где есть дети. Сам стикер безобидный, а среди остальных картинок набора встречаются матные надписи или непристойные рисунки.",
-   "link": "https://habr.com/ru/articles/1123378/?utm_campaign=1123378&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bd/f8/e7/bdf8e73aa92cbc5671d207c2d3956fa2.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T06:13:05+00:00",
-   "category": "other"
-  },
-  {
-   "id": "586fe44f9b01",
-   "title": "Игровым студиям стоит напрячься: новая модель OpenAI по текстовому описанию собрала фотореалистичную раллийную сцену с физикой и звуком",
-   "summary": "В отличие от видеогенераторов вроде Sora, новая модель создала полностью редактируемое 3D-окружение с физической симуляцией подвески Компания OpenAI продемонстрировала возможности своей новой закрытой исследовательской…",
-   "link": "https://www.ixbt.com/news/2026/12/22/igrovym-studiiam-stoit-napriacsia-novaia-model-openai-po-tekstovomu-opisaniiu-sobrala-fotorealisticnuiu-ralliinuiu-scenu-s-fizikoi-i-zvukom.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759562/media-a6c1024f26633bbd2072a1ba84be3a4ad89140c3f417733b26d686457d6644cc.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T06:12:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "47c0a6767025",
-   "title": "Anthropic предложила вернуть устные экзамены: компания опасается, что ИИ ослабляет самостоятельное мышление",
-   "summary": "Разработчик Claude призвал школы проверять не только правильность ответов, но и ход рассуждений учеников Anthropic направила предложения Королевской комиссии Южной Австралии по искусственному интеллекту: компания…",
-   "link": "https://www.ixbt.com/news/2026/12/22/anthropic-predlozila-vernut-ustnye-ekzameny-kompaniia-opasaetsia-cto-ii-oslabliaet-samostoiatelnoe-myslenie.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759557/media-3be3917f8518017de4bf8cc65ef9337a83522ac1a52353b3764dc400b01993a2.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T05:57:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3e92843ee387",
-   "title": "18 ГБ ОЗУ, кремний-углеродный аккумулятор на 12 000 мА·ч, зарядка 120 Вт и тепловизор: представлен защищённый монстр Blackview Xplore 6 Pro",
-   "summary": "Вместо телевика с внешним объективом, как у базового Xplore 6, Pro-версия получила тепловизор с ИИ-апскейлом Компания Blackview представила свой новый топовый защищённый смартфон — Blackview Xplore 6 Pro.",
-   "link": "https://www.ixbt.com/news/2026/12/22/18-gb-ozu-kremnii-uglerodnyi-akkumuliator-na-12-000-mac-zariadka-120-vt-i-teplovizor-predstavlen-zashhishhennyi-monstr-blackview-xplore-6-pro.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759547/media-94db7ccf9d27a9653273a940b6d8ef12956e5191832927a7ccac44f49500daac.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T05:44:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "59c77a50b392",
-   "title": "GPT-Ada за 48 часов создала покерного бота и превзошла результаты шести лет исследований",
-   "summary": "Модель OpenAI самостоятельно разработала метод оптимизации размеров ставок и создала программу, которую исследователь считает сильнейшей для игры один на один в безлимитный техасский холдем Исследователь OpenAI Ноам…",
-   "link": "https://www.ixbt.com/news/2026/12/22/gpt-ada-za-48-casov-sozdala-pokernogo-bota-i-prevzosla-rezultaty-sesti-let-issledovanii.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759545/media-77405876154bdd810f88b0c013a42c54c14fa5a822a710fdf737926f78f23343.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T05:43:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7992a90651d5",
-   "title": "Epic Games разрешит использовать ИИ в разработке игр, но запрещает передавать извлечённый из игр контент моделям для обучения",
-   "summary": "Ограничение появилось на фоне заявлений о том, что ИИ вскоре сможет создавать игры масштаба GTA 6 за несколько месяцев Epic Games вводит запрет на использование контента и программного кода, извлечённых из её…",
-   "link": "https://www.ixbt.com/news/2026/12/22/epic-games-razresit-ispolzovat-ii-v-razrabotke-igr-no-zapreshhaet-peredavat-izvlecennyi-iz-igr-kontent-modeliam-dlia-obuceniia.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759532/media-6360ce7567c6afac784beac5e335bc9bd9639910a700de1319b2e09d306d65bb.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T05:31:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "859c7a87f68a",
-   "title": "Агент поддержки закрывает 80% обращений — почему этой цифре нельзя верить и где ошибаются скептики",
-   "summary": "В AssemblyAI запустили своего агента поддержки, и за первую неделю он закрыл 80% обращений, но до живого оператора там нельзя добраться в обход бота.",
-   "link": "https://habr.com/ru/articles/1123280/?utm_campaign=1123280&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1123280/068380405901da1afd0670f536a6aa18/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T05:30:55+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "e811f8e792d7",
-   "title": "Ускоряем Qwen2.5-3B на обычном CPU до 3,8× без квантования: честный тест Speculative Decoding, PLD и ловушка BF16",
-   "summary": "Обычно локальную LLM на CPU разгоняют сжатием весов до 2–4 бит, но агрессивное квантование бьёт по логике и коду.",
-   "link": "https://habr.com/ru/articles/1123362/?utm_campaign=1123362&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/aa/31/38/aa3138459928b31d7e18bebe96e9771a.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T04:54:56+00:00",
-   "category": "models"
-  },
-  {
-   "id": "481ee1d85e7c",
-   "title": "Кредиторы ужесточают условия финансирования OpenAI на фоне растущих расходов на ИИ-инфраструктуру",
-   "summary": "OpenAI планирует вложить $600 млрд в вычислительную инфраструктуру до 2030 года, но её финансовые показатели вызывают всё больше вопросов Кредиторы OpenAI стали жёстче подходить к финансированию компании, опасаясь, что…",
-   "link": "https://www.ixbt.com/news/2026/12/22/kreditory-uzestocaiut-usloviia-finansirovaniia-openai-na-fone-rastushhix-rasxodov-na-ii-infrastrukturu.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759480/media-6c2da0095e0d8728456deca2299b91ca2680bfc58333daef67e673b0dc443529.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T04:22:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "07e75e56c173",
-   "title": "Почему семь из девяти патчей не прошли тест на автосохранение, хотя все исправили баг",
-   "summary": "Пока редактор сохранял «red», я успела поменять текст на «blue» и вернуть «red». Первая запись не удалась. Если редактор снова отправит «red», это повтор неудачного запроса или сохранение новой правки?",
-   "link": "https://habr.com/ru/articles/1123360/?utm_campaign=1123360&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/90/ae/16/90ae16ec6e57499153bce9e5a9684c75.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T04:21:24+00:00",
-   "category": "other"
-  },
-  {
-   "id": "461e6b595d90",
-   "title": "На стройке дата-центра для Anthropic обрушилась часть стального каркаса",
-   "summary": "В момент происшествия на площадке никого не было, пострадавших нет На площадке Monarch Compute Campus в американской Западной Вирджинии частично обрушилась стальная конструкция одного из строящихся зданий.",
-   "link": "https://www.ixbt.com/news/2026/12/22/na-stroike-data-centra-dlia-anthropic-obrusilas-cast-stalnogo-karkasa.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759478/media-d80f456f55616c93e5b6b0d81dc971e6b96f1ee7d70442d024cc2d17e69d5e12.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T04:15:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "6ad712cbb95f",
-   "title": "OpenAI предлагает использовать точность базовых моделей как ограничитель темпов развития ИИ — но метрика не отражает возможностей модели",
-   "summary": "Одинаковая оценка GPT-4o и более сильной o1 показывает, что показатель не учитывает прогресс, достигнутый после предварительного обучения моделей Главный научный сотрудник OpenAI Якуб Пачоцкий (Jakub Pachocki) предложил…",
-   "link": "https://www.ixbt.com/news/2026/12/22/openai-predlagaet-ispolzovat-tocnost-bazovyx-modelei-kak-ogranicitel-tempov-razvitiia-ii-no-metrika-ne-otrazaet-vozmoznostei-modeli.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759469/media-92ee9420681baa530b94f0f115d09a33d5e3835a5eb028227f008e8ebbcdf43f.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T04:02:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "be8abd48ed8e",
-   "title": "Туториал: настройка Android-эмулятор для прохождения верификации аккаунта Google на компьютере",
-   "summary": "Я долго не мог понять, почему Google так подозрительно относится к моему эмулятору. Я ставил обычный AVD, заходил в аккаунт — и получал доп. проверки, блокировки, «подозрительное устройство».",
-   "link": "https://habr.com/ru/articles/1122574/?utm_campaign=1122574&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d8/42/c8/d842c8fb99f139f5af153819d5ec1481.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T04:01:49+00:00",
-   "category": "other"
-  },
-  {
-   "id": "c4943f659461",
-   "title": "Думал, свой релей решит все. Оказалось, все наоборот",
-   "summary": "Это продолжение истории про chai. В прошлый раз я рассказывал, как после волн банов и перебора моделей появился проект, который патчит Antigravity и водит трафик к AI-сервисам через relay.",
-   "link": "https://habr.com/ru/articles/1123350/?utm_campaign=1123350&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/eb/28/7a/eb287a8261aee67f9e14a2e367b84998.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T03:32:54+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a0fc3e97e47a",
-   "title": "Почему RAG на голом косинусном сходстве врёт на русском: тест BM25, TF-IDF, E5 и гибрида RRF",
-   "summary": "На игрушечных тестах векторный поиск легко выдаёт 98%, но в реальной русской техдокументации путает exit code 137 с 143 и оценивает левый чанк в 0,866 косинуса.",
-   "link": "https://habr.com/ru/articles/1123220/?utm_campaign=1123220&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4b/a1/32/4ba1322dacc913f60821d74052d327a7.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T03:15:57+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f0903722f86a",
-   "title": "Налог на кириллицу: бенчмарк 8 токенизаторов (BPE, SentencePiece, WordPiece) на русском тексте, коде и JSON",
-   "summary": "Правило «один токен — четыре символа» работает для английского, но на русской документации, JSON и логах токенизаторы ведут себя радикально по-разному.",
-   "link": "https://habr.com/ru/articles/1123218/?utm_campaign=1123218&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/ca/7e/3a/ca7e3a6efdb7f3b1270301cb975539cb.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T03:13:55+00:00",
-   "category": "models"
-  },
-  {
-   "id": "47b66b718ff7",
-   "title": "Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу",
-   "summary": "# Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу Одно слово в переписке с поставщиком может стоить компании несколько процентов маржи: «Согласен» .",
-   "link": "https://habr.com/ru/articles/1123342/?utm_campaign=1123342&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/cc/c5/b1/ccc5b1f76e788b1542f7ff643f1c2884.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T00:17:09+00:00",
-   "category": "other"
-  },
-  {
-   "id": "28d968d7b7b0",
-   "title": "Opening an OpenAI Office in Canada",
-   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-22T00:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d54d29cbefb8",
-   "title": "Миллиарды на ветер — в США частично обрушился строящийся ИИ ЦОД для Microsoft и Anthropic",
-   "summary": "Незадолго до объявления о приостановке работ на флагманском объекте британского провайдера Nscale — кампусе Monarch Compute в Западной Вирджинии (США) — произошло частичное обрушение конструкций.",
-   "link": "https://servernews.ru/1152933",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/22/1152933/11.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-21T23:18:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "73718ec6f837",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-21T23:05:26+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "8bc5f20baea7",
-   "title": "OpenAI рассекретила GPT-Ada — исключительно опасную ИИ-модель, доступ к которой дадут только избранным",
-   "summary": "OpenAI раскрыла подробности о GPT-Ada — новой ИИ-модель, которая достигла критического уровня возможностей в области кибербезопасности.",
-   "link": "https://3dnews.ru/1152932/openai-rassekretila-gptada-isklyuchitelno-opasnuyu-iimodel-dostup-k-kotoroy-dadut-tolko-izbrannim",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/22/1152932/ada_01.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-21T22:23:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f024ed742a15",
-   "title": "В ответ на жалобы OpenAI ослабила ограничения для специалистов по кибербезопасности",
-   "summary": "Компания расширяет программу Daybreak, предоставляющую проверенным специалистам доступ к мощным ИИ-инструментам для поиска уязвимостей и тестирования защиты OpenAI выпустила GPT-6.2 Cyber — специализированную модель для…",
-   "link": "https://www.ixbt.com/news/2026/12/22/v-otvet-na-zaloby-openai-oslabila-ograniceniia-dlia-specialistov-po-kiberbezopasnosti.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759450/media-2a460aed77b4d29048f65d99f7bf58ed32adddf3f0eb7c1adf5b6bb9a5163a9f.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-21T21:59:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "70e02b673f88",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-21T21:55:48+00:00",
-   "category": "business"
-  },
-  {
-   "id": "15c463d157b8",
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-   "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-21T21:52:38+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "937f66906ced",
-   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-   "summary": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own…",
-   "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-21T21:44:38+00:00",
-   "category": "other"
-  },
-  {
-   "id": "05431011c586",
-   "title": "DeepSeek поставит пользователей на счётчик — стартап введёт плату за общение с ИИ, но не по подписке",
-   "summary": "Китайский стартап в сфере искусственного интеллекта DeepSeek планирует впервые ввести плату для пользователей своего веб-чат-бота и мобильного приложения.",
-   "link": "https://3dnews.ru/1152930/deepseek-postavit-polzovateley-na-schyotchik-startap-vvedyot-platu-za-obshchenie-s-ii-no-ne-po-podpiske",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/21/1152930/deepseek_title.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-21T21:44:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "3dba3987313e",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-21T21:35:40+00:00",
-   "category": "models"
-  },
-  {
-   "id": "58a440909d56",
-   "title": "Не ждёт, но готовится: Сэм Альтман, похоже, строит ядерный бункер на своём ранчо",
-   "summary": "Глава OpenAI Сэм Альтман (Sam Altman) потратил не менее $30 млн на приобретение, модернизацию и укрепление собственного загородного поместья Green Valley Ranch.",
-   "link": "https://3dnews.ru/1152931/ne-gdyot-no-gotovitsya-sem-altman-pohoge-stroit-yaderniy-bunker-na-svoyom-rancho",
-   "image": "https://3dnews.ru/assets/external/illustrations/2026/12/22/1152931/16343.jpg",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-21T21:35:00+00:00",
-   "category": "business"
   }
  ]
 }
