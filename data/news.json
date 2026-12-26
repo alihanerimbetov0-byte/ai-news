@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:59:38.405740+00:00",
+ "updated": "2026-12-26T05:53:42.884143+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "MIT Tech Review",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 13
+   "count": 11
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,17 @@
   }
  ],
  "items": [
+  {
+   "id": "60685cef3146",
+   "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
+   "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами.",
+   "link": "https://habr.com/ru/articles/1125398/?utm_campaign=1125398&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/b8/28/f9/b828f9d00b8f32f54cd9b9a4de50ea93.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T03:45:51+00:00",
+   "category": "tools"
+  },
   {
    "id": "a8120882957d",
    "title": "2026 was the year AI pace-quitting became a thing",
@@ -4496,17 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-21T21:35:00+00:00",
    "category": "business"
-  },
-  {
-   "id": "171aeb2650df",
-   "title": "Tesla V100 overclock",
-   "summary": "Если вы следили за моей серией про IBM AC922, то помните обещание, анлок частот V100 будет отдельным постом. Наберитесь терпения, пару минут и обещание выполнено.",
-   "link": "https://habr.com/ru/articles/1123308/?utm_campaign=1123308&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/5f/b1/57/5fb15717956d3ebf4f63a23d94e6b375.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-21T21:19:25+00:00",
-   "category": "other"
   }
  ]
 }
