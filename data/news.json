@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:52:12.984410+00:00",
+ "updated": "2026-12-26T23:40:36.682731+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,116 @@
   }
  ],
  "items": [
+  {
+   "id": "102fb1e88d50",
+   "title": "GeForce RTX 3090 обогнала саму себя в 2,6 раза: для запуска Alibaba Qwen4 35B разработчик отказался от Windows, Linux и CUDA",
+   "summary": "GeForce RTX 3090 разогнали до 300 токенов в секунду Видеокарта Nvidia GeForce RTX 3090 смогла генерировать более 300 токенов в секунду при запуске ИИ-модели Alibaba Qwen4-35B-A3B.",
+   "link": "https://www.ixbt.com/news/2026/12/27/geforce-rtx-3090-obognala-samu-sebia-v-26-raza-dlia-zapuska-alibaba-qwen4-35b-razrabotcik-otkazalsia-ot-windows-linux-i-cuda.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848709/media-1eff23390c8052fb1a4cedf767295c453462c579db472b30811c9738ae82ca9c.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T21:58:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "1088c21ad796",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-26T21:30:32+00:00",
+   "category": "business"
+  },
+  {
+   "id": "613181a7dac0",
+   "title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам",
+   "summary": "У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача.",
+   "link": "https://habr.com/ru/articles/1125556/?utm_campaign=1125556&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1125556/641b727faec687e8235ecab33889dd77/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T21:29:30+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9e77375ec881",
+   "title": "Google готовит новый формат рекламы в ИИ-поиске: Gemini будет объяснять выбор товара",
+   "summary": "Рекламные блоки будут сопровождаться пояснениями, почему определённый товар подходит под запрос пользователя, и дополнительными вопросами, ведущими к покупке Google планирует испытать новый формат рекламы внутри…",
+   "link": "https://www.ixbt.com/news/2026/12/26/google-gotovit-novyi-format-reklamy-v-ii-poiske-gemini-budet-obieiasniat-vybor-tovara.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848695/ai-image-sct2dkkksqshkapkyghmv3dl.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T20:59:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7d9f0df3639b",
+   "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
+   "summary": "За последние пару недель в ленте накопилось слишком много однотипных постов.",
+   "link": "https://habr.com/ru/articles/1125552/?utm_campaign=1125552&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/9d/0e/03/9d0e0352101467c22ca0c7a3ab9ebe5a.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T20:55:49+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "0c39dde6fa14",
+   "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
+   "summary": "В предыдущей публикации рассматривалась практическая реализация семантической связи (JSCC) для передачи коротких текстовых сообщений на КВ и УКВ поверх чирп-модуляции (CSS), позволяющая работать ниже уровня шумов и…",
+   "link": "https://habr.com/ru/articles/1125546/?utm_campaign=1125546&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/e6/f0/61/e6f061be602c9e14a06d52d998bdd1ba.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T20:48:22+00:00",
+   "category": "other"
+  },
+  {
+   "id": "8a544ed3b03f",
+   "title": "Microsoft закрыла 7 ИИ-функций «Блокнота» и генератор изображений Paint за платной подпиской Microsoft 365",
+   "summary": "Даже базовая подписка включает только 60 ИИ-кредитов в месяц, а неиспользованный остаток не переносится на следующий период Как выяснило издание Windows Latest, при попытке воспользоваться ИИ-инструментами в Paint и…",
+   "link": "https://www.ixbt.com/news/2026/12/26/microsoft-zakryla-7-ii-funkcii-bloknota-i-generator-izobrazenii-paint-za-platnoi-podpiskoi-microsoft-365.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848682/ai-image-nbzvt15k5jcd35z5cqfcle6r.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T20:19:00+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "3f57cd26996e",
+   "title": "ИИ увеличил поток законопроектов в Конгрессе США — Палате представителей придётся расширить штат юристов",
+   "summary": "Американские законодатели всё активнее используют ChatGPT и Claude для подготовки законопроектов Число законопроектов, внесённых в Конгресс США, выросло с менее чем 9 000 в 2017–2018 годах до более чем 13 500 в…",
+   "link": "https://www.ixbt.com/news/2026/12/26/ii-uvelicil-potok-zakonoproektov-v-kongresse-ssa-palate-predstavitelei-pridetsia-rassirit-stat-iuristov.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848679/ai-image-ceahhm4pqvexo3eh4v5asl2n.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-26T20:10:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "506c9be76b2e",
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters.",
+   "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-26T19:10:36+00:00",
+   "category": "models"
+  },
+  {
+   "id": "bb096a693976",
+   "title": "Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов",
+   "summary": "За 2026 год протокол MCP переехал из локальных stdio-скриптов в публичный интернет, а на днях команда Cisco выложила чекер по стандарту CIS MCP Server Benchmark — и показала, что базовые контроли протокола заваливают…",
+   "link": "https://habr.com/ru/articles/1125534/?utm_campaign=1125534&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/13/1c/a1/131ca1df24f0f971e547282c9953d08a.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-26T18:57:03+00:00",
+   "category": "models"
+  },
   {
    "id": "c750abab83ca",
    "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
@@ -4396,116 +4506,6 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-22T12:17:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c0efd3bb69fc",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "link": "https://openai.com/index/openai-safety-cases-update",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-22T12:00:00+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "dc58b0a92969",
-   "title": "Anthropic оценили в $2,07 трлн перед включением в Nasdaq 100: состояние соосновательницы достигло $33 млрд",
-   "summary": "Акции разработчика Claude за один день оказались на 87% выше цены IPO Рыночная стоимость Anthropic впервые превысила $2 трлн на закрытии торгов 18 декабря, за несколько дней до включения компании в индекс Nasdaq 100.",
-   "link": "https://www.ixbt.com/news/2026/12/22/anthropic-ocenili-v-207-trln-pered-vkliuceniem-v-nasdaq-100-sostoianie-soosnovatelnicy-dostiglo-33-mlrd.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759760/ai-image-9bsnilwc7hpdvgu8168eftw0.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T11:50:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "1d6c35620ade",
-   "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-   "summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check.",
-   "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-   "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-22T11:47:55+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4fe6352fb480",
-   "title": "Как я агентов контролировал и что из этого вышло",
-   "summary": "Каждый раз, когда я скачиваю uncensored модель, я со страхом её запускаю и пристально за ней слежу. Контролировать каждое действие агента невозможно, иначе ты превратишься в лудомана у игрового автомата.",
-   "link": "https://habr.com/ru/articles/1123554/?utm_campaign=1123554&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b2/7a/37/b27a37baa26523d5cc4a5c135aa77e15.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T11:19:21+00:00",
-   "category": "models"
-  },
-  {
-   "id": "52a6d8620ae6",
-   "title": "Nvidia выяснила: каждое 17-е «ИИ-ядро» для GPU содержит скрытые ошибки безопасности, даже если успешно прошло тесты",
-   "summary": "Причём обычные требования к нейросети — соблюдать безопасность, учитывать все допустимые входные данные и не гнаться за скоростью любой ценой — сами по себе проблему не устраняют Исследователи Nvidia проверили,…",
-   "link": "https://www.ixbt.com/news/2026/12/22/nvidia-vyiasnila-kazdoe-17-e-ii-iadro-dlia-gpu-soderzit-skrytye-osibki-bezopasnosti-daze-esli-uspesno-proslo-testy.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759726/media-18ddb02c1922291fe3a79fb3829c0093bc45ce9e30dc9e8619d04d7e0d0f9f08.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T11:12:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "1276c88183ba",
-   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-   "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-   "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-22T11:00:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "66bcceeacb0a",
-   "title": "Intel как заменитель Nvidia — китайские бигтехи собрались купить более 2 млн «синих» ускорителей",
-   "summary": "Intel заручилась крупными обязательствами китайских клиентов по закупке своих новых ИИ-ускорителей.",
-   "link": "https://3dnews.ru/1152954/intel-kak-zamenitel-nvidia-kitayskie-bigtehi-sobralis-kupit-bolee-2-mln-sinih-uskoriteley",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/22/1152954/intel.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-22T10:52:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "ea13722bb676",
-   "title": "Meta Muses can now talk to each other",
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
-   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-22T10:41:22+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "5c6bba1c6b03",
-   "title": "Все самые интересные про ИИ новости за несколько дней",
-   "summary": "За несколько дней вышло столько новостей об ИИ, что я решил собрать их в один дайджест.",
-   "link": "https://habr.com/ru/articles/1123528/?utm_campaign=1123528&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1123528/43292dd04c897ad0f9c7fc68e9f517e0/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T10:32:45+00:00",
-   "category": "other"
-  },
-  {
-   "id": "95c7110f93a6",
-   "title": "AI-агент в продакшене: 5 архитектурных вопросов, на которые надо ответить до запуска",
-   "summary": "Привет всем! Меня зовут Дима Бондарев, я занимаюсь бэкенд-разработкой 8 лет, последние 2 из них — в Авито . Расскажу сегодня о том, как мы работали с LLM и решали прикладную задачу. Дело в том, что в эк",
-   "link": "https://habr.com/ru/companies/avito/articles/1119946/?utm_campaign=1119946&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/68/25/4e/68254eb1085b13c2051a75cd192aa385.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T10:13:47+00:00",
    "category": "models"
   }
  ]
