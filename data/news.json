@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:52:47.881625+00:00",
+ "updated": "2026-12-27T23:54:47.053477+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,7 +39,7 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "source": "DeepMind",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "source": "MIT Tech Review",
@@ -108,6 +108,94 @@
   }
  ],
  "items": [
+  {
+   "id": "9c96e181c491",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-27T22:15:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "e5b7a6d8ea1d",
+   "title": "Sony разрешила себе обучать ИИ на персональных данных игроков PlayStation — отказаться нельзя",
+   "summary": "Sony обновила политику конфиденциальности, согласно которой она теперь может использовать персональные данные игроков для обучения моделей искусственного интеллекта.",
+   "link": "https://3dnews.ru/1153165/sony-razreshila-sebe-obuchat-ii-na-personalnih-dannih-igrokov-playstation-otkazatsya-nelzya",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/28/1153165/kerde-severin-NVD_32BBZFE-unsplash.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-27T22:09:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "319406e4949c",
+   "title": "Feature engineering на буровой и модель жесткой нити: как XGBoost слышит забой по устью",
+   "summary": "Привет, это снова Рамиль Максютов. В прошлой статье я рассказывал, как я делал софт для буровиков. За кадром осталась самая болезненная часть: как пришлось добывать признаки для детекции прихватов из-за осыпей.",
+   "link": "https://habr.com/ru/articles/1125852/?utm_campaign=1125852&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/33/f6/c6/33f6c640b2d266079f698491e0674ec6.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-27T21:54:59+00:00",
+   "category": "models"
+  },
+  {
+   "id": "89c608980293",
+   "title": "Почему ИИ никогда не будет нести ответственность",
+   "summary": "Давеча на Хабре наткнулся на интересную дискуссию об ответственности ИИ и решил стряхнуть пыль со своего юридического образования.",
+   "link": "https://habr.com/ru/articles/1125820/?utm_campaign=1125820&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/44/d2/33/44d23331cd5f6f5691914cd2b96f8b41.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-27T21:19:25+00:00",
+   "category": "other"
+  },
+  {
+   "id": "4c9c34993686",
+   "title": "Как мне пришлось стать из солодевелопера солобезопасником, и как я настроил агентов на защиту от атак на мой сервис",
+   "summary": "Я - солодевелопер. Делаю один финансовый сервис, и судя по всему достаточно успешно: в последнее время меня нон-стоп атакуют из дата-центров со всего мира.",
+   "link": "https://habr.com/ru/articles/1125466/?utm_campaign=1125466&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d7/88/e3/d788e3ed920836814f596cf7460a578c.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-27T21:02:05+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "d7ca41e34e93",
+   "title": "SoftBank приостановила подготовку SB Energy к IPO — под вопросом ИИ ЦОД для OpenAI за полтриллиона долларов",
+   "summary": "Японская SoftBank приостановила подготовку к выводу на публичные торги своего подразделения SB Energy, занимающегося дата-центрами.",
+   "link": "https://servernews.ru/1153157",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/27/1153157/crisis.png?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-27T20:45:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "f503dbae28bd",
+   "title": "LLM Wiki + Beads — что агент знает и что он делает",
+   "summary": "Wiki хорошо отвечает на вопрос «что мы знаем о системе». Но в многодневной работе агенту каждое утро нужно другое: где мы остановились, что уже проверено и чего пока нельзя делать.",
+   "link": "https://habr.com/ru/articles/1125836/?utm_campaign=1125836&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/4c/ee/1e/4cee1e16d3d5e0f4f870cc9df5e2e242.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-27T19:57:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "8e170930ce66",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-27T19:32:22+00:00",
+   "category": "models"
+  },
   {
    "id": "ee8c86c5cccd",
    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
@@ -4418,94 +4506,6 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-22T18:23:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "b11faa8b4df1",
-   "title": "Как спрашивать GigaChat: укажи регион, или не получишь толкового ответа",
-   "summary": "Интересную закономерность обнаружили в ответах Гигачата. Если задавать вопрос с упоминанием города (любого, хоть Москва, хоть Мухосранск), он дает хорошие ответы и нормальные локальные источники.",
-   "link": "https://habr.com/ru/articles/1123792/?utm_campaign=1123792&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/52/be/fc/52befc3dcd832b7ce4b932aa2293566d.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T18:10:06+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "670cdb9d59b9",
-   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-   "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-   "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-22T18:00:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5b7405d54ea9",
-   "title": "На стройке дата-центра для Anthropic обрушилась часть здания",
-   "summary": "В начале декабря на стройке Monarch Compute Campus в Западной Виргинии обрушилась часть металлического каркаса одного из зданий. Об этом 21 декабря сообщила Financial Times.",
-   "link": "https://habr.com/ru/articles/1123782/?utm_campaign=1123782&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9e/48/b3/9e48b371518a9736784991b04c4dc913.jpeg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T17:52:39+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "caee18f9678b",
-   "title": "Российская модель GigaChat 4 вошла в пятёрку лучших компактных ИИ-моделей по версии The AI Journal",
-   "summary": "Американское издание выделило её среди разработок Google, Alibaba и Nvidia за работу с длинными документами и сложными инструкциями Издание The AI Journal включило российскую ИИ-модель GigaChat 4 37B в подборку пяти…",
-   "link": "https://www.ixbt.com/news/2026/12/22/rossiiskaia-model-gigachat-4-vosla-v-piaterku-lucsix-kompaktnyx-ii-modelei-po-versii-the-ai-journal.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759866/media-22f4c3f986e22563b0e7d9db7d1f5e75abd28c6f694a8a5d72068b7202f57646.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T17:52:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e910a601dff8",
-   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-   "summary": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
-   "source": "Ars Technica",
-   "lang": "en",
-   "date": "2026-12-22T17:20:26+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "47662e9baa01",
-   "title": "Нейросеть научилась за миллисекунды находить ошибки в настройке зеркал будущих телескопов: разработка может помочь создавать обсерватории с эффективной апертурой до 50 метров для прямого наблюдения экзопланет",
-   "summary": "Алгоритм определяет смещение и наклон отдельных зеркал по изображению, которое формирует сам телескоп Учёные из Института астрофизики Канарских островов (IAC) разработали нейросеть, которая по изображению телескопа…",
-   "link": "https://www.ixbt.com/news/2026/12/22/neiroset-naucilas-za-millisekundy-naxodit-osibki-v-nastroike-zerkal-budushhix-teleskopov-razrabotka-mozet-pomoc-sozdavat-observatorii-s-effektivnoi-aperturoi-do-50-metrov-dlia-priamogo-nabliudeniia-ekzoplanet.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759856/media-c94c2c3bc90c8d5d09887178fa2bbb6ddeccd048a9531de3a58eaddf80bee60e.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T17:19:00+00:00",
-   "category": "research"
-  },
-  {
-   "id": "2f2b76b34c66",
-   "title": "502 — это не отказ",
-   "summary": "Клиент получил 502 от обратного прокси, а приёмщик сообщений к этому моменту запрос уже принял и эффект сделал необратимым. Клиент считает это отказом и повторяет — получатель получает второе сообщение.",
-   "link": "https://habr.com/ru/articles/1123742/?utm_campaign=1123742&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b9/50/70/b9507003bee67c0dffed12e32ce44440.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T16:56:18+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2f47437abf97",
-   "title": "TRUNCATE в деплое: 6,4 секунды пустого сайта",
-   "summary": "Импорт каталога на моём mobilerank.top шесть секунд держал сайт пустым: 5 августа 2026, прямо во время выкатки, 65 ответов подряд отдали ноль моделей вместо списка — у всех, включая поисковых роботов.",
-   "link": "https://habr.com/ru/articles/1123740/?utm_campaign=1123740&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/8c/de/c5/8cdec5e32cffcb811645230d1420d2c0.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T16:56:08+00:00",
    "category": "models"
   }
  ]
