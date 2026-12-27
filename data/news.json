@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:40:36.682731+00:00",
+ "updated": "2026-12-27T05:45:45.194386+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 1
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "source": "MIT Tech Review",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "01ba28313450",
+   "title": "Идеальный смартфон для пенсионеров, который очень долго разряжается. Покупатели вынесли вердикт о Redmi Note 18 Pro",
+   "summary": "Глава бренда Лу Вейбинг поделился отзывами владельцев об автономности, плавности системы и ИИ-защите Руководитель подразделения Redmi Лу Вейбинг, опубликовавший пост со своего флагманского Xiaomi 18, познакомил…",
+   "link": "https://www.ixbt.com/news/2026/12/27/idealnyi-smartfon-dlia-pensionerov-kotoryi-ocen-dolgo-razriazaetsia-pokupateli-vynesli-verdikt-o-redmi-note-18-pro.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848784/media-08ff64b4b045060eb879523cf90e202f4b145a03b48c9b1d39eb0fdedfe568e2.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-27T05:27:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a2106d4dc1d9",
+   "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+   "summary": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча —…",
+   "link": "https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3e/f1/7e/3ef17e69f204336379b7054ac91ab7d8.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-27T00:21:35+00:00",
+   "category": "research"
+  },
+  {
+   "id": "856208a697d4",
+   "title": "GPT-6.3 Astra нашла планету чуть больше Земли, на которой может быть жидкая вода",
+   "summary": "В 196 световых годах от Земли Исследователь Эмметт Бикер с помощью нейросети GPT-6.3 Astra обнаружил признаки возможной экзопланеты в архивных данных космического телескопа TESS.",
+   "link": "https://www.ixbt.com/news/2026/12/27/gpt-63-astra-nasla-planetu-cut-bolse-zemli-na-kotoroi-mozet-byt-zidkaia-voda.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848728/media-b50aea8fe1a1625daee87d76222a8007c476d749323d2cfb9c8cb840cb669c2c.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-27T00:18:00+00:00",
+   "category": "models"
+  },
   {
    "id": "102fb1e88d50",
    "title": "GeForce RTX 3090 обогнала саму себя в 2,6 раза: для запуска Alibaba Qwen4 35B разработчик отказался от Windows, Linux и CUDA",
@@ -4474,39 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-22T12:57:00+00:00",
    "category": "hardware"
-  },
-  {
-   "id": "7a5ccea5a08a",
-   "title": "Обучил модель, которая не забывает и быстро работает даже на телефоне",
-   "summary": "Год назад я опубликовал на Хабре два метода против катастрофического забывания.",
-   "link": "https://habr.com/ru/articles/1123588/?utm_campaign=1123588&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/f0/c1/d9/f0c1d9b7b89ced48b1617dd8054362e2.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T12:33:58+00:00",
-   "category": "models"
-  },
-  {
-   "id": "5076885caccd",
-   "title": "ИИ-агенты научились договариваться друг с другом — M**a объединила Muse в общую сеть",
-   "summary": "M**a наделила своих ИИ-агентов Muse способностью взаимодействовать и сотрудничать для достижения общих целей.",
-   "link": "https://3dnews.ru/1152960/iiagenti-nauchilis-dogovarivatsya-drug-s-drugom-meta-obedinila-muse-v-obshchuyu-set",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/22/1152960/muse-network.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-22T12:33:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "8c48d29d69f2",
-   "title": "200 ИИ-агентов за 73 часа вручную создали языковую модель на 100 млн параметров — без обучения",
-   "summary": "Она решила 32 новые задачи из 40 Компания Vals AI поручила 200 ИИ-агентам создать языковую модель с нуля — без обучения самой модели на текстовых данных.",
-   "link": "https://www.ixbt.com/news/2026/12/22/200-ii-agentov-za-73-casa-vrucnuiu-sozdali-iazykovuiu-model-na-100-mln-parametrov-bez-obuceniia.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759775/media-668c6b12c0e9381d040fe347ad8d7d46470a6077604ce0bec0e9b6bf524989f0.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T12:17:00+00:00",
-   "category": "models"
   }
  ]
 }
