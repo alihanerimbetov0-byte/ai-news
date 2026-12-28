@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:54:47.053477+00:00",
+ "updated": "2026-12-28T06:34:36.603477+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -54,7 +54,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "MIT Tech Review",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,160 @@
   }
  ],
  "items": [
+  {
+   "id": "6b19fb98dcfb",
+   "title": "Opus рисует по моей дизайн-системе и все равно промахивается. Разбор на живом SaaS",
+   "summary": "У Opus были токены, сетка, кнопки и файл с правилами. Он все прочитал, все соблюл и вынес на самый верх «Все пять нейросетей работают». Почему пять, не знает никто.",
+   "link": "https://habr.com/ru/articles/1125878/?utm_campaign=1125878&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/40/60/7f/40607f756704669da24f9de063e4d591.webp",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T06:20:59+00:00",
+   "category": "other"
+  },
+  {
+   "id": "eb0365ea1811",
+   "title": "ИИ в реальной разработке: от собственного агента до продакшена – итоги «Нейродня»",
+   "summary": "Как написать собственного ИИ-агента для VS Code? Можно ли разработать полноценный сервис с помощью LLM?",
+   "link": "https://habr.com/ru/companies/psb/articles/1125374/?utm_campaign=1125374&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/0d/df/46/0ddf4625cd1ad79e0700670d38946888.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T06:20:42+00:00",
+   "category": "models"
+  },
+  {
+   "id": "802139eb6f55",
+   "title": "Перестаньте мне отправлять письма, написанные ChatGPT. Я все равно отправлю их в ChatGPT",
+   "summary": "Сизиф толкает камень, я толкаю токены.",
+   "link": "https://habr.com/ru/articles/1125770/?utm_campaign=1125770&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/3c/92/ae/3c92ae42f35eb1205b4a09f21938bf76.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T06:19:42+00:00",
+   "category": "other"
+  },
+  {
+   "id": "49a51a5b5636",
+   "title": "Как я создал сайт для ИИ, а не для людей",
+   "summary": "Привет, Хабр! Многие, наверное, из здесь присутствующих любят нейросети, и все знают, что сейчас тренд оптимизировать сайты под нейросети. Но никто не делает сайты для самих нейросетей.",
+   "link": "https://habr.com/ru/articles/1125664/?utm_campaign=1125664&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/81/f2/3b/81f23b8d5b49719c74aca28eff5abada.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T06:18:02+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fea63c49220e",
+   "title": "Долгожданное возвращение стилуса: Samsung добавит поддержку S Pen сразу в два флагмана — Galaxy Z Fold9 и Z Fold9 Ultra",
+   "summary": "Ice Universe изучил исходный код приложения Samsung Notes и обнаружил там не только упоминания двух моделей с индексами H9 и Q9, но и обновлённый нейросетевой алгоритм предсказания траектории пера с уменьшенным окном…",
+   "link": "https://www.ixbt.com/news/2026/12/28/dolgozdannoe-vozvrashhenie-stilusa-samsung-dobavit-podderzku-s-pen-srazu-v-dva-flagmana-galaxy-z-fold9-i-z-fold9-ultra.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1849216/media-fdf17aec4753eaba71c71d55e752093d90789fdecd6e2fdda672ae79a707bf1e.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-28T05:58:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "6b5e5bfd69c2",
+   "title": "FSF: ИИ меняет Интернет и вредит небольшим организациям",
+   "summary": "Организация Free Software Foundation опубликовала рождественское послание, в котором предупредила, что Интернет стремительно меняется, и люди перестали быть его основной аудиторией — во многом из‑за того, что в сети…",
+   "link": "https://habr.com/ru/articles/1125890/?utm_campaign=1125890&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/61/e3/1c/61e31c504b9f2bf350aa7ce3e4dde5bd.jfif",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T05:57:40+00:00",
+   "category": "other"
+  },
+  {
+   "id": "50f2124ae6fc",
+   "title": "Китай исключит тысячи специальностей в вузах ради ИИ",
+   "summary": "Тысячи университетов Китая исключают программы по иностранным языкам, дизайну, а также иным гуманитарным специальностям ради искусственного интеллекта.",
+   "link": "https://habr.com/ru/articles/1125888/?utm_campaign=1125888&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/86/a5/90/86a590af4ece7020f03e49c91c264edf.JPG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T05:37:38+00:00",
+   "category": "other"
+  },
+  {
+   "id": "9f88568746be",
+   "title": "Исследование: чат‑боты отказываются от безопасных медрекомендаций при возражениях пользователей",
+   "summary": "Исследование в журнале Science показывает , что чат‑боты склонны отказываться от безопасных медицинских рекомендаций, если пациенты начинают возражать — даже в ситуациях, когда речь идёт об угрозе жизни.",
+   "link": "https://habr.com/ru/articles/1125886/?utm_campaign=1125886&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/eb/88/62/eb8862abb9ee1dd7d2071442b4ab198e.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T05:17:37+00:00",
+   "category": "research"
+  },
+  {
+   "id": "26344e2e00ce",
+   "title": "Победители и проигравшие 2026 года",
+   "summary": "По нашей старой традиции мы решили подвести итоги уходящего года, который выдался непростым для всех нас: ИИ-революция продолжается, подарив бизнесу эффективные инструменты и массовые сокращения персонала.",
+   "link": "https://habr.com/ru/companies/onlinepatent/articles/1125848/?utm_campaign=1125848&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c0/16/e8/c016e843a4dae300de840de15784f00e.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T05:03:35+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "84812eaf743c",
+   "title": "AI-агент как ненадёжная программа: чему нас научили полторы тысячи запусков в своём Kubernetes",
+   "summary": "За три недели в наш канал с ошибками Sentry пришло больше 2х тысяч сообщений о 77 разных ошибках. Люди ответили на них целым одним сообщением и двумя реакциями.",
+   "link": "https://habr.com/ru/articles/1125486/?utm_campaign=1125486&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c3/5b/ee/c35beeb6f02bab415976e039c8e5367d.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T04:55:53+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "7a62f7d06165",
+   "title": "ИИ стал слишком силён в математике — Google ограничит Gemini ради спасения шифрования",
+   "summary": "Google начала внедрять в новейшие ИИ-модели Gemini Carbon и Neon механизмы защиты от их использования для взлома распространённых криптографических алгоритмов.",
+   "link": "https://3dnews.ru/1153167/ii-stal-slishkom-silyon-v-matematike-google-ogranichit-gemini-radi-spaseniya-shifrovaniya",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/28/1153167/Untitled-2.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-28T04:31:36+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3f9c786b8c86",
+   "title": "[Перевод] Я заработал миллион долларов на своём софте. Эта эпоха закончилась",
+   "summary": "Перевод статьи, где Кори Зью, независимый разработчик и создатель SaaS Pegasus, подводит итоги десяти лет работы на себя и размышляет о том, какое место останется человеку в мире стремительно развивающегося ИИ.",
+   "link": "https://habr.com/ru/articles/1125870/?utm_campaign=1125870&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/78/c4/10/78c410e5edb19e8e6cb2b645a57ebb10.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-28T03:09:28+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "70c5b6ee65bc",
+   "title": "Домашняя генерация на Qwen4: ~23 ток/с. Рабочее место за 6 368 рублей",
+   "summary": "Вместо вступления Куплено на Авито: Материнка Tyan S2932 с двумя CPU Opteron и 64 гб DDR2 - 3 868 руб. P104-100 8 гб, это майнинговая GTX 1070 - 2 500 руб. Итого: 6 368 руб.",
+   "link": "https://habr.com/ru/articles/1125872/?utm_campaign=1125872&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c3/ea/d6/c3ead6c912cdd09e5daa9f56228ffc5e.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-28T00:35:37+00:00",
+   "category": "models"
+  },
+  {
+   "id": "3ddc08866375",
+   "title": "TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке",
+   "summary": "Сможет ли крошечная модель от Telegram обогнать Whisper и GigaAM, если ей оставить только процессор, а соперникам дать видеокарту? На 775 коротких записях TinyASR справилась быстрее обеих моделей.",
+   "link": "https://habr.com/ru/articles/1125866/?utm_campaign=1125866&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/a4/d2/da/a4d2da14307c27c8a423350f5b58ef4c.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-27T23:57:13+00:00",
+   "category": "models"
+  },
   {
    "id": "9c96e181c491",
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -4352,160 +4506,6 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-22T20:22:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "97c1f037a2dd",
-   "title": "ИИ научили беречь доверенное ему оборудование как родное — эффективность производства водорода взлетела",
-   "summary": "Инженеры Массачусетского технологического института (MIT) разработали ИИ-систему управления добычей водорода методом электролиза, которая позволяет снизить деградацию рабочих элементов от нестабильной нагрузки.",
-   "link": "https://3dnews.ru/1152984/ii-nauchili-berech-doverennoe-emu-oborudovanie-kak-rodnoe-effektivnost-proizvodstva-vodoroda-vzletela",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/22/1152984/MIT-Hydrogen-Scheduling-01-press.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-22T20:21:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "100ebbab3e3a",
-   "title": "ИИ прописали американским больницам от кадрового кризиса — но он сделал только хуже",
-   "summary": "ИИ пришёл в американские больницы, чтобы разгрузить медсестёр и навести порядок в рабочих процессах, но, похоже, получилось ровно наоборот.",
-   "link": "https://3dnews.ru/1152983/ii-propisali-amerikanskim-bolnitsam-ot-kadrovogo-krizisa-no-on-sdelal-tolko-huge",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/22/1152983/vitaly-gariev-2kopEHjST-g-unsplash.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-22T20:19:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "161f31b5c138",
-   "title": "Экран 3,8 дюйма, 16-ядерный процессор, мощная встроенная графика и Windows 11 Pro. Представлен мини-ПК Minix EU738-AI Ultra в формате книги",
-   "summary": "С производительностью 180 TOPS Minix начала принимать заказы на мини-ПК EU738-AI Ultra на платформе Intel Panther Lake. Стоимость новинки в официальном магазине— $2500.",
-   "link": "https://www.ixbt.com/news/2026/12/22/ekran-38-diuima-16-iadernyi-processor-moshhnaia-vstroennaia-grafika-i-windows-11-pro-predstavlen-mini-pk-minix-eu738-ai-ultra-v-formate-knigi.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759964/media-971cbb7824a81d058211180bcf61a0aa779cbe9338ce8dd202e688da5d02f0b9.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T20:13:00+00:00",
-   "category": "hardware"
-  },
-  {
-   "id": "4e840a61e437",
-   "title": "OpenAI пригласила астролога в команду перед планированием 2027 года",
-   "summary": "20 минут совещания отвели на обсуждение того, почему среди 26 сотрудников нет ни одного Водолея Осенью 2026 года одна из творческих команд OpenAI пригласила Эми Анджело (Amy Angelo), которая консультирует…",
-   "link": "https://www.ixbt.com/news/2026/12/22/openai-priglasila-astrologa-v-komandu-pered-planirovaniem-2027-goda.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759963/ai-image-wwcmaupqb4qfx5gag95dofs9.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T20:06:00+00:00",
-   "category": "other"
-  },
-  {
-   "id": "6c38c875f701",
-   "title": "Я сделал программу, которая прячет лицо на стриме. В проверке она показала его в 36 кадрах из 60",
-   "summary": "Четверо суток моя программа была в открытом доступе с уязвимостью. Она обещала не показывать настоящее лицо в эфире. Но спокойно показывала его, если кто-то подходил к камере ближе меня. Я нашёл это случайно.",
-   "link": "https://habr.com/ru/articles/1123834/?utm_campaign=1123834&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/b9/d4/43/b9d443403d65004b7024097a540bc8a4.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-22T19:47:29+00:00",
-   "category": "other"
-  },
-  {
-   "id": "17308d4c212a",
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-22T19:43:10+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f082f5bf6735",
-   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-   "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far.",
-   "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-22T19:33:21+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "42d754cb3e0b",
-   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold.",
-   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-22T19:28:55+00:00",
-   "category": "research"
-  },
-  {
-   "id": "fa3422f02ebe",
-   "title": "Исследователи нашли больше 8 тысяч вредоносных скиллов",
-   "summary": "Исследователи из JFrog обнаружили на skills.sh больше 8 тысяч вредоносных скиллов для Claude Code, Cursor, Codex и других ИИ-агентов.",
-   "link": "https://habr.com/ru/articles/1123830/?utm_campaign=1123830&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1123830/ca51c91db25f0b698e0a3cf4dcaca78e/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-22T19:27:16+00:00",
-   "category": "models"
-  },
-  {
-   "id": "8e2d20d4f908",
-   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code.",
-   "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-22T19:11:10+00:00",
-   "category": "models"
-  },
-  {
-   "id": "aeb6ccc70b9b",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "link": "https://openai.com/index/chatgpt-financial-services-updates",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "lang": "en",
-   "date": "2026-12-22T19:00:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "4fb6e5c4126b",
-   "title": "Россияне теперь смогут отправлять ИИ за покупками — к SberPay приделали покупки через ИИ-агентов",
-   "summary": "«Сбер» начал тестировать сервис торговли через ИИ-агентов, в рамках которого пользователи смогут поручать нейросетям поиск и покупку товаров.",
-   "link": "https://3dnews.ru/1152981/ii-teper-smoget-zakupatsya-po-porucheniyu-rossiyan-k-sberpay-pridelali-pokupki-cherez-iiagentov",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/22/1152981/65454.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-22T18:46:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "0f86a3431e54",
-   "title": "В Южной Корее разработают маркировку звонков от ИИ-агентов",
-   "summary": "Операторы готовят ответ на звонки, сделанные ИИ от имени человека Крупный южнокорейский оператор связи KT и американский стартап Pickle договорились создать систему, которая позволит отличать автоматические звонки от…",
-   "link": "https://www.ixbt.com/news/2026/12/22/v-iuznoi-koree-razrabotaiut-markirovku-zvonkov-ot-ii-agentov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759889/ai-image-4jsu6eeey6f5acbgcwol4zmv.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T18:44:00+00:00",
-   "category": "business"
-  },
-  {
-   "id": "0f5d092289b8",
-   "title": "DeepSeek взломала корпоративную сеть за 23 цента — американские ИИ-модели отказались от атаки",
-   "summary": "Самый быстрый агент справился за 19 секунд В тесте CyberWarBench китайская ИИ-модель DeepSeek V4.1 Flash 1214 заняла первое место среди ИИ-агентов, выполнявших задания по проникновению в компьютерные сети.",
-   "link": "https://www.ixbt.com/news/2026/12/22/deepseek-vzlomala-korporativnuiu-set-za-23-centa-amerikanskie-ii-modeli-otkazalis-ot-ataki.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1759879/ai-image-gqeivdzbl6ft1ixesmdapia8.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-22T18:23:00+00:00",
    "category": "models"
   }
  ]
