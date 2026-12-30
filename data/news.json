@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:13:01.113949+00:00",
+ "updated": "2026-12-30T02:41:56.611329+00:00",
  "categories": [
   {
    "id": "models",
@@ -34,7 +34,7 @@
   {
    "source": "3DNews",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "Ars Technica",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,72 @@
   }
  ],
  "items": [
+  {
+   "id": "db0ad3c41bf5",
+   "title": "про внимание",
+   "summary": "Тут куча прогнозов подвалило на 2027 год, дам и я свой. Не рискну давать на весь год, но на первую половину дам: ВНИМАНИЕ станет основной хайповой ценностью. Внимание в смысле концепта ресурса (возобновляемого).",
+   "link": "https://habr.com/ru/articles/1126862/?utm_campaign=1126862&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/65/69/a3/6569a3260fb85d66d2cd138338266151.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-30T02:34:35+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fe00794231f4",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-30T00:02:26+00:00",
+   "category": "other"
+  },
+  {
+   "id": "64ebc72ed8fe",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-29T23:23:56+00:00",
+   "category": "other"
+  },
+  {
+   "id": "77b0e5c73041",
+   "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
+   "summary": "После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — DOSBox 0.63 ?",
+   "link": "https://habr.com/ru/articles/1126854/?utm_campaign=1126854&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/c4/93/0a/c4930ad9004c10d17ff80e3997b873dd.PNG",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-29T23:06:45+00:00",
+   "category": "models"
+  },
+  {
+   "id": "225754897dd8",
+   "title": "ИИ приблизился к доказательству «единой теории математики», над которой учёные бьются уже 60 лет",
+   "summary": "Анонимный пользователь GitHub опубликовал подготовленное с помощью искусственного интеллекта предполагаемое доказательство значительной части программы Ленглендса — обширной системы математических гипотез, которую часто…",
+   "link": "https://3dnews.ru/1153257/ii-priblizilsya-k-dokazatelstvu-edinoy-teorii-matematiki-nad-kotoroy-uchyonie-byutsya-uge-60-let",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/30/1153257/2232.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-29T22:50:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "f8c877cc7fa4",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-29T22:44:41+00:00",
+   "category": "business"
+  },
   {
    "id": "269a4e1e6769",
    "title": "Китайская Moore Threads бросила вызов флагманским стойкам Nvidia — 256 ускорителей MTT S6000 в одном кластере",
@@ -4441,72 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-24T14:19:27+00:00",
    "category": "models"
-  },
-  {
-   "id": "ddd1daec3b92",
-   "title": "Разработчик неофициального порта GTA VI на ПК под названием Vodka закрыл проект",
-   "summary": "Разработчик неофициального порта Grand Theft Auto VI на ПК под названием Vodka объявил о закрытии проекта.",
-   "link": "https://habr.com/ru/articles/1124808/?utm_campaign=1124808&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/31/17/57/31175721fead91d7aab659ad5daff80d.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-24T14:06:46+00:00",
-   "category": "other"
-  },
-  {
-   "id": "2b8eb0cf4596",
-   "title": "Как собрать материалы для 36-часового курса за 15 минут",
-   "summary": "14 минут и 31 секунда – столько потребовалось ИИ-агенту CourseOS, чтобы собрать комплект учебных материалов для 36-часового курса.",
-   "link": "https://habr.com/ru/articles/1124806/?utm_campaign=1124806&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/bd/0d/de/bd0ddeb7cbcf10e8d1845369fd39a4dc.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-24T14:06:23+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "2310d25c52cc",
-   "title": "Что теряет ИИ-агент, когда из 30 функций ему оставляют пять",
-   "summary": "Пока разработчики экономят токены, русский язык подкидывает им омонимию, многозначность и коварные местоимения.",
-   "link": "https://habr.com/ru/companies/bothub/articles/1124804/?utm_campaign=1124804&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/aa/61/e8/aa61e84a1be58a54f53a3215bb8bb515.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-24T14:03:25+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "ef080b5efb91",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "source": "The Verge",
-   "lang": "en",
-   "date": "2026-12-24T13:08:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7cb0c1779842",
-   "title": "Claude 5.6 больше не обещает JSON по схеме, но счёт за неудачный ответ выставит",
-   "summary": "21 декабря вместе с Claude Opus 5.6 и Sonnet 5.6 в changelog Anthropic появилась короткая запись: модели перешли на Structured Outputs v2, и API больше не гарантирует, что ответ совпадёт с вашей JSON-схемой.",
-   "link": "https://habr.com/ru/articles/1124746/?utm_campaign=1124746&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2c/ea/83/2cea833524fc8d10cc844bea59ad8666.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-24T12:25:53+00:00",
-   "category": "models"
-  },
-  {
-   "id": "e0e681da203b",
-   "title": "MCP-серверы в песочнице и при защите почты: передаем рутину аналитика ИБ агентам",
-   "summary": "Почему песочница сочла файл вредоносным? Письмо не дошло до адресата — его остановил фильтр, или произошел сбой при доставке?",
-   "link": "https://habr.com/ru/companies/pt/articles/1124626/?utm_campaign=1124626&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/4c/38/04/4c38043f2de9cf75d9efa96642317cba.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-24T12:19:04+00:00",
-   "category": "tools"
   }
  ]
 }
