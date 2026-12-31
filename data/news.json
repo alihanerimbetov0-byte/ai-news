@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:54:44.386395+00:00",
+ "updated": "2026-12-31T23:37:29.382717+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,12 +39,12 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 8
+   "count": 5
   },
   {
    "source": "DeepMind",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 2
   },
   {
    "source": "Google AI",
@@ -59,7 +59,7 @@
   {
    "source": "MIT Tech Review",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "OpenAI",
@@ -73,8 +73,8 @@
   },
   {
    "source": "The Decoder",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 10
   },
   {
    "source": "The Verge",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,83 @@
   }
  ],
  "items": [
+  {
+   "id": "5a5c5b654dfc",
+   "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+   "summary": "В прошлой статье я разобрал базовую настройку llama.cpp на трёх устройствах с чипами Qualcomm: отключение OpenCL на Adreno, отказ от mmap при перепаковке весов и привязку потоков к быстрым ядрам.",
+   "link": "https://habr.com/ru/articles/1127350/?utm_campaign=1127350&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/db/60/eb/db60ebd771a0146595897ea8c8abfd50.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-31T21:45:08+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f1038ee62232",
+   "title": "Новая статья: Итоги 2026 года в новостях 3DNews — топ-10 самых громких и ярких сюжетов",
+   "summary": "ИИ-агенты, угроза взлома шифрования, триллионные инвестиции, дефицит комплектующих, возвращение людей к Луне и скандал вокруг главы Nvidia.",
+   "link": "https://3dnews.ru/1153022/itogi-2026-goda",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/23/1153022/itogi_26_001.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-31T21:00:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "a318a3d8deb1",
+   "title": "Почему градиентный спуск идёт зигзагами и когда помогает стандартизация",
+   "summary": "Почему градиентный спуск движется зигзагами, хотя градиент на каждой итерации указывает направление наискорейшего роста функции?",
+   "link": "https://habr.com/ru/articles/1127354/?utm_campaign=1127354&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/d4/88/50/d488500f06b2b28056a799cc5aeea454.jpg",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-31T20:23:24+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "a1e8725328a2",
+   "title": "AI is coming up with math that even experts find strange",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-31T19:27:58+00:00",
+   "category": "other"
+  },
+  {
+   "id": "26a355511aa9",
+   "title": "ИИ OpenAI придумал новую математику — учёные признали, что не до конца понимают открытия нейросети",
+   "summary": "ИИ-агенты OpenAI разработали математический метод, который удалось применить к нескольким фундаментальным задачам, десятилетиями остававшимся нерешенными.",
+   "link": "https://3dnews.ru/1153322/ii-openai-pridumal-novuyu-matematiku-uchyonie-priznali-chto-ne-do-kontsa-ponimayut-otkritiya-neyroseti",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153322/deepmind_ai_math_1440x810.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-31T19:22:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "be9c863d2cb5",
+   "title": "Маск сдержал обещание наполовину — Grok 5 вышел, но не для всех",
+   "summary": "30 декабря компания SpaceX открыла доступ к бета-версии своей новейшей модели Grok 5 для ограниченного круга пользователей, выполнив обещание гендиректора Илона Маска (Elon Musk) выпустить её вскоре после Рождества.",
+   "link": "https://3dnews.ru/1153321/mask-sdergal-obeshchanie-napolovinu-grok-5-vishel-no-ne-dlya-vseh",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153321/mariia-berezovsky-9rDIpHOE9IY-unsplash.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-31T19:19:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "787488f77b6e",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-31T18:30:00+00:00",
+   "category": "business"
+  },
   {
    "id": "bb82e15a0567",
    "title": "Бум ИИ вытесняет китайские смартфоны с европейского рынка — а санкции США осложняют работу фабрик",
@@ -219,6 +296,17 @@
    "category": "other"
   },
   {
+   "id": "b48775e7142e",
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt…",
+   "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-31T13:59:56+00:00",
+   "category": "models"
+  },
+  {
    "id": "b80f7cdad138",
    "title": "Sony разрешила использовать персональные данные пользователей PlayStation для обучения ИИ",
    "summary": "Отказа от использования данных для обучения моделей не предусмотрено Sony изменила политику конфиденциальности PlayStation, добавив разрешение использовать персональную информацию игроков для разработки и обучения…",
@@ -239,6 +327,28 @@
    "lang": "ru",
    "date": "2026-12-31T13:50:45+00:00",
    "category": "research"
+  },
+  {
+   "id": "0a0f45cb7279",
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program.",
+   "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-31T13:31:12+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9a29288387ce",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human.",
+   "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-31T12:33:29+00:00",
+   "category": "models"
   },
   {
    "id": "677b8494d693",
@@ -318,6 +428,17 @@
    "category": "other"
   },
   {
+   "id": "c3abe531a5a6",
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role.",
+   "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-31T11:07:55+00:00",
+   "category": "business"
+  },
+  {
    "id": "d7cb393fc217",
    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
    "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
@@ -382,6 +503,17 @@
    "lang": "ru",
    "date": "2026-12-31T10:00:42+00:00",
    "category": "models"
+  },
+  {
+   "id": "e1b61e887c84",
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+   "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography.",
+   "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-31T09:55:57+00:00",
+   "category": "research"
   },
   {
    "id": "b3303c57c9f9",
@@ -1460,6 +1592,17 @@
    "lang": "en",
    "date": "2026-12-30T00:02:26+00:00",
    "category": "other"
+  },
+  {
+   "id": "5ad9c8e16bd3",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "summary": "",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+   "source": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-30T00:00:00+00:00",
+   "category": "policy"
   },
   {
    "id": "64ebc72ed8fe",
@@ -4364,149 +4507,6 @@
    "lang": "en",
    "date": "2026-12-26T10:30:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "742f98de5ce7",
-   "title": "Одна работа, один бот: выкладываю инструкции и скиллы своих ботов",
-   "summary": "Сегодня я хотел рассказать в X, как у меня устроены боты. Получился пост в три строки: один бот ведёт X, второй занимается VPN, третий пишет отклики на Profi.ru. Сам посмотрел и понял, что толку от такого поста мало.",
-   "link": "https://habr.com/ru/articles/1125434/?utm_campaign=1125434&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1125434/3f25c86a3e0f13bdaf10fcf90dc51e67/",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-26T10:26:23+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f3b0f44b8aff",
-   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long.",
-   "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-26T10:19:36+00:00",
-   "category": "models"
-  },
-  {
-   "id": "385c155c671c",
-   "title": "Даже Paint и «Блокнот» по подписке: Microsoft сделала платными некоторые ИИ-функции",
-   "summary": "В стандартных приложениях Paint и «Блокнот» в составе Windows 11 есть кнопки для доступа к функциям ИИ.",
-   "link": "https://3dnews.ru/1153140/dage-paint-i-bloknot-po-podpiskemicrosoft-sdelala-platnimi-nekotorie-iifunktsii",
-   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/26/1153140/windows_1.jpg?no-transform",
-   "source": "3DNews",
-   "lang": "ru",
-   "date": "2026-12-26T10:09:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "cca13ec83181",
-   "title": "You’ll Need to Update Your Phone More Often Now",
-   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-   "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-26T10:00:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "53f9a842be80",
-   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-   "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-26T09:48:43+00:00",
-   "category": "models"
-  },
-  {
-   "id": "36d91921c3ef",
-   "title": "Я попробовал Claude на Process Forge. Но не распробовал",
-   "summary": "Основная цель была получить грамотное ТЗ на драйвер для Клода от самого Клода (я так делал с Kimi K3, а так же просил людей помочь с Antigravity).",
-   "link": "https://habr.com/ru/articles/1125426/?utm_campaign=1125426&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/03/34/9b/03349bcce41cad71ef74a508b0fbb5eb.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T09:35:02+00:00",
-   "category": "models"
-  },
-  {
-   "id": "462e34af6ada",
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules.",
-   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-26T09:34:32+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a51ec884f9df",
-   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.",
-   "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-26T09:34:13+00:00",
-   "category": "models"
-  },
-  {
-   "id": "51fc8e046e05",
-   "title": "Кино на выходные: «Искусственный интеллект» Луки Гуаданьино с Юрой Борисовым",
-   "summary": "Что делать, если вы, гениальный инженер, начитались Стругацких и Лема, верите в то, что ИИ должен нести свет в массы, не врать (быть паинькой) и вообще соблюдать три закона робототехники, но ваш гендир и друг оказался…",
-   "link": "https://habr.com/ru/companies/onlinepatent/articles/1125420/?utm_campaign=1125420&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/af/ef/2d/afef2d617c50b10156b8255ff2fdd738.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T09:02:03+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "59a76181be9a",
-   "title": "chillffi в DevOps для LLM: или как меня игнорирует Яндекс",
-   "summary": "24 сентября я сообщил в «Охоту за ошибками» Яндекса об обходе песочницы в ИИ-агенте Алисы: запущенный бинарный файл получал все capabilities, а ещё я увидел часть внутреннего кода.",
-   "link": "https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/d8/0c/d0/d80cd0c547c5c163d3251a6ff2c19cd1.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T09:00:38+00:00",
-   "category": "models"
-  },
-  {
-   "id": "f42cf98ffacc",
-   "title": "Кодовые агенты: зачем мы их используем и как не сделать из них проблему",
-   "summary": "Для чего мы вообще используем кодовых агентов? Здесь можно разделить всё на два блока. Первый — мы автоматизируем часть своей работы.",
-   "link": "https://habr.com/ru/articles/1125418/?utm_campaign=1125418&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1125418/d06d621b5f94c37eb88814f3bb1984d0/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T08:55:10+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "5b0a7fe2c471",
-   "title": "ChatGPT может перестать работать уже после Нового года. 5 шагов, чтобы не потерять годы своей работы",
-   "summary": "Представьте, что завтра вы открываете ChatGPT, а доступа к аккаунту больше нет. Что вы потеряете помимо оплаченной подписки?",
-   "link": "https://habr.com/ru/articles/1125412/?utm_campaign=1125412&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/75/a2/d8/75a2d8d2cfcfbad27043e303028beaf8.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T08:22:29+00:00",
-   "category": "other"
-  },
-  {
-   "id": "92d409ae1e35",
-   "title": "Я клубника, ты клубника, а почему у нас сын — нейрослоп?",
-   "summary": "Представьте, что вы проснулись, сварили кофе и открыли соцсети. Первый пост встречает вас фразой «Это не просто технология. Это революция». Автор второго предлагает переосмыслить привычное. Выйти за рамки. Открыть.",
-   "link": "https://habr.com/ru/companies/sibur_official/articles/1124018/?utm_campaign=1124018&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/41/c5/02/41c502b036447d3ab78141cb0b47bdb0.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-26T08:20:35+00:00",
-   "category": "other"
   }
  ]
 }
