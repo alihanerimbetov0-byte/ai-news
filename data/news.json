@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:03:09.213254+00:00",
+ "updated": "2026-12-31T09:27:02.384066+00:00",
  "categories": [
   {
    "id": "models",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 12
+   "count": 8
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,94 @@
   }
  ],
  "items": [
+  {
+   "id": "0b6c8cd328de",
+   "title": "Токены вдвое дешевле: новогодняя акция в Token Factory",
+   "summary": "Привет, Хабр! С 31 декабря до 11 января все модели из каталога Token Factory доступны со скидкой 50%.",
+   "link": "https://habr.com/ru/companies/selectel/articles/1126486/?utm_campaign=1126486&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/71/b3/5c/71b35c9f462d2bb313bd645d47ac0269.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-31T09:00:36+00:00",
+   "category": "models"
+  },
+  {
+   "id": "a041ef37aff7",
+   "title": "Как сменить провайдера в OpenCode, сохранить часть диалога и не отправить старую версию файла",
+   "summary": "OpenCode прочитал layout.txt, я заменила в нём единственную строку и через --fork продолжила разговор с другим провайдером. В первом же запросе к нему нашлась старая строка.",
+   "link": "https://habr.com/ru/articles/1127244/?utm_campaign=1127244&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1127244/0574d144771d2c1016d28cd06259beb1/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-31T08:33:04+00:00",
+   "category": "other"
+  },
+  {
+   "id": "fdf9733138f1",
+   "title": "M**a выделила $1 млрд на скупку бумажных книг для обучения ИИ — после книги уничтожались",
+   "summary": "M**a поставила перед собой цель сделать свои ИИ-модели умнее и догнать конкурентов в лице OpenAI, Anthropic и Google.",
+   "link": "https://3dnews.ru/1153305/meta-videlila-1-mlrd-na-skupku-bumagnih-knig-dlya-obucheniya-ii-posle-knigi-unichtogalis",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153305/books.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-31T08:23:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "9b5c357947c3",
+   "title": "«Это я их отключил, а не они нас»: Илон Маск разнес The New York Times за статью о краже кода Anthropic для обучения Grok и раскрыл детали конфликта",
+   "summary": "Глава SpaceX назвал газету худшей в мире, объяснил масштаб обучения своей нейросети и сообщил о новом контракте Tesla с разработчиками Claude Глава SpaceX Илон Маск обрушился с жесткой критикой на газету The New York…",
+   "link": "https://www.ixbt.com/news/2026/12/31/eto-ia-ix-otkliucil-a-ne-oni-nas-ilon-mask-raznes-the-new-york-times-za-statiu-o-kraze-koda-anthropic-dlia-obuceniia-grok-i-raskryl-detali-konflikta.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850552/media-258cb7d9d89c132ad12d3f1cba5bd16795891c02f226383e491d7f11470e8e54.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-31T06:49:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "e0239336cd7d",
+   "title": "Speech-to-Speech: как я НЕ создал ИИ-Деда Мороза",
+   "summary": "В последнее время в ленте TikTok мне попадались ролики с голосовыми ИИ-агентами, которые в реальном времени общаются с людьми по телефону как настоящие люди.",
+   "link": "https://habr.com/ru/companies/timeweb/articles/1117590/?utm_campaign=1117590&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/ce/dc/6b/cedc6bffa8ff7144fa04ec9eb36eda48.png",
+   "source": "Хабр · ML",
+   "lang": "ru",
+   "date": "2026-12-31T06:06:24+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "6ed0231edd39",
+   "title": "Настоящий автопилот для смартфона: голосовой помощник Gemini Live сможет сам открывать приложения на Android",
+   "summary": "Новая функция прямого управления интерфейсом обнаружена в сборке приложения Google 17.88 Разработчики Google готовят крупное обновление для голосового режима Gemini Live, которое превратит ассистента в полноценного…",
+   "link": "https://www.ixbt.com/news/2026/12/31/nastoiashhii-avtopilot-dlia-smartfona-golosovoi-pomoshhnik-gemini-live-smozet-sam-otkryvat-prilozeniia-na-android.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850536/media-6f2d5ae6fe3cca3108b2e587bef5c2f647f163fe0c4dcff33b615a6214579cd1.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-31T05:45:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "c94edc58c3a8",
+   "title": "Google что-то недоговаривает — хакер мог украсть не только код Gemini, но и «мозги» нейросетей",
+   "summary": "Масштабы рождественского взлома Google могут оказаться гораздо серьёзнее, чем первоначально предполагалось.",
+   "link": "https://3dnews.ru/1153298/google-chtoto-nedogovarivaet-haker-mog-ukrast-ne-tolko-kod-gemini-no-i-mozgi-neyrosetey",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153298/fqwqwdddqdq.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2026-12-31T03:06:06+00:00",
+   "category": "models"
+  },
+  {
+   "id": "bb234a4f2037",
+   "title": "Илон Маск анонсировал ИИ Grok 5, который превосходит существующие передовые модели",
+   "summary": "SpaceX AI уже начала закрытое тестирование новой модели Илон Маск объявил, что следующая большая языковая модель компании SpaceX AI будет называться Grok 5.",
+   "link": "https://www.ixbt.com/news/2026/12/31/ilon-mask-anonsiroval-ii-grok-5-kotoryi-prevosxodit-sushhestvuiushhie-peredovye-modeli.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850504/media-e3a95422cc05f124d7796127f2a1086bf46542ceb30d7e66e06b8862dcb12ec6.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-31T02:29:00+00:00",
+   "category": "models"
+  },
   {
    "id": "7fcb2dc0873a",
    "title": "Искусственный интеллект съедает рабочие места: число вакансий для выпускников в Британии рухнуло на 80%",
@@ -4418,94 +4506,6 @@
    "source": "Хабр · ИИ",
    "lang": "ru",
    "date": "2026-12-25T15:16:44+00:00",
-   "category": "other"
-  },
-  {
-   "id": "69b57cf8a29a",
-   "title": "800 работ по Legal AI, которые необходимо прочитать… но лучше не надо",
-   "summary": "Пока мы каждый день пытаемся прочитать что-нибудь умное про ИИ, один мой гениальный коллега, AI-архитектор, вывел универсальное правило: не читать вообще ничего. Если оно того стоит, то как-нибудь пробьется само.",
-   "link": "https://habr.com/ru/articles/1125270/?utm_campaign=1125270&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/2e/ef/0b/2eef0b7b5141a3fa1ad72db884d11368.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-25T15:03:44+00:00",
-   "category": "other"
-  },
-  {
-   "id": "d286b23a57c6",
-   "title": "Прототипы контрактов и декларативные тесты",
-   "summary": "Давно уже экспериментирую с тем, как заставить AI писать сносный код, чтобы после генерации не скатываться во многочасовой рефакторинг.",
-   "link": "https://habr.com/ru/articles/1125268/?utm_campaign=1125268&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1125268/9da90febf2d62d72e9941b34779ace7e/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-25T15:01:23+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f4fe30a8bff3",
-   "title": "Вышла Hy4.1 flash от Tencent. Компьютером управляет лучше, стоит столько же",
-   "summary": "В канун западного Рождества крупных релизов обычно не ждешь. Но Tencent решила продуктивно закончить год и 24 декабря компания выложила Hy4.1 flash, обновление своей легкой модели.",
-   "link": "https://habr.com/ru/companies/selectel/articles/1125204/?utm_campaign=1125204&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/a9/1f/82/a91f82a223af35f36b2821f1a8646d22.jpeg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-25T15:00:12+00:00",
-   "category": "models"
-  },
-  {
-   "id": "cda358d17623",
-   "title": "10 вопросов вендору на демо платформы ИИ-агентов",
-   "summary": "В первой части мы собирали паспорт инициативы: десять ответов, которые компании стоит записать до первой встречи с вендором. Эта часть о самой встрече. Начну с двух сценариев из нашего исследования «Платформы ИИ-агентов.",
-   "link": "https://habr.com/ru/articles/1125266/?utm_campaign=1125266&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3f/22/73/3f2273cb71df48ef73a5e029d8ad1775.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-25T14:58:48+00:00",
-   "category": "research"
-  },
-  {
-   "id": "5c72181a6bb8",
-   "title": "Как я собираю микросервисный веб-продукт командой агентов: декомпозиция в 8 шагов",
-   "summary": "Привет, Хабр! Меня зовут Даниил Пилипенко, я CEO SymbioWay. Я собрал мультиагентный фреймворк, который по команде build product запускает сборку микросервисного продукта с фронтендом и автотестами.",
-   "link": "https://habr.com/ru/articles/1125244/?utm_campaign=1125244&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1125244/6188b6ef242922b11b7b9c997ee6eb39/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-25T14:46:02+00:00",
-   "category": "business"
-  },
-  {
-   "id": "3a27f28c632a",
-   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training.",
-   "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-25T14:43:05+00:00",
-   "category": "policy"
-  },
-  {
-   "id": "d69869999e1a",
-   "title": "Как вырастить сеньора, если работу джуна теперь выполняет ИИ?",
-   "summary": "С нынешними сеньорами есть одна проблема. Они не вечны. Кто займет их место? В общем-то, ответ очевиден — сегодняшние мидлы. А кто придет на место мидлов? У нынешних джунов сегодня есть очень опытный конкурент.",
-   "link": "https://habr.com/ru/articles/1125236/?utm_campaign=1125236&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/32/e1/4e/32e14e3140d3c4ce625c8214f29513e0.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-25T14:34:29+00:00",
-   "category": "other"
-  },
-  {
-   "id": "f97d729801bf",
-   "title": "Быстрый инференс деревьев решений на CPU",
-   "summary": "В последнее время я довольно глубоко погружён во всё, что касается эффективного представления и обработки деревьев .",
-   "link": "https://habr.com/ru/articles/1125234/?utm_campaign=1125234&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/62/7f/f7/627ff7cbb52583021fbe447855edf837.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-25T14:33:57+00:00",
    "category": "other"
   }
  ]
