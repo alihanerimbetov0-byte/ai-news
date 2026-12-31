@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:37:28.601675+00:00",
+ "updated": "2026-12-31T01:03:09.213254+00:00",
  "categories": [
   {
    "id": "models",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 9
+   "count": 12
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "7fcb2dc0873a",
+   "title": "Искусственный интеллект съедает рабочие места: число вакансий для выпускников в Британии рухнуло на 80%",
+   "summary": "Молодым специалистам всё труднее найти работу Количество вакансий для выпускников вузов в Великобритании за четыре года сократилось почти на 80%.",
+   "link": "https://www.ixbt.com/news/2026/12/31/iskusstvennyi-intellekt-sieedaet-rabocie-mesta-cislo-vakansii-dlia-vypusknikov-v-britanii-ruxnulo-na-80.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850492/media-d0c4296391b41ea4c336675879f1cba3de46b409e88d6fa985753755a36adfad.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-31T00:30:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "413fea0a135a",
+   "title": "Broadcom готовит чудовищные ИИ-ускорители: 6000 мм² кремния, 12 стеков памяти HBM и потребление 3000 Вт",
+   "summary": "Без жидкостного охлаждения — никак Broadcom готовит ИИ-ускорители с энергопотреблением более 3000 Вт, для охлаждения которых потребуется специальная система жидкостного охлаждения.",
+   "link": "https://www.ixbt.com/news/2026/12/31/broadcom-gotovit-cudovishhnye-ii-uskoriteli-6000-mm2-kremniia-12-stekov-pamiati-hbm-i-i-potreblenie-3000-vt.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850491/media-ea5e9efd7f8e81bd066277cbbbd72dda718217ec52443203bf5c85ea9bc1fdef.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-31T00:19:00+00:00",
+   "category": "hardware"
+  },
+  {
+   "id": "1aa1ad1f82b8",
+   "title": "Вайбкодинг 2026: Итоги года",
+   "summary": "В августе я писал , как в одиночку делать то, что раньше требовало команды. А в декабре мой друг начал разрабатывать собственные проекты. Но дело в том, что до этого он вообще никогда не занимался программированием.",
+   "link": "https://habr.com/ru/articles/1127230/?utm_campaign=1127230&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/0c/a2/f1/0ca2f1254b35c3ccb902a9ef1aea9f9f.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2026-12-31T00:12:58+00:00",
+   "category": "other"
+  },
+  {
+   "id": "e60cc11cdbfb",
+   "title": "Представлен ИИ-переводчик Pocketalk Z, который переводит на 34 языка без Wi-Fi, Bluetooth и мобильной связи",
+   "summary": "Распознавание речи перевод осуществляются непосредственно на устройстве, движок основан на модели Google TranslateGemma Японская компания Pocketalk представила автономный переводчик Pocketalk Z, который должен поступить…",
+   "link": "https://www.ixbt.com/news/2026/12/31/predstavlen-ii-perevodcik-pocketalk-z-kotoryi-perevodit-na-34-iazyka-bez-wi-fi-bluetooth-i-mobilnoi-sviazi.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850487/media-7a743bd8d3e7f23278dea12c995c406775bacee6c95b2dfafc912a82c38292b8.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-30T23:47:00+00:00",
+   "category": "models"
+  },
   {
    "id": "5e39ae0d6294",
    "title": "Как Silero научила Supertonic 3 говорить по-русски",
@@ -4463,50 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-25T14:33:57+00:00",
    "category": "other"
-  },
-  {
-   "id": "305b6cba958e",
-   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-   "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions.",
-   "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-25T14:32:20+00:00",
-   "category": "other"
-  },
-  {
-   "id": "055bea5867e5",
-   "title": "Как связаны сжатие данных и обобщение в нейросетях",
-   "summary": "Привет, Хабр! Возьмём нейросеть с миллионом параметров. Если записать каждый вес в формате float32, получится 4 МБ. Для сравнения, все 50 тысяч меток обучающей выборки CIFAR-10 можно упаковать примерно в 21 КБ.",
-   "link": "https://habr.com/ru/articles/1125228/?utm_campaign=1125228&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/getpro/habr/formulas/8/84/840/84037ac2ca001c0ec4ddbca41884f8a1.svg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-25T14:26:27+00:00",
-   "category": "other"
-  },
-  {
-   "id": "41bc3ac12677",
-   "title": "rPPG в GigaDoc: как оценивать показатели здоровья по видео лица",
-   "summary": "Привет, Хабр! Мы — команда Центра индустрии здоровья Сбера и СберМедИИ. Разрабатываем сервис GigaDoc: решение, которое по короткому видео лица оценивает показатели здоровья.",
-   "link": "https://habr.com/ru/companies/sberbank/articles/1125160/?utm_campaign=1125160&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/85/83/d2/8583d29d663924304a3f22fd4eab8034.jpg",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-25T14:19:56+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "1a51787acf2f",
-   "title": "Как классификатор с accuracy 98,91% выдаёт больше ложных тревог, чем полезных",
-   "summary": "На десять тысяч обращений в поддержку модель ошиблась 109 раз. Дежурному досталась очередь из 189 срочных тикетов, и в 99 случаях он зря откладывал текущую работу. Эти два описания относятся к одному и тому же прогону.",
-   "link": "https://habr.com/ru/articles/1125184/?utm_campaign=1125184&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/21/90/97/219097f9cd67cd97b83e70750a2c083b.png",
-   "source": "Хабр · ML",
-   "lang": "ru",
-   "date": "2026-12-25T14:19:33+00:00",
-   "category": "models"
   }
  ]
 }
