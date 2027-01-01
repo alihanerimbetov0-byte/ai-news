@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:37:29.382717+00:00",
+ "updated": "2027-01-01T06:55:26.752716+00:00",
  "categories": [
   {
    "id": "models",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 8
+   "count": 11
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,50 @@
   }
  ],
  "items": [
+  {
+   "id": "e815fe718248",
+   "title": "Маск сдержал обещание: Grok 5 создал гонку по всему Сан-Франциско, и ее доведут до релиза",
+   "summary": "Рой из 350 ИИ-агентов воссоздал город с 11 000 заведений и добавил туда Tesla Roadster Rocket с ракетными ускорителями Илон Маск неоднократно заявлял, что его искусственный интеллект сможет создавать полноценные…",
+   "link": "https://www.ixbt.com/news/2027/01/01/mask-sderzal-obeshhanie-grok-5-sozdal-gonku-po-vsemu-san-francisko-i-ee-dovedut-do-reliza.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850772/media-e1d4245f49197cdd7b713bf3ae560b85282cc1708f3b3da3f312fbd9d5cac0a0.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2027-01-01T01:40:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "7956c1940081",
+   "title": "SpaceX представила Grok 5 — одну из сильнейших моделей ИИ",
+   "summary": "Grok 5 набрала 60 баллов в тесте Artificial Analysis и обошла Gemini 4 Neon В первый день 2027 года SpaceX SI представила модель Grok 5 и открыла бета-тест.",
+   "link": "https://www.ixbt.com/news/2027/01/01/spacex-predstavila-grok-5-odnu-iz-silneisix-modelei-ii.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850761/media-c075bdf83db0c9ebb5e3c7dce059660022b7ed9e2d7facbdc2158ea000d88c4a.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2027-01-01T00:40:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "f24cf6f06339",
+   "title": "Claude шпионил за пользователями — владельцы платных и бесплатных аккаунтов подали в суд",
+   "summary": "Anthropic получила иск из-за функции Umber Finch Пользователи Claude подали коллективный иск против Anthropic из-за скрытого компонента Umber Finch, который собирал данные о компьютерах и действиях пользователей без их…",
+   "link": "https://www.ixbt.com/news/2027/01/01/claude-spionil-za-polzovateliami-vladelcy-platnyx-i-besplatnyx-akkauntov-podali-v-sud.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850757/media-40bdc350fb558ab19e2d98d3f21da2972299fa50e390410d71e215badf1cf948.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-31T23:54:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "328e781b8ed9",
+   "title": "Xiaomi выпускает кондиционер каждые 6,5 секунды и проверяет каждое устройство с помощью ИИ — доля брака при первом контроле составляет всего 0,02%",
+   "summary": "Внутренний блок каждого кондиционера снимают сразу 12 HD-камер Xiaomi объяснила, зачем вложила 2,5 млрд юаней (примерно 375 млн долларов) в строительство собственного завода бытовой техники в Ухане.",
+   "link": "https://www.ixbt.com/news/2027/01/01/xiaomi-vypuskaet-kondicioner-kazdye-65-sekundy-i-proveriaet-kazdoe-ustroistvo-s-pomoshhiu-ii-dolia-braka-pri-pervom-kontrole-sostavliaet-vsego-002.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1850754/media-a6ec75ecbaee2fbd74b22b9170d899176114570ee2c3ec406fa5c652e4150135.jpg",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2026-12-31T23:43:00+00:00",
+   "category": "business"
+  },
   {
    "id": "5a5c5b654dfc",
    "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
@@ -4462,50 +4506,6 @@
    "source": "iXBT",
    "lang": "ru",
    "date": "2026-12-26T11:51:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "ca68fee5cfc7",
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says.",
-   "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-26T11:32:50+00:00",
-   "category": "models"
-  },
-  {
-   "id": "65f98173beef",
-   "title": "OpenAI развенчала историю о свадьбе ИИ-агентов и их «дочери»: сотрудник компании участвовал в эксперименте",
-   "summary": "Компания опубликовала подробный разбор поведения экспериментальной модели EIM-1: человек поощрял их активность и помог организовать виртуальную свадьбу OpenAI опубликовала подробный отчёт о поведении экспериментальной…",
-   "link": "https://www.ixbt.com/news/2026/12/26/openai-razvencala-istoriiu-o-svadbe-ii-agentov-i-ix-doceri-sotrudnik-kompanii-ucastvoval-v-eksperimente.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848543/media-220b9e8d7f8fc0fa4afdf7c2c23c60bebff0aeba837a49bd805829fb32b2789d.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-26T11:07:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "d3378fb8a04e",
-   "title": "Вайб-кодинг как нечаянный копипаст",
-   "summary": "Когда большая языковая модель, генерирующая приложение по вашему промпту, выдаёт исходный код, то для непосвящённого результат выглядит так, будто нейросеть писала код собственного сочинительства, подобно настоящему…",
-   "link": "https://habr.com/ru/articles/1125444/?utm_campaign=1125444&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/1e/23/4f/1e234fee7829ec39f6d6b0ca5edd701a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T11:03:21+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c2ac9fa1e6e7",
-   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-   "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-   "source": "Wired",
-   "lang": "en",
-   "date": "2026-12-26T10:30:00+00:00",
    "category": "models"
   }
  ]
