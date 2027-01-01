@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:42:28.850386+00:00",
+ "updated": "2027-01-01T23:38:14.958579+00:00",
  "categories": [
   {
    "id": "models",
@@ -39,7 +39,7 @@
   {
    "source": "Ars Technica",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "DeepMind",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 10
+   "count": 7
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,138 @@
   }
  ],
  "items": [
+  {
+   "id": "a785c8a15f4c",
+   "title": "ИИ помог учёным повысить эффективность сверхпроводящих магнитов в 15 раз",
+   "summary": "Обучение с подкреплением может сделать термоядерные реакторы компактнее Исследователи Массачусетского технологического института (MIT) разработали метод оптимизации сверхпроводящих материалов с помощью обучения с…",
+   "link": "https://www.ixbt.com/news/2027/01/02/ii-pomog-ucenym-povysit-effektivnost-sverxprovodiashhix-magnitov-v-15-raz.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1851006/media-ef3e55ef2663331dae2881c52b605fa0754194f37fefa994151220904c2afab0.webp",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2027-01-01T23:12:00+00:00",
+   "category": "research"
+  },
+  {
+   "id": "fd9c0a4725e1",
+   "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
+   "summary": "Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027.",
+   "link": "https://habr.com/ru/articles/1127502/?utm_campaign=1127502&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/67/52/f8/6752f8f5ec5c92ef2cc64b4a6122579a.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2027-01-01T21:40:05+00:00",
+   "category": "models"
+  },
+  {
+   "id": "51d23a277cd2",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2027-01-01T21:08:31+00:00",
+   "category": "other"
+  },
+  {
+   "id": "a94ec0d901b0",
+   "title": "Claude делился секретами пользователей с посторонними — Anthropic призналась, что передавала данные подрядчику",
+   "summary": "Anthropic случайно раскрывала стороннему поставщику данные пользователей Claude, включая названия чатов и в некоторых случаях местоположение.",
+   "link": "https://3dnews.ru/1153329/claude-delilsya-sekretami-polzovateley-s-postoronnimi-anthropic-peredavala-dannie-podryadchiku",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/01/1153329/markus-spiske-iar-afB0QQw-unsplash.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2027-01-01T19:46:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "89a233a35eda",
+   "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
+   "summary": "Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы.",
+   "link": "https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/cf/8b/0b/cf8b0b980d7e66a48d00a3ec41759925.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2027-01-01T18:15:49+00:00",
+   "category": "other"
+  },
+  {
+   "id": "afa1588fad39",
+   "title": "Китай тоже задумался о рисках и регулировании ИИ",
+   "summary": "Китайские власти опубликовали проект первого комплексного закона, регулирующего развитие технологий ИИ, стремительный прогресс которых вызывает опасения по поводу безопасности во всём мире.",
+   "link": "https://3dnews.ru/1153328/kitay-toge-zadumalsya-o-riskah-i-regulirovanii-ii",
+   "image": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/01/1153328/ai-letters.jpg?no-transform",
+   "source": "3DNews",
+   "lang": "ru",
+   "date": "2027-01-01T18:01:30+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "141e9de57286",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2027-01-01T18:00:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "3febe070b8f8",
+   "title": "Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике",
+   "summary": "OpenAI признали , что с июня десктопное приложение Codex отправляло на серверы компании незакоммиченные изменения из локальных Git-репозиториев.",
+   "link": "https://habr.com/ru/articles/1127476/?utm_campaign=1127476&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habr.com/share/publication/1127476/099ff695dee9560917e3cf6f6d63687c/",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2027-01-01T17:56:02+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "c461db44c0bb",
+   "title": "MicroDOS-box, или создание своей ветки эмулятора на основе DOSBox 0.50 для Windows NT 3.1, Win32s и всего, что новее",
+   "summary": "Третья часть цикла о бэкпортировании эмулятора DOS на старые версии Windows (начало — в первой и второй частях).",
+   "link": "https://habr.com/ru/articles/1127474/?utm_campaign=1127474&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/f1/e6/50/f1e650f1c08f69d4c8759152f2f1c436.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2027-01-01T17:45:33+00:00",
+   "category": "other"
+  },
+  {
+   "id": "08aac68ad429",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.",
+   "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png",
+   "source": "The Decoder",
+   "lang": "en",
+   "date": "2027-01-01T17:12:50+00:00",
+   "category": "policy"
+  },
+  {
+   "id": "1159e523beca",
+   "title": "Повесил три нейросети на один движок в Android и поймал трёхкратное замедление от «правильной» настройки потоков",
+   "summary": "Когда я добавлял в своё офлайн-приложение для Android русскую пунктуацию, разделение спикеров и детектор конца фразы, рядом с распознаванием уже лежала готовая библиотека libonnxruntime.so внутри sherpa-onnx .",
+   "link": "https://habr.com/ru/articles/1127436/?utm_campaign=1127436&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/46/da/e0/46dae02c1843e29a10a0374e9f877c8c.jpg",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2027-01-01T17:08:06+00:00",
+   "category": "tools"
+  },
+  {
+   "id": "953292800cf8",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2027-01-01T16:56:47+00:00",
+   "category": "models"
+  },
   {
    "id": "1c1616db7160",
    "title": "Можно ли записать факт прямо в состояние RWKV-7?",
@@ -4375,138 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-26T21:58:00+00:00",
    "category": "models"
-  },
-  {
-   "id": "1088c21ad796",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-26T21:30:32+00:00",
-   "category": "business"
-  },
-  {
-   "id": "613181a7dac0",
-   "title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам",
-   "summary": "У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача.",
-   "link": "https://habr.com/ru/articles/1125556/?utm_campaign=1125556&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habr.com/share/publication/1125556/641b727faec687e8235ecab33889dd77/",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T21:29:30+00:00",
-   "category": "models"
-  },
-  {
-   "id": "9e77375ec881",
-   "title": "Google готовит новый формат рекламы в ИИ-поиске: Gemini будет объяснять выбор товара",
-   "summary": "Рекламные блоки будут сопровождаться пояснениями, почему определённый товар подходит под запрос пользователя, и дополнительными вопросами, ведущими к покупке Google планирует испытать новый формат рекламы внутри…",
-   "link": "https://www.ixbt.com/news/2026/12/26/google-gotovit-novyi-format-reklamy-v-ii-poiske-gemini-budet-obieiasniat-vybor-tovara.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848695/ai-image-sct2dkkksqshkapkyghmv3dl.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-26T20:59:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "7d9f0df3639b",
-   "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
-   "summary": "За последние пару недель в ленте накопилось слишком много однотипных постов.",
-   "link": "https://habr.com/ru/articles/1125552/?utm_campaign=1125552&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/9d/0e/03/9d0e0352101467c22ca0c7a3ab9ebe5a.png",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T20:55:49+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "0c39dde6fa14",
-   "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
-   "summary": "В предыдущей публикации рассматривалась практическая реализация семантической связи (JSCC) для передачи коротких текстовых сообщений на КВ и УКВ поверх чирп-модуляции (CSS), позволяющая работать ниже уровня шумов и…",
-   "link": "https://habr.com/ru/articles/1125546/?utm_campaign=1125546&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/e6/f0/61/e6f061be602c9e14a06d52d998bdd1ba.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T20:48:22+00:00",
-   "category": "other"
-  },
-  {
-   "id": "8a544ed3b03f",
-   "title": "Microsoft закрыла 7 ИИ-функций «Блокнота» и генератор изображений Paint за платной подпиской Microsoft 365",
-   "summary": "Даже базовая подписка включает только 60 ИИ-кредитов в месяц, а неиспользованный остаток не переносится на следующий период Как выяснило издание Windows Latest, при попытке воспользоваться ИИ-инструментами в Paint и…",
-   "link": "https://www.ixbt.com/news/2026/12/26/microsoft-zakryla-7-ii-funkcii-bloknota-i-generator-izobrazenii-paint-za-platnoi-podpiskoi-microsoft-365.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848682/ai-image-nbzvt15k5jcd35z5cqfcle6r.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-26T20:19:00+00:00",
-   "category": "tools"
-  },
-  {
-   "id": "3f57cd26996e",
-   "title": "ИИ увеличил поток законопроектов в Конгрессе США — Палате представителей придётся расширить штат юристов",
-   "summary": "Американские законодатели всё активнее используют ChatGPT и Claude для подготовки законопроектов Число законопроектов, внесённых в Конгресс США, выросло с менее чем 9 000 в 2017–2018 годах до более чем 13 500 в…",
-   "link": "https://www.ixbt.com/news/2026/12/26/ii-uvelicil-potok-zakonoproektov-v-kongresse-ssa-palate-predstavitelei-pridetsia-rassirit-stat-iuristov.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848679/ai-image-ceahhm4pqvexo3eh4v5asl2n.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-26T20:10:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "506c9be76b2e",
-   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters.",
-   "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
-   "source": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-26T19:10:36+00:00",
-   "category": "models"
-  },
-  {
-   "id": "bb096a693976",
-   "title": "Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов",
-   "summary": "За 2026 год протокол MCP переехал из локальных stdio-скриптов в публичный интернет, а на днях команда Cisco выложила чекер по стандарту CIS MCP Server Benchmark — и показала, что базовые контроли протокола заваливают…",
-   "link": "https://habr.com/ru/articles/1125534/?utm_campaign=1125534&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/13/1c/a1/131ca1df24f0f971e547282c9953d08a.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T18:57:03+00:00",
-   "category": "models"
-  },
-  {
-   "id": "c750abab83ca",
-   "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
-   "summary": "Я хотел выбрать одну локальную модель для OpenCode. Взял старые задачи из проекта на Go, Vue и PostgreSQL, подготовил копии кода без истории Git и отдал задачи трём моделям. После первых двенадцати я бы выбрал Mistral.",
-   "link": "https://habr.com/ru/articles/1124916/?utm_campaign=1124916&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/73/8c/0a/738c0a975caa840c116f55052de93830.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T18:44:04+00:00",
-   "category": "models"
-  },
-  {
-   "id": "a2c63a5590a1",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-26T18:25:12+00:00",
-   "category": "research"
-  },
-  {
-   "id": "63165193b98d",
-   "title": "Как изобрели современный ИИ",
-   "summary": "Как и многие научные открытия, это произошло по счастливой случайности. Случайный разговор в коридоре привел к созданию архитектуры для обработки языка, известной просто как \"трансформер\".",
-   "link": "https://habr.com/ru/articles/1122558/?utm_campaign=1122558&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3e/97/e9/3e97e9376a7253c66cecaa616e1767fc.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-26T18:10:18+00:00",
-   "category": "research"
   }
  ]
 }
