@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:38:14.958579+00:00",
+ "updated": "2027-01-02T06:16:24.085385+00:00",
  "categories": [
   {
    "id": "models",
@@ -43,8 +43,8 @@
   },
   {
    "source": "DeepMind",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Google AI",
@@ -64,7 +64,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "source": "TechCrunch",
@@ -94,7 +94,7 @@
   {
    "source": "iXBT",
    "ok": true,
-   "count": 7
+   "count": 4
   },
   {
    "source": "Хабр · ML",
@@ -108,6 +108,39 @@
   }
  ],
  "items": [
+  {
+   "id": "6dbba1611d10",
+   "title": "Мечта всех, кто устал от «лопат» и выпирающих камер: Meizu раскрыла характеристики квадратного AI Square",
+   "summary": "Он получит камеру Samsung на 50 Мп Компания Meizu опубликовала новый тизер нестандартного компактного устройства Meizu AI Square, продажи которого начнутся 6 января.",
+   "link": "https://www.ixbt.com/news/2027/01/02/mecta-vsex-kto-ustal-ot-lopat-i-vypiraiushhix-kamer-meizu-raskryla-xarakteristiki-kvadratnogo-ai-square.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1851051/media-648e37edb79134ce96d9aba4bdec022d0589d3098797ef0fca67691123c5acb7.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2027-01-02T05:21:00+00:00",
+   "category": "other"
+  },
+  {
+   "id": "59a4c6a01591",
+   "title": "Конец игровым движкам? Grok 5 за пару часов собрал в прямом эфире 3D-шутер на 300 к/с прямо в браузере",
+   "summary": "Блогер Max Blade проверил закрытую бета-версию модели Илона Маска в деле Стример и разработчик под псевдонимом Max Blade продемонстрировал возможности новой языковой модели Grok 5 в создании видеоигр с нуля.",
+   "link": "https://www.ixbt.com/news/2027/01/02/konec-igrovym-dvizkam-grok-5-za-paru-casov-sobral-v-priamom-efire-3d-suter-na-300-ks-priamo-v-brauzere.html",
+   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1851048/media-dc59f2c358a6fc0b1631249874ebed95fb2cc813c35a9349ada6fb1c5c101717.png",
+   "source": "iXBT",
+   "lang": "ru",
+   "date": "2027-01-02T05:11:00+00:00",
+   "category": "models"
+  },
+  {
+   "id": "113d2b884bf6",
+   "title": "«А девочка созрела» или теперь можно подружить ИИ агента с XWiki",
+   "summary": "Бывало ли у вас так, что некий умудренный сединами старец, нет-нет да и прищурив глаз, как ни с того ни с сего изречет: «Раз в год и палка стреляет». Бывает да?",
+   "link": "https://habr.com/ru/articles/1127510/?utm_campaign=1127510&utm_source=habrahabr&utm_medium=rss",
+   "image": "https://habrastorage.org/extt/23/3b/4b/233b4b10295eaa56b25ca8a651cdb82d.png",
+   "source": "Хабр · ИИ",
+   "lang": "ru",
+   "date": "2027-01-02T00:31:18+00:00",
+   "category": "tools"
+  },
   {
    "id": "a785c8a15f4c",
    "title": "ИИ помог учёным повысить эффективность сверхпроводящих магнитов в 15 раз",
@@ -4474,39 +4507,6 @@
    "lang": "ru",
    "date": "2026-12-27T05:27:00+00:00",
    "category": "other"
-  },
-  {
-   "id": "a2106d4dc1d9",
-   "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
-   "summary": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча —…",
-   "link": "https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss",
-   "image": "https://habrastorage.org/extt/3e/f1/7e/3ef17e69f204336379b7054ac91ab7d8.jpg",
-   "source": "Хабр · ИИ",
-   "lang": "ru",
-   "date": "2026-12-27T00:21:35+00:00",
-   "category": "research"
-  },
-  {
-   "id": "856208a697d4",
-   "title": "GPT-6.3 Astra нашла планету чуть больше Земли, на которой может быть жидкая вода",
-   "summary": "В 196 световых годах от Земли Исследователь Эмметт Бикер с помощью нейросети GPT-6.3 Astra обнаружил признаки возможной экзопланеты в архивных данных космического телескопа TESS.",
-   "link": "https://www.ixbt.com/news/2026/12/27/gpt-63-astra-nasla-planetu-cut-bolse-zemli-na-kotoroi-mozet-byt-zidkaia-voda.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848728/media-b50aea8fe1a1625daee87d76222a8007c476d749323d2cfb9c8cb840cb669c2c.jpg",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-27T00:18:00+00:00",
-   "category": "models"
-  },
-  {
-   "id": "102fb1e88d50",
-   "title": "GeForce RTX 3090 обогнала саму себя в 2,6 раза: для запуска Alibaba Qwen4 35B разработчик отказался от Windows, Linux и CUDA",
-   "summary": "GeForce RTX 3090 разогнали до 300 токенов в секунду Видеокарта Nvidia GeForce RTX 3090 смогла генерировать более 300 токенов в секунду при запуске ИИ-модели Alibaba Qwen4-35B-A3B.",
-   "link": "https://www.ixbt.com/news/2026/12/27/geforce-rtx-3090-obognala-samu-sebia-v-26-raza-dlia-zapuska-alibaba-qwen4-35b-razrabotcik-otkazalsia-ot-windows-linux-i-cuda.html",
-   "image": "https://media.ixbt.com/fit-in/1600x1200/jpeg/ixbt-images/1848709/media-1eff23390c8052fb1a4cedf767295c453462c579db472b30811c9738ae82ca9c.png",
-   "source": "iXBT",
-   "lang": "ru",
-   "date": "2026-12-26T21:58:00+00:00",
-   "category": "models"
   }
  ]
 }
